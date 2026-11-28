@@ -6,7 +6,7 @@ BASE_ROM_ARG := $(if $(ROM),--base-rom "$(ROM)")
 WLA_BIN ?= $(CURDIR)/.toolchain/wla-dx/build/binaries
 export WLA_BIN
 
-.PHONY: all baseline symbols text text-extract messages names names-en names-inplace replace-test font-test fullwidth-test bps-test toolchain-test menu-en menu-pt descriptions-en descriptions-pt startup-pt bank0f-pt items-en items-pt script-en script-pt battle-en battle-pt full-pt races-en full-en full-names legend-en legend-pt status-en status-pt clean
+.PHONY: all baseline symbols text text-extract messages names names-en names-inplace replace-test font-test fullwidth-test bps-test toolchain-test menu-en menu-pt descriptions-en descriptions-pt startup-pt bank0f-pt items-en items-pt script-en script-pt battle-en battle-pt full-pt races-en full-en full-names legend-en legend-pt status-en status-pt labels-en labels-pt clean
 
 all: baseline symbols text text-extract messages names replace-test font-test fullwidth-test bps-test toolchain-test
 
@@ -169,7 +169,11 @@ full-pt: items-pt
 		--labels translations/status_pt.json \
 		--out "$(BUILD)/rom/pt_status.sfc" \
 		--report "$(BUILD)/rom/pt_status_report.json"
-	$(PYTHON) tools/patch_battle.py --rom "$(BUILD)/rom/pt_status.sfc" \
+	$(PYTHON) tools/patch_labels.py --rom "$(BUILD)/rom/pt_status.sfc" \
+		--labels translations/labels_pt.json \
+		--out "$(BUILD)/rom/pt_labels.sfc" \
+		--report "$(BUILD)/rom/pt_labels_report.json"
+	$(PYTHON) tools/patch_battle.py --rom "$(BUILD)/rom/pt_labels.sfc" \
 		$(BASE_ROM_ARG) --translations translations/battle_pt.json --encoding byte \
 		--patch-name "Kyuuyaku Megami Tensei Portuguese translation" \
 		--out "$(BUILD)/rom/full_pt.sfc" \
@@ -201,7 +205,11 @@ full-names: full-en
 		--labels translations/status_en.json \
 		--out "$(BUILD)/rom/en_status.sfc" \
 		--report "$(BUILD)/rom/en_status_report.json"
-	$(PYTHON) tools/patch_full_names.py --rom "$(BUILD)/rom/en_status.sfc" \
+	$(PYTHON) tools/patch_labels.py --rom "$(BUILD)/rom/en_status.sfc" \
+		--labels translations/labels_en.json \
+		--out "$(BUILD)/rom/en_labels.sfc" \
+		--report "$(BUILD)/rom/en_labels_report.json"
+	$(PYTHON) tools/patch_full_names.py --rom "$(BUILD)/rom/en_labels.sfc" \
 		$(BASE_ROM_ARG) --names translations/names_en.json --races translations/races_pt.json \
 		--patch-name "Kyuuyaku Megami Tensei English full battle names" \
 		--out "$(BUILD)/rom/full_names.sfc" \
@@ -225,6 +233,18 @@ status-pt:
 		--labels translations/status_pt.json \
 		--out "$(BUILD)/rom/pt_status.sfc" \
 		--report "$(BUILD)/rom/pt_status_report.json"
+
+labels-en: status-en
+	$(PYTHON) tools/patch_labels.py --rom "$(BUILD)/rom/en_status.sfc" \
+		--labels translations/labels_en.json \
+		--out "$(BUILD)/rom/en_labels.sfc" \
+		--report "$(BUILD)/rom/en_labels_report.json"
+
+labels-pt: status-pt
+	$(PYTHON) tools/patch_labels.py --rom "$(BUILD)/rom/pt_status.sfc" \
+		--labels translations/labels_pt.json \
+		--out "$(BUILD)/rom/pt_labels.sfc" \
+		--report "$(BUILD)/rom/pt_labels_report.json"
 
 status-en:
 	$(PYTHON) tools/patch_status.py --rom "$(BUILD)/rom/en_legend.sfc" \

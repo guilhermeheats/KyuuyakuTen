@@ -84,13 +84,43 @@ intercalado por linha produz glifos listrados.
 
 
 
-## Pendência: rótulos auxiliares BG3
+## Rótulos auxiliares BG3 (`ナカマ` / `ステイタス`)
 
-Os rótulos `ナカマ` e `ステイタス` ficam no **BG3** (`$7A00`), no buffer
-`$7E:3000` (linhas 0 e 2, colunas 2+). O upload é feito por
-`Coverage_00_84E8` (bit 2 de `$022F`: `$7E:3000` → VRAM `$7800`).
+Os dois rótulos não são dados: os ecrãs de status gravam os códigos kana
+como imediatos de 16 bits no banco `$03`, directamente no tilemap BG3
+(`$7E:3000`):
 
-Tentativas de hook em `0x0760` (executor) e `0x04EC` (upload) não
-persistiram: o tilemap BG3 é reconstruído/copiado em ordem que
-sobrescreve os valores. O próximo passo é rastrear o builder do
-tilemap `$7E:3000` ou hookar o ponto exato da cópia para VRAM.
+| Ecrã | Endereço | Destino | Rótulo |
+|---|---|---|---|
+| Detalhe do personagem | `$03:8CD1` | `$7E:3404` | `ナカマ` |
+| Lista de tipos | `$03:8B5B` | `$7E:3284` | `ステイタス` |
+| Detalhe do personagem | `$03:8D37` | `$7E:3484` | `ステイタス` |
+
+Cada sequência é composta por pares `LDA #$20xx : STA $7Exxxx` (7 bytes
+por caractere). `tools/patch_labels.py` substitui as três sequências por
+um `JSL` para um wrapper curto no espaço livre do banco `$2C`
+(`$2C:BE00`/`$2C:BE40`/`$2C:BE80`); o wrapper grava o rótulo traduzido no
+mesmo endereço do tilemap, usando a página 8x8 latina já existente
+(código = `ASCII - 0x1F`, atributo `$20`). O resto da sequência original
+vira `NOP`.
+
+O rótulo `STATUS` tem seis caracteres; no ecrã de detalhe a linha de
+pontos começava em `$7E:348E`, por isso o tool também muda a semente do
+loop de pontos de `$048E` para `$0490` (`0x18D66`). A lista de tipos já
+deixava a célula livre (os pontos começam em `$7E:3290`).
+
+| Item | Endereço |
+|---|---|
+| Wrapper PARTY/GRUPO | `$2C:BE00` (file `0x163E00`) |
+| Wrapper STATUS (lista) | `$2C:BE40` (file `0x163E40`) |
+| Wrapper STATUS (detalhe) | `$2C:BE80` (file `0x163E80`) |
+| Sequência `ナカマ` | `0x18CD1` |
+| Sequência `ステイタス` (lista) | `0x18B5B` |
+| Sequência `ステイタス` (detalhe) | `0x18D37` |
+| Semente dos pontos | `0x18D66` |
+
+EN: `PARTY` / `STATUS`.
+PT-BR: `GRUPO` / `STATUS`.
+
+Validado no recomp nativo nas duas builds (a rotina corre pelo
+interpretador, por isso o patch de ROM é executado mesmo no binário AOT).

@@ -26,8 +26,20 @@ resultados de validação. O estado consolidado fica em
 | `translations/items_pt.json` | PT-BR | 298 | font 8x8 | T3 itens/equipamentos |
 | `translations/descriptions_en.json` | EN | 175 | fullwidth | pool `$11:B4DC` |
 | `translations/descriptions_pt.json` | PT-BR | 175 | fullwidth | pool `$11:B4DC` |
+| `translations/labels_en.json` | EN | 2 | font 8x8 | rótulos BG3 do status |
+| `translations/labels_pt.json` | PT-BR | 2 | font 8x8 | rótulos BG3 do status |
 
 ## Mudanças recentes (MT1)
+
+### Tela de status
+
+- Rótulos de atributos do painel BG2: EN `VIT/INT/STR/AGI/LUK`, PT
+  `VIT/INT/FOR/AGI/SOR` (`status_en.json`/`status_pt.json`).
+- Rótulos auxiliares BG3: EN `PARTY`/`STATUS`, PT `GRUPO`/`STATUS`
+  (`labels_en.json`/`labels_pt.json`). As sequências de imediatos em
+  `$03:8CD1`, `$03:8B5B` e `$03:8D37` são redireccionadas para
+  wrappers no banco `$2C`; a linha de pontos do detalhe é deslocada
+  uma célula para o `STATUS` caber.
 
 ### Menu e UI
 
@@ -238,15 +250,15 @@ resultados de validação. O estado consolidado fica em
 ## Hashes de referência
 
 - EN `full_names.sfc`:
-  - `d74f61278ada237a61fe8b37e7c9d0e450f8873d7a4ca667c515f9785e961894`
+  - `567d4e3bd20eb6c22f08059c7b0152b5afe65e26516dee8a903f772de9f5db11`
 - EN `full_names.bps`:
-  - 26.752 bytes
-  - `0dd8c866067f61c0312114b9b2be31752d00f702bdb8b01c82bacadee36aff14`
+  - 27.001 bytes
+  - `c7492ec1f1d854748bc0763d526709e0fe56df4084cfe50d50f8e336c4e1f7be`
 - PT `pt_full.sfc`:
-  - `0ac724dce3d93ee2453f7641c2933814d5fded3d1c7291d15147205521d6bae5`
+  - `5b9cf791d074e515acfe2c8e98bd9e67829163154f474cfd24dc05fb8b925a16`
 - PT `pt_full.bps`:
-  - 26.760 bytes
-  - `ff27862459405631adba1fd8673aee67ac4ba9874d669127a15cfc4aa5740218`
+  - 27.009 bytes
+  - `09daf966cf31459d45344c94c229c11a5e36d27842b18ddd6b5dcbf0f66f079f`
 - `menu_pt.bps`:
   - 2.517 bytes
   - `f16258388b94daddb944ce6acdda85c410cde3acfd345d306b290a3eba63714b`
@@ -273,6 +285,7 @@ resultados de validação. O estado consolidado fica em
 | `9863ed3` | descrição MP da loja (`MP TEMP +`) |
 | `da9fa18` | pool de descrições `$11:B4DC` (175 segmentos) |
 | `documento atual` | lenda inicial em 8x8 (PT/EN, hook de DMA) |
+| `documento atual` | rótulos BG3 do status (PARTY/GRUPO, STATUS) |
 | `documento atual` | changelog EN/PT para revisão |
 
 ## Como revisar
@@ -297,8 +310,6 @@ resultados de validação. O estado consolidado fica em
 
 ## Pendências para a próxima revisão
 
-- Tela de status: painel pré-renderizado, exige pipeline de edição
-  gráfica. A lenda inicial já foi resolvida.
 - Nomes de itens/equipamentos T3: 298/299 traduzidos; resta apenas o
   placeholder vazio (índice 0).
 - Pool de descrições: 175/199 segmentos traduzidos; restam apenas

@@ -13,16 +13,16 @@ resumo de revisão; os detalhes de implementação ficam em
 
 Hashes do build PT atual:
 
-- ROM `0ac724dce3d93ee2453f7641c2933814d5fded3d1c7291d15147205521d6bae5`
-- BPS `ff27862459405631adba1fd8673aee67ac4ba9874d669127a15cfc4aa5740218`
-  (26.760 bytes)
+- ROM `5b9cf791d074e515acfe2c8e98bd9e67829163154f474cfd24dc05fb8b925a16`
+- BPS `09daf966cf31459d45344c94c229c11a5e36d27842b18ddd6b5dcbf0f66f079f`
+  (27.009 bytes)
 - `menu_pt.bps` 2.517 bytes
 
 Hashes do build EN atual:
 
-- ROM `d74f61278ada237a61fe8b37e7c9d0e450f8873d7a4ca667c515f9785e961894`
-- BPS `0dd8c866067f61c0312114b9b2be31752d00f702bdb8b01c82bacadee36aff14`
-  (26.752 bytes)
+- ROM `567d4e3bd20eb6c22f08059c7b0152b5afe65e26516dee8a903f772de9f5db11`
+- BPS `c7492ec1f1d854748bc0763d526709e0fe56df4084cfe50d50f8e336c4e1f7be`
+  (27.001 bytes)
 
 O build PT usa:
 - UI/menu PT-BR (`menu_pt.json`, 146 entradas);
@@ -39,7 +39,9 @@ O build PT usa:
 - raças PT-BR (`races_pt.json`, 24 descritores);
 - nomes próprios dos demônios em EN (`names_en.json`);
 - lenda inicial em 8x8 (`legend_pt.json`/`legend_en.json`, 7 linhas,
-  hook de DMA no banco `$2A`).
+  hook de DMA no banco `$2A`);
+- rótulos BG3 do status (`labels_pt.json`/`labels_en.json`, PARTY/GRUPO
+  e STATUS) via wrappers no banco `$2C`.
 
 ## Validação no recomp
 
@@ -71,10 +73,12 @@ O build PT usa:
 - Tela de status: os cinco rótulos aparecem traduzidos no detalhe do
   personagem (PT `VIT/INT/FOR/AGI/SOR`, EN `VIT/INT/STR/AGI/LUK`),
   validados no recomp nativo.
-- Restam no BG3 os rótulos auxiliares `ナカマ` e `ステイタス`; o
-  tilemap é `$7E:3000` (linhas 0/2) e o upload é `Coverage_00_84E8`.
-  Hooks em `0x0760`/`0x04EC` não persistiram; falta o builder/cópia
-  exata do BG3.
+- Rótulos BG3 `ナカマ`/`ステイタス`: resolvidos. Os três sítios
+  `$03:8CD1`, `$03:8B5B` e `$03:8D37` foram redireccionados para
+  wrappers no banco `$2C`; PT mostra `GRUPO`/`STATUS` e EN
+  `PARTY`/`STATUS`, validado no recomp nativo. A linha de pontos do
+  detalhe foi deslocada uma célula para o `STATUS` caber. Detalhes em
+  [`status-graphics.md`](status-graphics.md).
 - Batalha: `COMANDO?`, `FAZ O QUE?`, `TUDO BEM?`, `SOFRE N DANO`,
   `PERDE N`, `SEM DANO!`, `ESQUIVOU!`.
 - COMP/história: texto de 2 bytes renderizando normalmente após a
@@ -93,6 +97,9 @@ O build PT usa:
    descomprime, grava os 13 glifos latinos e as 5 linhas traduzidas.
    EN `VIT/INT/STR/AGI/LUK`; PT `VIT/INT/FOR/AGI/SOR`. Validado no
    recomp nativo. Detalhes em [`status-graphics.md`](status-graphics.md).
+   Os rótulos BG3 `ナカマ`/`ステイタス` também foram resolvidos
+   (`patch_labels.py`: `PARTY`/`GRUPO` e `STATUS`), validados no
+   recomp nativo.
 4. ~~Lenda inicial~~ (resolvido): texto completo em 7 linhas, renderizado em BG3 com
    tilemap em `$6800` (buffer `$7F:0010`, 2 KB, DMA no frame 724) e
    fonte 16x16 em `$5000` (buffer `$7F:4000`, 4 KB, parte do bloco de
