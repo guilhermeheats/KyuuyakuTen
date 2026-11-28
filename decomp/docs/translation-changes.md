@@ -10,12 +10,12 @@ resultados de validação. O estado consolidado fica em
 | Arquivo | Idioma | Entradas | Codificação | Uso |
 |---|---|---:|---|---|
 | `translations/menu_en.json` | EN | 93 | fullwidth/font | UI, lojas, COMP |
-| `translations/script_en.json` | EN | 90 | fullwidth | script `$10` |
+| `translations/script_en.json` | EN | 216 | fullwidth | script `$10`/`$11` |
 | `translations/battle_en.json` | EN | 129 | fullwidth | batalha de 2 bytes |
 | `translations/names_en.json` | EN | 396 | font | T1/T2 |
 | `translations/races_en.json` | EN | 24 | font | raças |
 | `translations/menu_pt.json` | PT-BR | 146 | fullwidth/font/ascii | UI, lojas, COMP, config |
-| `translations/script_pt.json` | PT-BR | 90 | fullwidth | script `$10` |
+| `translations/script_pt.json` | PT-BR | 216 | fullwidth | script `$10`/`$11` |
 | `translations/battle_pt.json` | PT-BR | 129 | ASCII 1 byte | batalha 8x8 |
 | `translations/races_pt.json` | PT-BR | 24 | font | raças |
 | `translations/startup_pt.json` | PT-BR | 42 | fullwidth | nomes/atributos + abertura `$05` |
@@ -40,6 +40,17 @@ resultados de validação. O estado consolidado fica em
   `$03:8CD1`, `$03:8B5B` e `$03:8D37` são redireccionadas para
   wrappers no banco `$2C`; a linha de pontos do detalhe é deslocada
   uma célula para o `STATUS` caber.
+
+### Script (elevador, baús, descrições de itens)
+
+- Elevador/instalações, baús e diálogo do Jack Frost
+  (`$11:8038-8D96`, subconjunto autocontido): 103 entradas fullwidth.
+- Descrições de itens especiais (`$11:C6EB-C9F3`): 23 entradas
+  (`PILLAR PIECE`, `NAGA SEAL`, `CARTAO RAGSHOP`, `ROUPA INFERNO`, ...).
+- `script_pt.json`/`script_en.json` passam de 90 para **216 entradas**.
+- A cobertura continua incompleta: **1157 runs / ≈10.754 caracteres**
+  ainda em japonês (restaurante, história principal, menus/magias).
+  Mapa e plano em [`script-coverage.md`](script-coverage.md).
 
 ### Menu e UI
 
@@ -250,15 +261,15 @@ resultados de validação. O estado consolidado fica em
 ## Hashes de referência
 
 - EN `full_names.sfc`:
-  - `567d4e3bd20eb6c22f08059c7b0152b5afe65e26516dee8a903f772de9f5db11`
+  - `37e92cf93279ca2161cb81c7659a8ee895f1f1166d9ebc8886024347a77d720c`
 - EN `full_names.bps`:
-  - 27.001 bytes
-  - `c7492ec1f1d854748bc0763d526709e0fe56df4084cfe50d50f8e336c4e1f7be`
+  - 30.179 bytes
+  - `25fc7903c63d246234d2abf8b3dc8f9853663b79601880f320515c7397d40b94`
 - PT `pt_full.sfc`:
-  - `5b9cf791d074e515acfe2c8e98bd9e67829163154f474cfd24dc05fb8b925a16`
+  - `09126ec2d8616beb4bbe7ff4aabd57d7292a0183193100fca0500a79e2900f94`
 - PT `pt_full.bps`:
-  - 27.009 bytes
-  - `09daf966cf31459d45344c94c229c11a5e36d27842b18ddd6b5dcbf0f66f079f`
+  - 30.190 bytes
+  - `c53ab86b1b63d7ac2974bb33551221c88f8faf9b1868540939b97db7a766fae9`
 - `menu_pt.bps`:
   - 2.517 bytes
   - `f16258388b94daddb944ce6acdda85c410cde3acfd345d306b290a3eba63714b`
@@ -310,6 +321,8 @@ resultados de validação. O estado consolidado fica em
 
 ## Pendências para a próxima revisão
 
+- Script: 1157 runs / ≈10.754 caracteres ainda em japonês
+  (restaurante, história, menus/magias). Ver `script-coverage.md`.
 - Nomes de itens/equipamentos T3: 298/299 traduzidos; resta apenas o
   placeholder vazio (índice 0).
 - Pool de descrições: 175/199 segmentos traduzidos; restam apenas

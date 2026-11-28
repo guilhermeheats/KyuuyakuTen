@@ -147,146 +147,6 @@
     "note": "$10:8436"
   },
   {
-    "offset": "082507",
-    "length": 8,
-    "text": "Bau!",
-    "encoding": "fullwidth",
-    "note": "$10:A507 chest"
-  },
-  {
-    "offset": "082512",
-    "length": 12,
-    "text": "Abrir?",
-    "encoding": "fullwidth",
-    "note": "$10:A512 chest prompt"
-  },
-  {
-    "offset": "088A1D",
-    "length": 8,
-    "text": "Bau!",
-    "encoding": "fullwidth",
-    "note": "$11:8A1D chest copy"
-  },
-  {
-    "offset": "088A28",
-    "length": 12,
-    "text": "Abrir?",
-    "encoding": "fullwidth",
-    "note": "$11:8A28 chest prompt copy"
-  },
-  {
-    "offset": "08A6CA",
-    "length": 10,
-    "text": " veio",
-    "encoding": "fullwidth",
-    "note": "battle: dynamic demon name + appeared"
-  },
-  {
-    "offset": "08A6D8",
-    "length": 14,
-    "text": "O que?",
-    "encoding": "fullwidth",
-    "note": "battle prompt"
-  },
-  {
-    "offset": "08A6EA",
-    "length": 16,
-    "text": " age?",
-    "encoding": "fullwidth",
-    "note": "battle: dynamic character name + what do"
-  },
-  {
-    "offset": "08A730",
-    "length": 10,
-    "text": " caiu",
-    "encoding": "fullwidth",
-    "note": "battle: dynamic name + defeated"
-  },
-  {
-    "offset": "08A951",
-    "length": 10,
-    "text": " caiu",
-    "encoding": "fullwidth",
-    "note": "battle: dynamic name + defeated (copy)"
-  },
-  {
-    "offset": "08ADED",
-    "length": 18,
-    "text": "Novo demo",
-    "encoding": "fullwidth",
-    "note": "battle: new demon appeared"
-  },
-  {
-    "offset": "09B5BE",
-    "length": 18,
-    "text": "Emboscada",
-    "encoding": "fullwidth",
-    "note": "fixed encounter"
-  },
-  {
-    "offset": "09B5E2",
-    "length": 26,
-    "text": "Olhei a volta",
-    "encoding": "fullwidth",
-    "note": "fixed encounter search"
-  },
-  {
-    "offset": "09B604",
-    "length": 16,
-    "text": "Nada",
-    "encoding": "fullwidth",
-    "note": "fixed encounter result"
-  },
-  {
-    "offset": "09B632",
-    "length": 18,
-    "text": "Emboscada",
-    "encoding": "fullwidth",
-    "note": "fixed encounter copy"
-  },
-  {
-    "offset": "09B653",
-    "length": 26,
-    "text": "Olhei a volta",
-    "encoding": "fullwidth",
-    "note": "fixed encounter search copy"
-  },
-  {
-    "offset": "09B675",
-    "length": 16,
-    "text": "Nada",
-    "encoding": "fullwidth",
-    "note": "fixed encounter result copy"
-  },
-  {
-    "offset": "09B689",
-    "length": 18,
-    "text": "Emboscada",
-    "encoding": "fullwidth",
-    "note": "fixed encounter copy"
-  },
-  {
-    "offset": "09B6AA",
-    "length": 26,
-    "text": "Olhei a volta",
-    "encoding": "fullwidth",
-    "note": "fixed encounter search copy"
-  },
-  {
-    "offset": "09B6CC",
-    "length": 16,
-    "text": "Nada",
-    "encoding": "fullwidth",
-    "note": "fixed encounter result copy"
-  },
-  {
-    "offset": "09F224",
-    "length": 20,
-    "text": "Sem chance",
-    "encoding": "fullwidth",
-    "note": "battle talk failure"
-  },
-  {
     "offset": "081C82",
     "length": 28,
     "text": "Nasci do fogo",
@@ -628,5 +488,1027 @@
     "text": "Cuidado",
     "encoding": "fullwidth",
     "note": "opening $10:A209"
+  },
+  {
+    "offset": "082507",
+    "length": 8,
+    "text": "Bau!",
+    "encoding": "fullwidth",
+    "note": "$10:A507 chest"
+  },
+  {
+    "offset": "082512",
+    "length": 12,
+    "text": "Abrir?",
+    "encoding": "fullwidth",
+    "note": "$10:A512 chest prompt"
+  },
+  {
+    "offset": "088038",
+    "length": 22,
+    "text": "MANUTENCAO",
+    "encoding": "fullwidth",
+    "note": "$11:8038"
+  },
+  {
+    "offset": "08804F",
+    "length": 20,
+    "text": "ESPERA AI",
+    "encoding": "fullwidth",
+    "note": "$11:804F"
+  },
+  {
+    "offset": "088076",
+    "length": 26,
+    "text": "SUBIR VAZIO?",
+    "encoding": "fullwidth",
+    "note": "$11:8076"
+  },
+  {
+    "offset": "088091",
+    "length": 18,
+    "text": "ARSENAL",
+    "encoding": "fullwidth",
+    "note": "$11:8091"
+  },
+  {
+    "offset": "0880A4",
+    "length": 26,
+    "text": "DEVE TER ALGO",
+    "encoding": "fullwidth",
+    "note": "$11:80A4"
+  },
+  {
+    "offset": "0880C8",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:80C8"
+  },
+  {
+    "offset": "0880FD",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:80FD"
+  },
+  {
+    "offset": "088119",
+    "length": 18,
+    "text": "INDO B1F",
+    "encoding": "fullwidth",
+    "note": "$11:8119"
+  },
+  {
+    "offset": "088137",
+    "length": 18,
+    "text": "INDO B2F",
+    "encoding": "fullwidth",
+    "note": "$11:8137"
+  },
+  {
+    "offset": "088155",
+    "length": 18,
+    "text": "INDO B3F",
+    "encoding": "fullwidth",
+    "note": "$11:8155"
+  },
+  {
+    "offset": "088173",
+    "length": 18,
+    "text": "INDO B4F",
+    "encoding": "fullwidth",
+    "note": "$11:8173"
+  },
+  {
+    "offset": "088193",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:8193"
+  },
+  {
+    "offset": "0881BF",
+    "length": 16,
+    "text": "INDO 3F",
+    "encoding": "fullwidth",
+    "note": "$11:81BF"
+  },
+  {
+    "offset": "0881DB",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:81DB"
+  },
+  {
+    "offset": "0881F9",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:81F9"
+  },
+  {
+    "offset": "088225",
+    "length": 16,
+    "text": "INDO 2F",
+    "encoding": "fullwidth",
+    "note": "$11:8225"
+  },
+  {
+    "offset": "088241",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:8241"
+  },
+  {
+    "offset": "08825F",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:825F"
+  },
+  {
+    "offset": "088294",
+    "length": 16,
+    "text": "INDO 5F",
+    "encoding": "fullwidth",
+    "note": "$11:8294"
+  },
+  {
+    "offset": "0882B0",
+    "length": 16,
+    "text": "INDO 4F",
+    "encoding": "fullwidth",
+    "note": "$11:82B0"
+  },
+  {
+    "offset": "0882CC",
+    "length": 16,
+    "text": "INDO 3F",
+    "encoding": "fullwidth",
+    "note": "$11:82CC"
+  },
+  {
+    "offset": "0882E8",
+    "length": 16,
+    "text": "INDO 2F",
+    "encoding": "fullwidth",
+    "note": "$11:82E8"
+  },
+  {
+    "offset": "088304",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:8304"
+  },
+  {
+    "offset": "088327",
+    "length": 24,
+    "text": "NAO SE MOVEU",
+    "encoding": "fullwidth",
+    "note": "$11:8327"
+  },
+  {
+    "offset": "088340",
+    "length": 28,
+    "text": "UMA FORCA AGE",
+    "encoding": "fullwidth",
+    "note": "$11:8340"
+  },
+  {
+    "offset": "088366",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:8366"
+  },
+  {
+    "offset": "0883A1",
+    "length": 16,
+    "text": "INDO 6F",
+    "encoding": "fullwidth",
+    "note": "$11:83A1"
+  },
+  {
+    "offset": "0883BD",
+    "length": 16,
+    "text": "INDO 5F",
+    "encoding": "fullwidth",
+    "note": "$11:83BD"
+  },
+  {
+    "offset": "0883D9",
+    "length": 16,
+    "text": "INDO 4F",
+    "encoding": "fullwidth",
+    "note": "$11:83D9"
+  },
+  {
+    "offset": "0883F5",
+    "length": 16,
+    "text": "INDO 3F",
+    "encoding": "fullwidth",
+    "note": "$11:83F5"
+  },
+  {
+    "offset": "088411",
+    "length": 16,
+    "text": "INDO 2F",
+    "encoding": "fullwidth",
+    "note": "$11:8411"
+  },
+  {
+    "offset": "08842D",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:842D"
+  },
+  {
+    "offset": "088449",
+    "length": 18,
+    "text": "INDO B1F",
+    "encoding": "fullwidth",
+    "note": "$11:8449"
+  },
+  {
+    "offset": "088469",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:8469"
+  },
+  {
+    "offset": "088495",
+    "length": 18,
+    "text": "INDO B2F",
+    "encoding": "fullwidth",
+    "note": "$11:8495"
+  },
+  {
+    "offset": "0884B3",
+    "length": 18,
+    "text": "INDO B5F",
+    "encoding": "fullwidth",
+    "note": "$11:84B3"
+  },
+  {
+    "offset": "0884D3",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:84D3"
+  },
+  {
+    "offset": "088508",
+    "length": 16,
+    "text": "INDO 5F",
+    "encoding": "fullwidth",
+    "note": "$11:8508"
+  },
+  {
+    "offset": "088524",
+    "length": 16,
+    "text": "INDO 4F",
+    "encoding": "fullwidth",
+    "note": "$11:8524"
+  },
+  {
+    "offset": "088540",
+    "length": 16,
+    "text": "INDO 3F",
+    "encoding": "fullwidth",
+    "note": "$11:8540"
+  },
+  {
+    "offset": "08855C",
+    "length": 16,
+    "text": "INDO 2F",
+    "encoding": "fullwidth",
+    "note": "$11:855C"
+  },
+  {
+    "offset": "088578",
+    "length": 18,
+    "text": "INDO B1F",
+    "encoding": "fullwidth",
+    "note": "$11:8578"
+  },
+  {
+    "offset": "0885A3",
+    "length": 12,
+    "text": "MAL",
+    "encoding": "fullwidth",
+    "note": "$11:85A3"
+  },
+  {
+    "offset": "0885B0",
+    "length": 26,
+    "text": "ELEV. PARADO",
+    "encoding": "fullwidth",
+    "note": "$11:85B0"
+  },
+  {
+    "offset": "0885D2",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:85D2"
+  },
+  {
+    "offset": "08860D",
+    "length": 16,
+    "text": "INDO 8F",
+    "encoding": "fullwidth",
+    "note": "$11:860D"
+  },
+  {
+    "offset": "088629",
+    "length": 16,
+    "text": "INDO 6F",
+    "encoding": "fullwidth",
+    "note": "$11:8629"
+  },
+  {
+    "offset": "088645",
+    "length": 16,
+    "text": "INDO 5F",
+    "encoding": "fullwidth",
+    "note": "$11:8645"
+  },
+  {
+    "offset": "088661",
+    "length": 16,
+    "text": "INDO 4F",
+    "encoding": "fullwidth",
+    "note": "$11:8661"
+  },
+  {
+    "offset": "08867D",
+    "length": 16,
+    "text": "INDO 3F",
+    "encoding": "fullwidth",
+    "note": "$11:867D"
+  },
+  {
+    "offset": "088699",
+    "length": 16,
+    "text": "INDO 2F",
+    "encoding": "fullwidth",
+    "note": "$11:8699"
+  },
+  {
+    "offset": "0886B5",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:86B5"
+  },
+  {
+    "offset": "0886D8",
+    "length": 12,
+    "text": "MAL",
+    "encoding": "fullwidth",
+    "note": "$11:86D8"
+  },
+  {
+    "offset": "0886E5",
+    "length": 26,
+    "text": "ELEV. PARADO",
+    "encoding": "fullwidth",
+    "note": "$11:86E5"
+  },
+  {
+    "offset": "088707",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:8707"
+  },
+  {
+    "offset": "08873C",
+    "length": 16,
+    "text": "INDO 4F",
+    "encoding": "fullwidth",
+    "note": "$11:873C"
+  },
+  {
+    "offset": "088758",
+    "length": 16,
+    "text": "INDO 3F",
+    "encoding": "fullwidth",
+    "note": "$11:8758"
+  },
+  {
+    "offset": "088774",
+    "length": 16,
+    "text": "INDO 2F",
+    "encoding": "fullwidth",
+    "note": "$11:8774"
+  },
+  {
+    "offset": "088790",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:8790"
+  },
+  {
+    "offset": "0887AC",
+    "length": 18,
+    "text": "INDO B1F",
+    "encoding": "fullwidth",
+    "note": "$11:87AC"
+  },
+  {
+    "offset": "0887D1",
+    "length": 12,
+    "text": "MAL",
+    "encoding": "fullwidth",
+    "note": "$11:87D1"
+  },
+  {
+    "offset": "0887DE",
+    "length": 26,
+    "text": "ELEV. PARADO",
+    "encoding": "fullwidth",
+    "note": "$11:87DE"
+  },
+  {
+    "offset": "088800",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:8800"
+  },
+  {
+    "offset": "088838",
+    "length": 16,
+    "text": "INDO 6F",
+    "encoding": "fullwidth",
+    "note": "$11:8838"
+  },
+  {
+    "offset": "088854",
+    "length": 16,
+    "text": "INDO 5F",
+    "encoding": "fullwidth",
+    "note": "$11:8854"
+  },
+  {
+    "offset": "088870",
+    "length": 16,
+    "text": "INDO 4F",
+    "encoding": "fullwidth",
+    "note": "$11:8870"
+  },
+  {
+    "offset": "08888C",
+    "length": 16,
+    "text": "INDO 3F",
+    "encoding": "fullwidth",
+    "note": "$11:888C"
+  },
+  {
+    "offset": "0888A8",
+    "length": 16,
+    "text": "INDO 2F",
+    "encoding": "fullwidth",
+    "note": "$11:88A8"
+  },
+  {
+    "offset": "0888C4",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:88C4"
+  },
+  {
+    "offset": "0888E7",
+    "length": 12,
+    "text": "MAL",
+    "encoding": "fullwidth",
+    "note": "$11:88E7"
+  },
+  {
+    "offset": "0888F4",
+    "length": 26,
+    "text": "ELEV. PARADO",
+    "encoding": "fullwidth",
+    "note": "$11:88F4"
+  },
+  {
+    "offset": "088916",
+    "length": 26,
+    "text": "ESCOLHA ANDAR",
+    "encoding": "fullwidth",
+    "note": "$11:8916"
+  },
+  {
+    "offset": "088951",
+    "length": 16,
+    "text": "INDO 6F",
+    "encoding": "fullwidth",
+    "note": "$11:8951"
+  },
+  {
+    "offset": "08896D",
+    "length": 16,
+    "text": "INDO 4F",
+    "encoding": "fullwidth",
+    "note": "$11:896D"
+  },
+  {
+    "offset": "088989",
+    "length": 16,
+    "text": "INDO 3F",
+    "encoding": "fullwidth",
+    "note": "$11:8989"
+  },
+  {
+    "offset": "0889A5",
+    "length": 16,
+    "text": "INDO 2F",
+    "encoding": "fullwidth",
+    "note": "$11:89A5"
+  },
+  {
+    "offset": "0889C1",
+    "length": 16,
+    "text": "INDO 1F",
+    "encoding": "fullwidth",
+    "note": "$11:89C1"
+  },
+  {
+    "offset": "0889DD",
+    "length": 18,
+    "text": "INDO B1F",
+    "encoding": "fullwidth",
+    "note": "$11:89DD"
+  },
+  {
+    "offset": "0889FB",
+    "length": 18,
+    "text": "INDO B2F",
+    "encoding": "fullwidth",
+    "note": "$11:89FB"
+  },
+  {
+    "offset": "088A1D",
+    "length": 8,
+    "text": "Bau!",
+    "encoding": "fullwidth",
+    "note": "$11:8A1D chest copy"
+  },
+  {
+    "offset": "088A28",
+    "length": 12,
+    "text": "Abrir?",
+    "encoding": "fullwidth",
+    "note": "$11:8A28 chest prompt copy"
+  },
+  {
+    "offset": "088A51",
+    "length": 32,
+    "text": "JACK FROST JR.!",
+    "encoding": "fullwidth",
+    "note": "$11:8A51"
+  },
+  {
+    "offset": "088A72",
+    "length": 18,
+    "text": "ME PERDI!",
+    "encoding": "fullwidth",
+    "note": "$11:8A72"
+  },
+  {
+    "offset": "088A88",
+    "length": 24,
+    "text": "MINHA MAE?",
+    "encoding": "fullwidth",
+    "note": "$11:8A88"
+  },
+  {
+    "offset": "088AA7",
+    "length": 24,
+    "text": "HEE-HO PEEPO",
+    "encoding": "fullwidth",
+    "note": "$11:8AA7"
+  },
+  {
+    "offset": "088ACF",
+    "length": 10,
+    "text": "HEEHO",
+    "encoding": "fullwidth",
+    "note": "$11:8ACF"
+  },
+  {
+    "offset": "088ADA",
+    "length": 24,
+    "text": "LUCKY GIRL!",
+    "encoding": "fullwidth",
+    "note": "$11:8ADA"
+  },
+  {
+    "offset": "088AF3",
+    "length": 26,
+    "text": "OBRIGADO!",
+    "encoding": "fullwidth",
+    "note": "$11:8AF3"
+  },
+  {
+    "offset": "088B11",
+    "length": 20,
+    "text": "TOMA ISSO",
+    "encoding": "fullwidth",
+    "note": "$11:8B11"
+  },
+  {
+    "offset": "088B29",
+    "length": 24,
+    "text": "HEE-HO PEEPO",
+    "encoding": "fullwidth",
+    "note": "$11:8B29"
+  },
+  {
+    "offset": "088BBA",
+    "length": 18,
+    "text": "CHEIO!",
+    "encoding": "fullwidth",
+    "note": "$11:8BBA"
+  },
+  {
+    "offset": "088BD8",
+    "length": 8,
+    "text": "BAU!",
+    "encoding": "fullwidth",
+    "note": "$11:8BD8"
+  },
+  {
+    "offset": "088BE3",
+    "length": 12,
+    "text": "ABRIR?",
+    "encoding": "fullwidth",
+    "note": "$11:8BE3"
+  },
+  {
+    "offset": "088C30",
+    "length": 30,
+    "text": "ACHEI, LOTADO",
+    "encoding": "fullwidth",
+    "note": "$11:8C30"
+  },
+  {
+    "offset": "088C5A",
+    "length": 8,
+    "text": "BAU!",
+    "encoding": "fullwidth",
+    "note": "$11:8C5A"
+  },
+  {
+    "offset": "088C65",
+    "length": 12,
+    "text": "ABRIR?",
+    "encoding": "fullwidth",
+    "note": "$11:8C65"
+  },
+  {
+    "offset": "088C87",
+    "length": 22,
+    "text": "ALGO SAIU!",
+    "encoding": "fullwidth",
+    "note": "$11:8C87"
+  },
+  {
+    "offset": "088CAB",
+    "length": 20,
+    "text": "QUE SUSTO!",
+    "encoding": "fullwidth",
+    "note": "$11:8CAB"
+  },
+  {
+    "offset": "088CC7",
+    "length": 8,
+    "text": "BAU!",
+    "encoding": "fullwidth",
+    "note": "$11:8CC7"
+  },
+  {
+    "offset": "088CD2",
+    "length": 12,
+    "text": "ABRIR?",
+    "encoding": "fullwidth",
+    "note": "$11:8CD2"
+  },
+  {
+    "offset": "088CED",
+    "length": 8,
+    "text": "BAU!",
+    "encoding": "fullwidth",
+    "note": "$11:8CED"
+  },
+  {
+    "offset": "088CF8",
+    "length": 12,
+    "text": "ABRIR?",
+    "encoding": "fullwidth",
+    "note": "$11:8CF8"
+  },
+  {
+    "offset": "088D35",
+    "length": 8,
+    "text": "BAU!",
+    "encoding": "fullwidth",
+    "note": "$11:8D35"
+  },
+  {
+    "offset": "088D40",
+    "length": 12,
+    "text": "ABRIR?",
+    "encoding": "fullwidth",
+    "note": "$11:8D40"
+  },
+  {
+    "offset": "088D96",
+    "length": 14,
+    "text": "VAZIO",
+    "encoding": "fullwidth",
+    "note": "$11:8D96"
+  },
+  {
+    "offset": "08A6CA",
+    "length": 10,
+    "text": " veio",
+    "encoding": "fullwidth",
+    "note": "battle: dynamic demon name + appeared"
+  },
+  {
+    "offset": "08A6D8",
+    "length": 14,
+    "text": "O que?",
+    "encoding": "fullwidth",
+    "note": "battle prompt"
+  },
+  {
+    "offset": "08A6EA",
+    "length": 16,
+    "text": " age?",
+    "encoding": "fullwidth",
+    "note": "battle: dynamic character name + what do"
+  },
+  {
+    "offset": "08A730",
+    "length": 10,
+    "text": " caiu",
+    "encoding": "fullwidth",
+    "note": "battle: dynamic name + defeated"
+  },
+  {
+    "offset": "08A951",
+    "length": 10,
+    "text": " caiu",
+    "encoding": "fullwidth",
+    "note": "battle: dynamic name + defeated (copy)"
+  },
+  {
+    "offset": "08ADED",
+    "length": 18,
+    "text": "Novo demo",
+    "encoding": "fullwidth",
+    "note": "battle: new demon appeared"
+  },
+  {
+    "offset": "08C6EB",
+    "length": 24,
+    "text": "PEDACO PILAR",
+    "encoding": "fullwidth",
+    "note": "$11:C6EB"
+  },
+  {
+    "offset": "08C705",
+    "length": 24,
+    "text": "PEDACO PILAR",
+    "encoding": "fullwidth",
+    "note": "$11:C705"
+  },
+  {
+    "offset": "08C71F",
+    "length": 24,
+    "text": "PEDACO PILAR",
+    "encoding": "fullwidth",
+    "note": "$11:C71F"
+  },
+  {
+    "offset": "08C739",
+    "length": 24,
+    "text": "PEDACO PILAR",
+    "encoding": "fullwidth",
+    "note": "$11:C739"
+  },
+  {
+    "offset": "08C753",
+    "length": 24,
+    "text": "PEDACO PILAR",
+    "encoding": "fullwidth",
+    "note": "$11:C753"
+  },
+  {
+    "offset": "08C76D",
+    "length": 18,
+    "text": "SELA NAGA",
+    "encoding": "fullwidth",
+    "note": "$11:C76D"
+  },
+  {
+    "offset": "08C7E1",
+    "length": 22,
+    "text": "CHAVE TORRE",
+    "encoding": "fullwidth",
+    "note": "$11:C7E1"
+  },
+  {
+    "offset": "08C811",
+    "length": 22,
+    "text": "REVIVER",
+    "encoding": "fullwidth",
+    "note": "$11:C811"
+  },
+  {
+    "offset": "08C829",
+    "length": 26,
+    "text": "APAGA O FOGO",
+    "encoding": "fullwidth",
+    "note": "$11:C829"
+  },
+  {
+    "offset": "08C851",
+    "length": 30,
+    "text": "CARTAO RAGSHOP",
+    "encoding": "fullwidth",
+    "note": "$11:C851"
+  },
+  {
+    "offset": "08C871",
+    "length": 26,
+    "text": "CURA OS VIVOS",
+    "encoding": "fullwidth",
+    "note": "$11:C871"
+  },
+  {
+    "offset": "08C895",
+    "length": 18,
+    "text": "ESC. GAL",
+    "encoding": "fullwidth",
+    "note": "$11:C895"
+  },
+  {
+    "offset": "08C8A9",
+    "length": 30,
+    "text": "BLOQ. PEDRA",
+    "encoding": "fullwidth",
+    "note": "$11:C8A9"
+  },
+  {
+    "offset": "08C8D5",
+    "length": 30,
+    "text": "VOA COM VIEN",
+    "encoding": "fullwidth",
+    "note": "$11:C8D5"
+  },
+  {
+    "offset": "08C8F5",
+    "length": 26,
+    "text": "BLOQ. MAGIA",
+    "encoding": "fullwidth",
+    "note": "$11:C8F5"
+  },
+  {
+    "offset": "08C911",
+    "length": 24,
+    "text": "NOVO RAGSHOP",
+    "encoding": "fullwidth",
+    "note": "$11:C911"
+  },
+  {
+    "offset": "08C92B",
+    "length": 18,
+    "text": "RAGSHOP",
+    "encoding": "fullwidth",
+    "note": "$11:C92B"
+  },
+  {
+    "offset": "08C93F",
+    "length": 28,
+    "text": "PULSEIRA RICK",
+    "encoding": "fullwidth",
+    "note": "$11:C93F"
+  },
+  {
+    "offset": "08C98D",
+    "length": 20,
+    "text": "INVOCAR",
+    "encoding": "fullwidth",
+    "note": "$11:C98D"
+  },
+  {
+    "offset": "08C9A3",
+    "length": 22,
+    "text": "ABRE PORTA",
+    "encoding": "fullwidth",
+    "note": "$11:C9A3"
+  },
+  {
+    "offset": "08C9BB",
+    "length": 26,
+    "text": "ROUPA INFERNO",
+    "encoding": "fullwidth",
+    "note": "$11:C9BB"
+  },
+  {
+    "offset": "08C9D7",
+    "length": 26,
+    "text": "BLOQ. ATAQUE",
+    "encoding": "fullwidth",
+    "note": "$11:C9D7"
+  },
+  {
+    "offset": "08C9F3",
+    "length": 30,
+    "text": "FRASCO DE RUS",
+    "encoding": "fullwidth",
+    "note": "$11:C9F3"
+  },
+  {
+    "offset": "09B5BE",
+    "length": 18,
+    "text": "Emboscada",
+    "encoding": "fullwidth",
+    "note": "fixed encounter"
+  },
+  {
+    "offset": "09B5E2",
+    "length": 26,
+    "text": "Olhei a volta",
+    "encoding": "fullwidth",
+    "note": "fixed encounter search"
+  },
+  {
+    "offset": "09B604",
+    "length": 16,
+    "text": "Nada",
+    "encoding": "fullwidth",
+    "note": "fixed encounter result"
+  },
+  {
+    "offset": "09B632",
+    "length": 18,
+    "text": "Emboscada",
+    "encoding": "fullwidth",
+    "note": "fixed encounter copy"
+  },
+  {
+    "offset": "09B653",
+    "length": 26,
+    "text": "Olhei a volta",
+    "encoding": "fullwidth",
+    "note": "fixed encounter search copy"
+  },
+  {
+    "offset": "09B675",
+    "length": 16,
+    "text": "Nada",
+    "encoding": "fullwidth",
+    "note": "fixed encounter result copy"
+  },
+  {
+    "offset": "09B689",
+    "length": 18,
+    "text": "Emboscada",
+    "encoding": "fullwidth",
+    "note": "fixed encounter copy"
+  },
+  {
+    "offset": "09B6AA",
+    "length": 26,
+    "text": "Olhei a volta",
+    "encoding": "fullwidth",
+    "note": "fixed encounter search copy"
+  },
+  {
+    "offset": "09B6CC",
+    "length": 16,
+    "text": "Nada",
+    "encoding": "fullwidth",
+    "note": "fixed encounter result copy"
+  },
+  {
+    "offset": "09F224",
+    "length": 20,
+    "text": "Sem chance",
+    "encoding": "fullwidth",
+    "note": "battle talk failure"
   }
 ]

@@ -13,20 +13,21 @@ resumo de revisão; os detalhes de implementação ficam em
 
 Hashes do build PT atual:
 
-- ROM `5b9cf791d074e515acfe2c8e98bd9e67829163154f474cfd24dc05fb8b925a16`
-- BPS `09daf966cf31459d45344c94c229c11a5e36d27842b18ddd6b5dcbf0f66f079f`
-  (27.009 bytes)
+- ROM `09126ec2d8616beb4bbe7ff4aabd57d7292a0183193100fca0500a79e2900f94`
+- BPS `c53ab86b1b63d7ac2974bb33551221c88f8faf9b1868540939b97db7a766fae9`
+  (30.190 bytes)
 - `menu_pt.bps` 2.517 bytes
 
 Hashes do build EN atual:
 
-- ROM `567d4e3bd20eb6c22f08059c7b0152b5afe65e26516dee8a903f772de9f5db11`
-- BPS `c7492ec1f1d854748bc0763d526709e0fe56df4084cfe50d50f8e336c4e1f7be`
-  (27.001 bytes)
+- ROM `37e92cf93279ca2161cb81c7659a8ee895f1f1166d9ebc8886024347a77d720c`
+- BPS `25fc7903c63d246234d2abf8b3dc8f9853663b79601880f320515c7397d40b94`
+  (30.179 bytes)
 
 O build PT usa:
 - UI/menu PT-BR (`menu_pt.json`, 146 entradas);
-- script PT-BR (`script_pt.json`, 90 entradas);
+- script PT-BR (`script_pt.json`, 216 entradas; cobertura parcial, ver
+  [`script-coverage.md`](script-coverage.md));
 - criação de personagem e abertura do banco `$05`
   (`startup_pt.json`, 42 entradas + `startup_raw.json`);
 - rótulos de atributos da criação em 8x8 (`stat_labels_pt.json`,
@@ -87,6 +88,12 @@ O build PT usa:
 
 ## Ainda pendente
 
+**Script incompleto.** A união de todos os ficheiros de tradução cobre
+599 dos 1470 runs extraídos; restam **1157 runs em japonês**
+(≈ 10.754 caracteres), sobretudo no restaurante/história (`$10`) e em
+menus/magias (`$11`). O mapa detalhado e o plano estão em
+[`script-coverage.md`](script-coverage.md).
+
 1. Nomes próprios dos demônios: mantidos em EN/romaji.
 2. Página 8x8 com minúsculas/acentos para PT-BR completo.
 3. ~~Tela de status~~ (resolvido): painel BG2 `$6C00`, char base
@@ -129,7 +136,10 @@ O build PT usa:
    espaço livre do banco `$2A` (`0x153820`, tilemap; `0x157820`,
    fonte), com hooks de DMA em `0x153BC0`/`0x153C00`. Validado em PT-BR
    e EN no recomp nativo.
-5. Validação cena a cena do script/raças PT no recomp.
+5. Validação cena a cena do script/raças PT no recomp. O elevador,
+   baús, Jack Frost e as descrições de itens especiais já foram
+   traduzidos nesta passagem; falta validar as cenas e continuar os
+   clusters de [`script-coverage.md`](script-coverage.md).
 6. MT2 ainda não iniciado.
 
 ## Reprodução
