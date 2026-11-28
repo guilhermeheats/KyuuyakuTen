@@ -71,6 +71,10 @@ O build PT usa:
 - Tela de status: os cinco rótulos aparecem traduzidos no detalhe do
   personagem (PT `VIT/INT/FOR/AGI/SOR`, EN `VIT/INT/STR/AGI/LUK`),
   validados no recomp nativo.
+- Restam no BG3 os rótulos auxiliares `ナカマ` e `ステイタス`; o
+  tilemap é `$7E:3000` (linhas 0/2) e o upload é `Coverage_00_84E8`.
+  Hooks em `0x0760`/`0x04EC` não persistiram; falta o builder/cópia
+  exata do BG3.
 - Batalha: `COMANDO?`, `FAZ O QUE?`, `TUDO BEM?`, `SOFRE N DANO`,
   `PERDE N`, `SEM DANO!`, `ESQUIVOU!`.
 - COMP/história: texto de 2 bytes renderizando normalmente após a

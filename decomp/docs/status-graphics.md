@@ -82,3 +82,15 @@ Validado no recomp nativo nas duas builds. O layout 4bpp correto é
 8 linhas de word0 (16 bytes) seguidas de 8 linhas de word1; o layout
 intercalado por linha produz glifos listrados.
 
+
+
+## Pendência: rótulos auxiliares BG3
+
+Os rótulos `ナカマ` e `ステイタス` ficam no **BG3** (`$7A00`), no buffer
+`$7E:3000` (linhas 0 e 2, colunas 2+). O upload é feito por
+`Coverage_00_84E8` (bit 2 de `$022F`: `$7E:3000` → VRAM `$7800`).
+
+Tentativas de hook em `0x0760` (executor) e `0x04EC` (upload) não
+persistiram: o tilemap BG3 é reconstruído/copiado em ordem que
+sobrescreve os valores. O próximo passo é rastrear o builder do
+tilemap `$7E:3000` ou hookar o ponto exato da cópia para VRAM.
