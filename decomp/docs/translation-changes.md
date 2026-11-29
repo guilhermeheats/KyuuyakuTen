@@ -61,8 +61,11 @@ resultados de validação. O estado consolidado fica em
 - Segundo arco da história (`$10:AE1A-C0E9`): 142 entradas — crítico
   gastronômico, Mesias/Diva, sabat de Leonardo, Ginza e ilha Zaratan
   (`BAEL DOMINAVA`, `SABAT COMECA`, `ONALD CONJUROU`...).
-- `script_pt.json`/`script_en.json` passam de 90 para **889 entradas**.
-- A cobertura continua incompleta: **357 runs / ≈3.355 caracteres**
+- Terceiro arco da história (`$10:C14D-D111`): 149 entradas — Shinjuku,
+  loja de drogas da Mayumi, Torre de Tóquio, fronteira de Zaratan
+  (`SHINJUKU B1`, `DROGARIA`, `AOPY GOLD DX`...).
+- `script_pt.json`/`script_en.json` passam de 90 para **1038 entradas**.
+- A cobertura continua incompleta: **208 runs / ≈1.914 caracteres**
   ainda em japonês, quase todos no arco final (`$10:C301-E671`,
   340 runs) e nos fragmentos de loot. O pool de batalha
   `$11:A5A4-B13D` é dados mortos: o `battle_pt.json` já o substitui no
@@ -278,15 +281,15 @@ resultados de validação. O estado consolidado fica em
 ## Hashes de referência
 
 - EN `full_names.sfc`:
-  - `32c68eff8f74376c7153a006b6ac8bd0ea27c4cdd586a1ac179d7a6666c63eb8`
+  - `d27d1e4be4500357f6d48f70713d627cf681b454d5b364c4d549ab9b58b32ad3`
 - EN `full_names.bps`:
   - 30.179 bytes
-  - `be58dbe87dd4e705ad426231223d36de80129aa67f772531cd2dc54a64efaf16`
+  - `82d28155de83b84402ec2d59276addebbfdcaa7abbd4b892a2c4e55f01760e13`
 - PT `pt_full.sfc`:
-  - `656584722ec3bce63c2d2a4d5840a97f3c23ae54f5b6e14d7bab4a1dd9161bf2`
+  - `1ee62fff336f1005b5d1b62780a0df04ae5ae20114749d0927b8510579845207`
 - PT `pt_full.bps`:
   - 30.190 bytes
-  - `0832c19114189603a62d27b392a77553cf59fdc331374ff950cc5223c5b55aa2`
+  - `119f5c41c1a6e125ee93e987aaa60decd87fd758fdf528cbeaf0f260436ff826`
 - `menu_pt.bps`:
   - 2.517 bytes
   - `f16258388b94daddb944ce6acdda85c410cde3acfd345d306b290a3eba63714b`
@@ -338,7 +341,7 @@ resultados de validação. O estado consolidado fica em
 
 ## Pendências para a próxima revisão
 
-- Script: 357 runs / ≈3.355 caracteres ainda em japonês
+- Script: 208 runs / ≈1.914 caracteres ainda em japonês
   (restaurante, história, menus/magias). Ver `script-coverage.md`.
 - Nomes de itens/equipamentos T3: 298/299 traduzidos; resta apenas o
   placeholder vazio (índice 0).

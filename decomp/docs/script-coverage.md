@@ -19,23 +19,22 @@ está nessa união.
 
 - runs extraídos: **1470**
 - offsets traduzidos (união de todos os ficheiros): **785**
-- runs ainda com japonês no ROM final: **488** (≈ 4.4 mil caracteres)
+- runs ainda com japonês no ROM final: **339** (≈ 3 mil caracteres)
 - desses, **131** são o pool de batalha substituído (banco `$29`);
-  o script **vivo** pendente é **357 runs / ≈3.355 caracteres**
+  o script **vivo** pendente é **208 runs / ≈1.914 caracteres**
 
 Distribuição por banco:
 
 | Banco | Runs | Caracteres |
 |---|---:|---:|
-| `$10` | 345 | 3.286 |
+| `$10` | 196 | 1.845 |
 | `$11` | 12 | 69 |
 
 ## Clusters pendentes
 
 | Cluster | Runs | Chars | Primeiro texto |
 |---|---:|---:|---|
-| `$10:C301-E671` | 340 | 3254 | `あーら、ごめんなさーい` |
-| `$10:C14D-C17B` | 3 | 27 | `新宿・地下街` |
+| `$10:D121-E671` | 194 | 1840 | `然、モーラが海へ沈み` |
 | `$10:98DB-98DB` | 1 | 3 | `後ろで` |
 | `$10:E926-E926` | 1 | 2 | `ダ悲` |
 | `$11:8B70-8D6F` | 9 | 53 | `＄５００と「宝玉」を` |
@@ -45,8 +44,8 @@ Notas:
 
 - O restaurante, o velho crítico (`$10:8465-8B87`), o bloco de
   NPCs/portas/estátua/quatro crianças/aliada/fusão/enigmas/minotauro
-  (`$10:8BB2-9C5F`) e os dois primeiros arcos da história
-  (`$10:A221-C0E9`) já foram traduzidos.
+  (`$10:8BB2-9C5F`) e os três primeiros arcos da história
+  (`$10:A221-D111`) já foram traduzidos.
 - `$10:98DB` é o fragmento `後ろで` ("behind"), parte de uma composição;
   fica para a revisão dos fragmentos.
 - O cluster `$10:A221-E671` é a história principal (quatro crianças,
@@ -80,8 +79,10 @@ Notas:
   loja, oficina, templo de Moloch, bar e créditos.
 - Segundo arco da história (`$10:AE1A-C0E9`): 142 entradas — crítico
   gastronômico, Mesias/Diva, sabat de Leonardo, Ginza e ilha Zaratan.
+- Terceiro arco da história (`$10:C14D-D111`): 149 entradas — Shinjuku,
+  loja de drogas da Mayumi, Torre de Tóquio, fronteira de Zaratan.
 
-`script_pt.json` e `script_en.json` passaram de 90 para **889
+`script_pt.json` e `script_en.json` passaram de 90 para **1038
 entradas**.
 
 ## Como continuar
