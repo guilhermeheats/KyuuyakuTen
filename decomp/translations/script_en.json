@@ -595,6 +595,1035 @@
     "note": "$10:8B87"
   },
   {
+    "offset": "080BB2",
+    "length": 16,
+    "text": " GO IN?",
+    "encoding": "fullwidth",
+    "note": "$10:8BB2"
+  },
+  {
+    "offset": "080BD2",
+    "length": 16,
+    "text": " GO IN?",
+    "encoding": "fullwidth",
+    "note": "$10:8BD2"
+  },
+  {
+    "offset": "080BF2",
+    "length": 14,
+    "text": "EXIT?",
+    "encoding": "fullwidth",
+    "note": "$10:8BF2"
+  },
+  {
+    "offset": "080C10",
+    "length": 14,
+    "text": "EXIT?",
+    "encoding": "fullwidth",
+    "note": "$10:8C10"
+  },
+  {
+    "offset": "080C2E",
+    "length": 16,
+    "text": " GO IN?",
+    "encoding": "fullwidth",
+    "note": "$10:8C2E"
+  },
+  {
+    "offset": "080C51",
+    "length": 12,
+    "text": "OPENS",
+    "encoding": "fullwidth",
+    "note": "$10:8C51"
+  },
+  {
+    "offset": "080C5E",
+    "length": 32,
+    "text": "A GODDESS STATUE",
+    "encoding": "fullwidth",
+    "note": "$10:8C5E"
+  },
+  {
+    "offset": "080C82",
+    "length": 26,
+    "text": "STATUE OPENS",
+    "encoding": "fullwidth",
+    "note": "$10:8C82"
+  },
+  {
+    "offset": "080C9D",
+    "length": 10,
+    "text": "SAYS",
+    "encoding": "fullwidth",
+    "note": "$10:8C9D"
+  },
+  {
+    "offset": "080CA8",
+    "length": 24,
+    "text": "CLOSE EYES",
+    "encoding": "fullwidth",
+    "note": "$10:8CA8"
+  },
+  {
+    "offset": "080CE5",
+    "length": 26,
+    "text": " OF 4 KIDS IS",
+    "encoding": "fullwidth",
+    "note": "$10:8CE5"
+  },
+  {
+    "offset": "080D00",
+    "length": 26,
+    "text": "A DEMON...",
+    "encoding": "fullwidth",
+    "note": "$10:8D00"
+  },
+  {
+    "offset": "080D1B",
+    "length": 22,
+    "text": "ONLY LIES!",
+    "encoding": "fullwidth",
+    "note": "$10:8D1B"
+  },
+  {
+    "offset": "080D32",
+    "length": 20,
+    "text": "FIND HIM!",
+    "encoding": "fullwidth",
+    "note": "$10:8D32"
+  },
+  {
+    "offset": "080D4D",
+    "length": 16,
+    "text": "WHO?",
+    "encoding": "fullwidth",
+    "note": "$10:8D4D"
+  },
+  {
+    "offset": "080D6E",
+    "length": 20,
+    "text": "FIND HIM!",
+    "encoding": "fullwidth",
+    "note": "$10:8D6E"
+  },
+  {
+    "offset": "080D8E",
+    "length": 22,
+    "text": "GET THE KID",
+    "encoding": "fullwidth",
+    "note": "$10:8D8E"
+  },
+  {
+    "offset": "080DAD",
+    "length": 22,
+    "text": "GET THE KID",
+    "encoding": "fullwidth",
+    "note": "$10:8DAD"
+  },
+  {
+    "offset": "080DC7",
+    "length": 30,
+    "text": "THANKS FOR FIND",
+    "encoding": "fullwidth",
+    "note": "$10:8DC7"
+  },
+  {
+    "offset": "080DE6",
+    "length": 28,
+    "text": "1F DOOR OPEN",
+    "encoding": "fullwidth",
+    "note": "$10:8DE6"
+  },
+  {
+    "offset": "080E03",
+    "length": 10,
+    "text": "OPEN!",
+    "encoding": "fullwidth",
+    "note": "$10:8E03"
+  },
+  {
+    "offset": "080E17",
+    "length": 16,
+    "text": "DARES",
+    "encoding": "fullwidth",
+    "note": "$10:8E17"
+  },
+  {
+    "offset": "080E32",
+    "length": 10,
+    "text": "IN...",
+    "encoding": "fullwidth",
+    "note": "$10:8E32"
+  },
+  {
+    "offset": "080E3D",
+    "length": 24,
+    "text": "A LIAR...",
+    "encoding": "fullwidth",
+    "note": "$10:8E3D"
+  },
+  {
+    "offset": "080E56",
+    "length": 18,
+    "text": "SHADY!",
+    "encoding": "fullwidth",
+    "note": "$10:8E56"
+  },
+  {
+    "offset": "080E6C",
+    "length": 20,
+    "text": "NO DEMON!",
+    "encoding": "fullwidth",
+    "note": "$10:8E6C"
+  },
+  {
+    "offset": "080EAE",
+    "length": 12,
+    "text": "RES:",
+    "encoding": "fullwidth",
+    "note": "$10:8EAE"
+  },
+  {
+    "offset": "080EBB",
+    "length": 18,
+    "text": "NO LIES!",
+    "encoding": "fullwidth",
+    "note": "$10:8EBB"
+  },
+  {
+    "offset": "080ED1",
+    "length": 18,
+    "text": "A DEMON?",
+    "encoding": "fullwidth",
+    "note": "$10:8ED1"
+  },
+  {
+    "offset": "080EE4",
+    "length": 14,
+    "text": "FUNNY!",
+    "encoding": "fullwidth",
+    "note": "$10:8EE4"
+  },
+  {
+    "offset": "080F03",
+    "length": 12,
+    "text": "ZAIN",
+    "encoding": "fullwidth",
+    "note": "$10:8F03"
+  },
+  {
+    "offset": "080F16",
+    "length": 30,
+    "text": "ALEF IS A LIAR",
+    "encoding": "fullwidth",
+    "note": "$10:8F16"
+  },
+  {
+    "offset": "080F35",
+    "length": 20,
+    "text": "WORRIED...",
+    "encoding": "fullwidth",
+    "note": "$10:8F35"
+  },
+  {
+    "offset": "080F54",
+    "length": 20,
+    "text": "CAUGHT ME!",
+    "encoding": "fullwidth",
+    "note": "$10:8F54"
+  },
+  {
+    "offset": "080F6D",
+    "length": 14,
+    "text": "FLED!",
+    "encoding": "fullwidth",
+    "note": "$10:8F6D"
+  },
+  {
+    "offset": "080F7E",
+    "length": 16,
+    "text": "SAVED!",
+    "encoding": "fullwidth",
+    "note": "$10:8F7E"
+  },
+  {
+    "offset": "080F95",
+    "length": 24,
+    "text": "SUSPECT ME?!",
+    "encoding": "fullwidth",
+    "note": "$10:8F95"
+  },
+  {
+    "offset": "080FBE",
+    "length": 20,
+    "text": "I'M REF!",
+    "encoding": "fullwidth",
+    "note": "$10:8FBE"
+  },
+  {
+    "offset": "080FDD",
+    "length": 20,
+    "text": "MEL ALWAYS",
+    "encoding": "fullwidth",
+    "note": "$10:8FDD"
+  },
+  {
+    "offset": "080FF2",
+    "length": 10,
+    "text": "TRUE!",
+    "encoding": "fullwidth",
+    "note": "$10:8FF2"
+  },
+  {
+    "offset": "081000",
+    "length": 26,
+    "text": "I'M A DEMON?!",
+    "encoding": "fullwidth",
+    "note": "$10:9000"
+  },
+  {
+    "offset": "08101E",
+    "length": 28,
+    "text": "THANKS, HELP!",
+    "encoding": "fullwidth",
+    "note": "$10:901E"
+  },
+  {
+    "offset": "081057",
+    "length": 4,
+    "text": "I",
+    "encoding": "fullwidth",
+    "note": "$10:9057"
+  },
+  {
+    "offset": "08105D",
+    "length": 6,
+    "text": "...",
+    "encoding": "fullwidth",
+    "note": "$10:905D"
+  },
+  {
+    "offset": "081064",
+    "length": 28,
+    "text": "HALF A CENTURY",
+    "encoding": "fullwidth",
+    "note": "$10:9064"
+  },
+  {
+    "offset": "081081",
+    "length": 28,
+    "text": "I WAITED HERE",
+    "encoding": "fullwidth",
+    "note": "$10:9081"
+  },
+  {
+    "offset": "08109E",
+    "length": 10,
+    "text": "HERE",
+    "encoding": "fullwidth",
+    "note": "$10:909E"
+  },
+  {
+    "offset": "0810AC",
+    "length": 26,
+    "text": "PLEASE ADD ME",
+    "encoding": "fullwidth",
+    "note": "$10:90AC"
+  },
+  {
+    "offset": "0810D0",
+    "length": 28,
+    "text": "UNTIL CHANGE",
+    "encoding": "fullwidth",
+    "note": "$10:90D0"
+  },
+  {
+    "offset": "0810ED",
+    "length": 12,
+    "text": "I WAIT",
+    "encoding": "fullwidth",
+    "note": "$10:90ED"
+  },
+  {
+    "offset": "08110C",
+    "length": 16,
+    "text": "I WAITED",
+    "encoding": "fullwidth",
+    "note": "$10:910C"
+  },
+  {
+    "offset": "08112F",
+    "length": 16,
+    "text": "JOINED!",
+    "encoding": "fullwidth",
+    "note": "$10:912F"
+  },
+  {
+    "offset": "081148",
+    "length": 16,
+    "text": "TOO BAD",
+    "encoding": "fullwidth",
+    "note": "$10:9148"
+  },
+  {
+    "offset": "081159",
+    "length": 22,
+    "text": "TOO MANY",
+    "encoding": "fullwidth",
+    "note": "$10:9159"
+  },
+  {
+    "offset": "081173",
+    "length": 32,
+    "text": "FEWER ALLIES",
+    "encoding": "fullwidth",
+    "note": "$10:9173"
+  },
+  {
+    "offset": "081194",
+    "length": 18,
+    "text": "WAITING",
+    "encoding": "fullwidth",
+    "note": "$10:9194"
+  },
+  {
+    "offset": "0811AA",
+    "length": 24,
+    "text": "EERIE AIR",
+    "encoding": "fullwidth",
+    "note": "$10:91AA"
+  },
+  {
+    "offset": "0811CE",
+    "length": 22,
+    "text": "DOOR SHUT",
+    "encoding": "fullwidth",
+    "note": "$10:91CE"
+  },
+  {
+    "offset": "0811EF",
+    "length": 16,
+    "text": "WELCOME!",
+    "encoding": "fullwidth",
+    "note": "$10:91EF"
+  },
+  {
+    "offset": "081200",
+    "length": 26,
+    "text": "LET'S FIGHT!",
+    "encoding": "fullwidth",
+    "note": "$10:9200"
+  },
+  {
+    "offset": "08122F",
+    "length": 24,
+    "text": "HOST COMP",
+    "encoding": "fullwidth",
+    "note": "$10:922F"
+  },
+  {
+    "offset": "081248",
+    "length": 20,
+    "text": "ACCESS OK",
+    "encoding": "fullwidth",
+    "note": "$10:9248"
+  },
+  {
+    "offset": "08125D",
+    "length": 30,
+    "text": "DEVIL ANALYZE",
+    "encoding": "fullwidth",
+    "note": "$10:925D"
+  },
+  {
+    "offset": "08127C",
+    "length": 6,
+    "text": "NOW",
+    "encoding": "fullwidth",
+    "note": "$10:927C"
+  },
+  {
+    "offset": "0812A0",
+    "length": 24,
+    "text": "LIFT STUCK",
+    "encoding": "fullwidth",
+    "note": "$10:92A0"
+  },
+  {
+    "offset": "0812C0",
+    "length": 28,
+    "text": "CHOOSE FLOOR",
+    "encoding": "fullwidth",
+    "note": "$10:92C0"
+  },
+  {
+    "offset": "0812FB",
+    "length": 16,
+    "text": "NEXT: 8F",
+    "encoding": "fullwidth",
+    "note": "$10:92FB"
+  },
+  {
+    "offset": "081318",
+    "length": 16,
+    "text": "NEXT: 7F",
+    "encoding": "fullwidth",
+    "note": "$10:9318"
+  },
+  {
+    "offset": "081335",
+    "length": 16,
+    "text": "NEXT: 6F",
+    "encoding": "fullwidth",
+    "note": "$10:9335"
+  },
+  {
+    "offset": "081352",
+    "length": 16,
+    "text": "NEXT: 5F",
+    "encoding": "fullwidth",
+    "note": "$10:9352"
+  },
+  {
+    "offset": "08136F",
+    "length": 16,
+    "text": "NEXT: 4F",
+    "encoding": "fullwidth",
+    "note": "$10:936F"
+  },
+  {
+    "offset": "08138C",
+    "length": 16,
+    "text": "NEXT: 3F",
+    "encoding": "fullwidth",
+    "note": "$10:938C"
+  },
+  {
+    "offset": "0813A9",
+    "length": 16,
+    "text": "NEXT: 2F",
+    "encoding": "fullwidth",
+    "note": "$10:93A9"
+  },
+  {
+    "offset": "0813C6",
+    "length": 16,
+    "text": "NEXT: 1F",
+    "encoding": "fullwidth",
+    "note": "$10:93C6"
+  },
+  {
+    "offset": "0813E1",
+    "length": 30,
+    "text": "NO LEVEL UP",
+    "encoding": "fullwidth",
+    "note": "$10:93E1"
+  },
+  {
+    "offset": "081400",
+    "length": 20,
+    "text": "FUSE CULT",
+    "encoding": "fullwidth",
+    "note": "$10:9400"
+  },
+  {
+    "offset": "081415",
+    "length": 24,
+    "text": "TO POWER UP",
+    "encoding": "fullwidth",
+    "note": "$10:9415"
+  },
+  {
+    "offset": "081432",
+    "length": 30,
+    "text": "FIRE/WIND/EARTH",
+    "encoding": "fullwidth",
+    "note": "$10:9432"
+  },
+  {
+    "offset": "081451",
+    "length": 30,
+    "text": "SALAMANDER...",
+    "encoding": "fullwidth",
+    "note": "$10:9451"
+  },
+  {
+    "offset": "081470",
+    "length": 30,
+    "text": "UNDINE + RACE",
+    "encoding": "fullwidth",
+    "note": "$10:9470"
+  },
+  {
+    "offset": "08148F",
+    "length": 30,
+    "text": "FUSE WITH DEMON",
+    "encoding": "fullwidth",
+    "note": "$10:948F"
+  },
+  {
+    "offset": "0814AE",
+    "length": 26,
+    "text": "RANK UP ONE",
+    "encoding": "fullwidth",
+    "note": "$10:94AE"
+  },
+  {
+    "offset": "0814CC",
+    "length": 14,
+    "text": "MAGNET",
+    "encoding": "fullwidth",
+    "note": "$10:94CC"
+  },
+  {
+    "offset": "0814DB",
+    "length": 22,
+    "text": "DEMON POWER",
+    "encoding": "fullwidth",
+    "note": "$10:94DB"
+  },
+  {
+    "offset": "0814F5",
+    "length": 14,
+    "text": "SUMMON",
+    "encoding": "fullwidth",
+    "note": "$10:94F5"
+  },
+  {
+    "offset": "081504",
+    "length": 26,
+    "text": "EATS MAGNET",
+    "encoding": "fullwidth",
+    "note": "$10:9504"
+  },
+  {
+    "offset": "08151F",
+    "length": 28,
+    "text": "HP DROPS",
+    "encoding": "fullwidth",
+    "note": "$10:951F"
+  },
+  {
+    "offset": "08153C",
+    "length": 10,
+    "text": "WATCH",
+    "encoding": "fullwidth",
+    "note": "$10:953C"
+  },
+  {
+    "offset": "08154F",
+    "length": 20,
+    "text": "BEAT THEM!",
+    "encoding": "fullwidth",
+    "note": "$10:954F"
+  },
+  {
+    "offset": "08156C",
+    "length": 20,
+    "text": "ALREADY?",
+    "encoding": "fullwidth",
+    "note": "$10:956C"
+  },
+  {
+    "offset": "081584",
+    "length": 32,
+    "text": "ALLY SKILLS",
+    "encoding": "fullwidth",
+    "note": "$10:9584"
+  },
+  {
+    "offset": "0815A5",
+    "length": 30,
+    "text": "THEY DECIDE",
+    "encoding": "fullwidth",
+    "note": "$10:95A5"
+  },
+  {
+    "offset": "0815CF",
+    "length": 28,
+    "text": "INT VS MAGIC",
+    "encoding": "fullwidth",
+    "note": "$10:95CF"
+  },
+  {
+    "offset": "0815EC",
+    "length": 12,
+    "text": "RESIST",
+    "encoding": "fullwidth",
+    "note": "$10:95EC"
+  },
+  {
+    "offset": "0815FD",
+    "length": 24,
+    "text": "LUCK VS GOD",
+    "encoding": "fullwidth",
+    "note": "$10:95FD"
+  },
+  {
+    "offset": "081616",
+    "length": 12,
+    "text": "GUARDS",
+    "encoding": "fullwidth",
+    "note": "$10:9616"
+  },
+  {
+    "offset": "081623",
+    "length": 26,
+    "text": "HARDSHIP HAND",
+    "encoding": "fullwidth",
+    "note": "$10:9623"
+  },
+  {
+    "offset": "08163E",
+    "length": 12,
+    "text": "HELPED",
+    "encoding": "fullwidth",
+    "note": "$10:963E"
+  },
+  {
+    "offset": "081659",
+    "length": 6,
+    "text": "GEM",
+    "encoding": "fullwidth",
+    "note": "$10:9659"
+  },
+  {
+    "offset": "081661",
+    "length": 12,
+    "text": "INSIDE",
+    "encoding": "fullwidth",
+    "note": "$10:9661"
+  },
+  {
+    "offset": "08167C",
+    "length": 14,
+    "text": "OFFER",
+    "encoding": "fullwidth",
+    "note": "$10:967C"
+  },
+  {
+    "offset": "08168B",
+    "length": 16,
+    "text": "BLUE GEM",
+    "encoding": "fullwidth",
+    "note": "$10:968B"
+  },
+  {
+    "offset": "0816A0",
+    "length": 22,
+    "text": "LISTEN, ALL",
+    "encoding": "fullwidth",
+    "note": "$10:96A0"
+  },
+  {
+    "offset": "0816B7",
+    "length": 24,
+    "text": "WAKE UP",
+    "encoding": "fullwidth",
+    "note": "$10:96B7"
+  },
+  {
+    "offset": "0816D0",
+    "length": 10,
+    "text": "STORM",
+    "encoding": "fullwidth",
+    "note": "$10:96D0"
+  },
+  {
+    "offset": "0816DE",
+    "length": 30,
+    "text": "FRONT ROW HURTS",
+    "encoding": "fullwidth",
+    "note": "$10:96DE"
+  },
+  {
+    "offset": "0816FD",
+    "length": 26,
+    "text": "HITS FRONT",
+    "encoding": "fullwidth",
+    "note": "$10:96FD"
+  },
+  {
+    "offset": "081723",
+    "length": 16,
+    "text": "IF GNOME",
+    "encoding": "fullwidth",
+    "note": "$10:9723"
+  },
+  {
+    "offset": "081734",
+    "length": 18,
+    "text": "RAGE GATE",
+    "encoding": "fullwidth",
+    "note": "$10:9734"
+  },
+  {
+    "offset": "081755",
+    "length": 26,
+    "text": "REVIVE GOD",
+    "encoding": "fullwidth",
+    "note": "$10:9755"
+  },
+  {
+    "offset": "081770",
+    "length": 24,
+    "text": "MOLOCH",
+    "encoding": "fullwidth",
+    "note": "$10:9770"
+  },
+  {
+    "offset": "081797",
+    "length": 28,
+    "text": "IZANAGI & IZAN",
+    "encoding": "fullwidth",
+    "note": "$10:9797"
+  },
+  {
+    "offset": "0817B4",
+    "length": 32,
+    "text": "RESCUE THEM NW",
+    "encoding": "fullwidth",
+    "note": "$10:97B4"
+  },
+  {
+    "offset": "0817D5",
+    "length": 24,
+    "text": "GO TO BUDDHA",
+    "encoding": "fullwidth",
+    "note": "$10:97D5"
+  },
+  {
+    "offset": "08180A",
+    "length": 24,
+    "text": "WALL TEXT...",
+    "encoding": "fullwidth",
+    "note": "$10:980A"
+  },
+  {
+    "offset": "081827",
+    "length": 20,
+    "text": "OLD MIKON",
+    "encoding": "fullwidth",
+    "note": "$10:9827"
+  },
+  {
+    "offset": "081846",
+    "length": 12,
+    "text": "NOW?",
+    "encoding": "fullwidth",
+    "note": "$10:9846"
+  },
+  {
+    "offset": "081861",
+    "length": 12,
+    "text": "WAIT",
+    "encoding": "fullwidth",
+    "note": "$10:9861"
+  },
+  {
+    "offset": "081881",
+    "length": 10,
+    "text": "WHAT?",
+    "encoding": "fullwidth",
+    "note": "$10:9881"
+  },
+  {
+    "offset": "08189A",
+    "length": 16,
+    "text": "NO RUSH",
+    "encoding": "fullwidth",
+    "note": "$10:989A"
+  },
+  {
+    "offset": "0818B0",
+    "length": 12,
+    "text": "WAIT",
+    "encoding": "fullwidth",
+    "note": "$10:98B0"
+  },
+  {
+    "offset": "0818E6",
+    "length": 16,
+    "text": "SAW GAME",
+    "encoding": "fullwidth",
+    "note": "$10:98E6"
+  },
+  {
+    "offset": "0818F7",
+    "length": 6,
+    "text": "PAL",
+    "encoding": "fullwidth",
+    "note": "$10:98F7"
+  },
+  {
+    "offset": "081902",
+    "length": 10,
+    "text": "SPOKE",
+    "encoding": "fullwidth",
+    "note": "$10:9902"
+  },
+  {
+    "offset": "081910",
+    "length": 24,
+    "text": "QUITTING?",
+    "encoding": "fullwidth",
+    "note": "$10:9910"
+  },
+  {
+    "offset": "081935",
+    "length": 26,
+    "text": "SHOW MINOTAUR",
+    "encoding": "fullwidth",
+    "note": "$10:9935"
+  },
+  {
+    "offset": "08195A",
+    "length": 28,
+    "text": "YOU BEAT BOSS",
+    "encoding": "fullwidth",
+    "note": "$10:995A"
+  },
+  {
+    "offset": "081997",
+    "length": 16,
+    "text": "SAW GAME",
+    "encoding": "fullwidth",
+    "note": "$10:9997"
+  },
+  {
+    "offset": "0819A8",
+    "length": 6,
+    "text": "PAL",
+    "encoding": "fullwidth",
+    "note": "$10:99A8"
+  },
+  {
+    "offset": "0819B3",
+    "length": 10,
+    "text": "SPOKE",
+    "encoding": "fullwidth",
+    "note": "$10:99B3"
+  },
+  {
+    "offset": "0819C1",
+    "length": 14,
+    "text": "HAHAHA!",
+    "encoding": "fullwidth",
+    "note": "$10:99C1"
+  },
+  {
+    "offset": "0819D0",
+    "length": 32,
+    "text": "TO DIE, WHAT?",
+    "encoding": "fullwidth",
+    "note": "$10:99D0"
+  },
+  {
+    "offset": "0819F1",
+    "length": 12,
+    "text": "JOKE",
+    "encoding": "fullwidth",
+    "note": "$10:99F1"
+  },
+  {
+    "offset": "081A01",
+    "length": 28,
+    "text": "AGAIN?",
+    "encoding": "fullwidth",
+    "note": "$10:9A01"
+  },
+  {
+    "offset": "081A24",
+    "length": 16,
+    "text": "SEE YA",
+    "encoding": "fullwidth",
+    "note": "$10:9A24"
+  },
+  {
+    "offset": "081A73",
+    "length": 16,
+    "text": "LUCK!",
+    "encoding": "fullwidth",
+    "note": "$10:9A73"
+  },
+  {
+    "offset": "081AA0",
+    "length": 28,
+    "text": "I WAITED, BOY!",
+    "encoding": "fullwidth",
+    "note": "$10:9AA0"
+  },
+  {
+    "offset": "081ACF",
+    "length": 20,
+    "text": "GOT GEM",
+    "encoding": "fullwidth",
+    "note": "$10:9ACF"
+  },
+  {
+    "offset": "081AED",
+    "length": 26,
+    "text": "MINOTAUR DEN",
+    "encoding": "fullwidth",
+    "note": "$10:9AED"
+  },
+  {
+    "offset": "081B17",
+    "length": 18,
+    "text": "EVIL IDOL",
+    "encoding": "fullwidth",
+    "note": "$10:9B17"
+  },
+  {
+    "offset": "081B2D",
+    "length": 32,
+    "text": "OFFER TO STATUE?",
+    "encoding": "fullwidth",
+    "note": "$10:9B2D"
+  },
+  {
+    "offset": "081B68",
+    "length": 24,
+    "text": "NO GEM!",
+    "encoding": "fullwidth",
+    "note": "$10:9B68"
+  },
+  {
+    "offset": "081B88",
+    "length": 12,
+    "text": "GEM:",
+    "encoding": "fullwidth",
+    "note": "$10:9B88"
+  },
+  {
+    "offset": "081B95",
+    "length": 14,
+    "text": "OFFERED",
+    "encoding": "fullwidth",
+    "note": "$10:9B95"
+  },
+  {
+    "offset": "081BAA",
+    "length": 30,
+    "text": "STATUE ABSORBS",
+    "encoding": "fullwidth",
+    "note": "$10:9BAA"
+  },
+  {
+    "offset": "081C3B",
+    "length": 30,
+    "text": "NO CHANGE",
+    "encoding": "fullwidth",
+    "note": "$10:9C3B"
+  },
+  {
+    "offset": "081C5F",
+    "length": 24,
+    "text": "NO JEWEL!",
+    "encoding": "fullwidth",
+    "note": "$10:9C5F"
+  },
+  {
     "offset": "081C82",
     "length": 28,
     "text": "Born of fire",

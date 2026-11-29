@@ -52,9 +52,13 @@ resultados de validação. O estado consolidado fica em
   `SAVE`, `ARENA`, `FUSAO 2`, `FUSAO 3`, nomes de itens com preço, ...).
 - Restaurante e velho crítico (`$10:8465-8B87`): 64 entradas
   (`FOIE GRAS`, `EELBOWL`, `C/ TAXA: $2060`, `SO TASTY!`, ...).
-- `script_pt.json`/`script_en.json` passam de 90 para **468 entradas**.
-- A cobertura continua incompleta: **775 runs / ≈7.531 caracteres**
-  ainda em japonês (história principal, NPCs, loot). O pool de batalha
+- NPCs/portas/estátua/quatro crianças/aliada/host/fusão/enigmas/
+  minotauro (`$10:8BB2-9C5F`): 147 entradas (`ENTRAR?`, `ESTATUA
+  DEUSA`, `SO MENTE!`, `NAO SOBE NIVEL`, `OFRECER A IDOLO?`, ...).
+- `script_pt.json`/`script_en.json` passam de 90 para **615 entradas**.
+- A cobertura continua incompleta: **628 runs / ≈6.069 caracteres**
+  ainda em japonês, quase todos na **história principal**
+  (`$10:A221-E671`, 614 runs) e nos fragmentos de loot. O pool de batalha
   `$11:A5A4-B13D` é dados mortos: o `battle_pt.json` já o substitui no
   banco `$29`.
   Mapa e plano em [`script-coverage.md`](script-coverage.md).
@@ -268,15 +272,15 @@ resultados de validação. O estado consolidado fica em
 ## Hashes de referência
 
 - EN `full_names.sfc`:
-  - `07f0743741bc0390e72e6baaa8584e7dbf6bcb62022ad858d436e27b00f55675`
+  - `c1deb75d83a34289c54f4362bafd0999a50d8c62b561e0226b476ce01b90fe24`
 - EN `full_names.bps`:
   - 30.179 bytes
-  - `4ff9ba1b8420877e00c8da537cd40bdab731b113287bc754fafb33fae6e0bf93`
+  - `bf6a3043d218558e9e08f5f36713912d958a71c98840bb345110eb5b270ac5db`
 - PT `pt_full.sfc`:
-  - `a0ac9d017d73c7eefdb5fbd4467a6603de47d2b45212857f81e29fc541165653`
+  - `d243c8479a67422be0c056eb93bbc6aca9c5b3d1934f3d521c679fcf281b1f21`
 - PT `pt_full.bps`:
   - 30.190 bytes
-  - `90a467a699d6211371b821b1d1acad431023d4da345a1c18640ba927b85a8663`
+  - `4759f074db4562e6d3cbe58f6ad40b1bc4e6920e1c3762206096ecc5bf066924`
 - `menu_pt.bps`:
   - 2.517 bytes
   - `f16258388b94daddb944ce6acdda85c410cde3acfd345d306b290a3eba63714b`
@@ -328,7 +332,7 @@ resultados de validação. O estado consolidado fica em
 
 ## Pendências para a próxima revisão
 
-- Script: 775 runs / ≈7.531 caracteres ainda em japonês
+- Script: 628 runs / ≈6.069 caracteres ainda em japonês
   (restaurante, história, menus/magias). Ver `script-coverage.md`.
 - Nomes de itens/equipamentos T3: 298/299 traduzidos; resta apenas o
   placeholder vazio (índice 0).

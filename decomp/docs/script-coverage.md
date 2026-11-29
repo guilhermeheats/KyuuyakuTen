@@ -19,33 +19,34 @@ está nessa união.
 
 - runs extraídos: **1470**
 - offsets traduzidos (união de todos os ficheiros): **785**
-- runs ainda com japonês no ROM final: **906** (≈ 8.5 mil caracteres)
+- runs ainda com japonês no ROM final: **759** (≈ 7 mil caracteres)
 - desses, **131** são o pool de batalha substituído (banco `$29`);
-  o script **vivo** pendente é **775 runs / ≈7.531 caracteres**
+  o script **vivo** pendente é **628 runs / ≈6.069 caracteres**
 
 Distribuição por banco:
 
 | Banco | Runs | Caracteres |
 |---|---:|---:|
-| `$10` | 763 | 7.462 |
+| `$10` | 616 | 6.000 |
 | `$11` | 12 | 69 |
 
 ## Clusters pendentes
 
 | Cluster | Runs | Chars | Primeiro texto |
 |---|---:|---:|---|
-| `$10:8BB2-9C5F` | 148 | 1465 | `中に入りますか？` |
 | `$10:A221-E671` | 614 | 5995 | `今のは何だったのだろう？` |
+| `$10:98DB-98DB` | 1 | 3 | `後ろで` |
 | `$10:E926-E926` | 1 | 2 | `ダ悲` |
 | `$11:8B70-8D6F` | 9 | 53 | `＄５００と「宝玉」を` |
 | `$11:A435-A55A` | 3 | 16 | `を唱えた` (provável resíduo de batalha) |
 
 Notas:
 
-- O restaurante e o velho crítico (`$10:8465-8B87`) já foram
-  traduzidos; `$10:8BB2-9C5F` cobre portas, estátua, as quatro crianças,
-  a aliada misteriosa, o host computer, o tutorial de fusão, os enigmas
-  e o minotauro.
+- O restaurante, o velho crítico (`$10:8465-8B87`) e o bloco de
+  NPCs/portas/estátua/quatro crianças/aliada/fusão/enigmas/minotauro
+  (`$10:8BB2-9C5F`) já foram traduzidos.
+- `$10:98DB` é o fragmento `後ろで` ("behind"), parte de uma composição;
+  fica para a revisão dos fragmentos.
 - O cluster `$10:A221-E671` é a história principal (quatro crianças,
   irmãos Dares/In/Ref/Mel, estátua, minotauro, etc.).
 - `$11:8FED-8FED` é uma cópia de 2 caracteres de `買う` (a versão
@@ -71,8 +72,10 @@ Notas:
   (`$11:8FED-A001`): 188 entradas.
 - Restaurante e velho crítico (`$10:8465-8B87`): 64 entradas
   (`FOIE GRAS`, `EELBOWL`, `WITH TAX: $2060`, `SO TASTY!`, ...).
+- NPCs/portas/estátua/quatro crianças/aliada/host/fusão/enigmas/
+  minotauro (`$10:8BB2-9C5F`): 147 entradas.
 
-`script_pt.json` e `script_en.json` passaram de 90 para **468
+`script_pt.json` e `script_en.json` passaram de 90 para **615
 entradas**.
 
 ## Como continuar
