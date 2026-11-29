@@ -147,6 +147,454 @@
     "note": "$10:8436"
   },
   {
+    "offset": "080465",
+    "length": 32,
+    "text": "NAO GOSTOU?",
+    "encoding": "fullwidth",
+    "note": "$10:8465"
+  },
+  {
+    "offset": "080486",
+    "length": 14,
+    "text": "PENA...",
+    "encoding": "fullwidth",
+    "note": "$10:8486"
+  },
+  {
+    "offset": "08049A",
+    "length": 24,
+    "text": "FOIE GRAS",
+    "encoding": "fullwidth",
+    "note": "$10:849A"
+  },
+  {
+    "offset": "0804B3",
+    "length": 12,
+    "text": "CAVIAR",
+    "encoding": "fullwidth",
+    "note": "$10:84B3"
+  },
+  {
+    "offset": "0804C0",
+    "length": 18,
+    "text": "TRUFA",
+    "encoding": "fullwidth",
+    "note": "$10:84C0"
+  },
+  {
+    "offset": "0804D3",
+    "length": 18,
+    "text": " $2000",
+    "encoding": "fullwidth",
+    "note": "$10:84D3"
+  },
+  {
+    "offset": "0804FC",
+    "length": 12,
+    "text": "ENGUIA",
+    "encoding": "fullwidth",
+    "note": "$10:84FC"
+  },
+  {
+    "offset": "080509",
+    "length": 14,
+    "text": "ENGUIA",
+    "encoding": "fullwidth",
+    "note": "$10:8509"
+  },
+  {
+    "offset": "080518",
+    "length": 16,
+    "text": "GINSENG",
+    "encoding": "fullwidth",
+    "note": "$10:8518"
+  },
+  {
+    "offset": "080529",
+    "length": 18,
+    "text": " $1500",
+    "encoding": "fullwidth",
+    "note": "$10:8529"
+  },
+  {
+    "offset": "080552",
+    "length": 18,
+    "text": "PEGASO",
+    "encoding": "fullwidth",
+    "note": "$10:8552"
+  },
+  {
+    "offset": "080565",
+    "length": 12,
+    "text": "SEREIA",
+    "encoding": "fullwidth",
+    "note": "$10:8565"
+  },
+  {
+    "offset": "080572",
+    "length": 24,
+    "text": "SOPA UNICORN",
+    "encoding": "fullwidth",
+    "note": "$10:8572"
+  },
+  {
+    "offset": "08058B",
+    "length": 20,
+    "text": "FIGADO MAR",
+    "encoding": "fullwidth",
+    "note": "$10:858B"
+  },
+  {
+    "offset": "0805A0",
+    "length": 18,
+    "text": " $3500",
+    "encoding": "fullwidth",
+    "note": "$10:85A0"
+  },
+  {
+    "offset": "0805C9",
+    "length": 14,
+    "text": "PAO",
+    "encoding": "fullwidth",
+    "note": "$10:85C9"
+  },
+  {
+    "offset": "0805D8",
+    "length": 18,
+    "text": " $3000",
+    "encoding": "fullwidth",
+    "note": "$10:85D8"
+  },
+  {
+    "offset": "080601",
+    "length": 18,
+    "text": "INSETO",
+    "encoding": "fullwidth",
+    "note": "$10:8601"
+  },
+  {
+    "offset": "080614",
+    "length": 10,
+    "text": "LARVA",
+    "encoding": "fullwidth",
+    "note": "$10:8614"
+  },
+  {
+    "offset": "08061F",
+    "length": 18,
+    "text": "GRILO",
+    "encoding": "fullwidth",
+    "note": "$10:861F"
+  },
+  {
+    "offset": "080632",
+    "length": 18,
+    "text": "SUSHI",
+    "encoding": "fullwidth",
+    "note": "$10:8632"
+  },
+  {
+    "offset": "080645",
+    "length": 18,
+    "text": " $2500",
+    "encoding": "fullwidth",
+    "note": "$10:8645"
+  },
+  {
+    "offset": "08066E",
+    "length": 22,
+    "text": "ESTA BEM?",
+    "encoding": "fullwidth",
+    "note": "$10:866E"
+  },
+  {
+    "offset": "08068B",
+    "length": 20,
+    "text": "NAO GOSTA?",
+    "encoding": "fullwidth",
+    "note": "$10:868B"
+  },
+  {
+    "offset": "0806A0",
+    "length": 24,
+    "text": "VER MENU",
+    "encoding": "fullwidth",
+    "note": "$10:86A0"
+  },
+  {
+    "offset": "0806B9",
+    "length": 12,
+    "text": "VEJA!",
+    "encoding": "fullwidth",
+    "note": "$10:86B9"
+  },
+  {
+    "offset": "0806E5",
+    "length": 30,
+    "text": "C/ TAXA: $2060",
+    "encoding": "fullwidth",
+    "note": "$10:86E5"
+  },
+  {
+    "offset": "080704",
+    "length": 8,
+    "text": "PAGO",
+    "encoding": "fullwidth",
+    "note": "$10:8704"
+  },
+  {
+    "offset": "08072D",
+    "length": 28,
+    "text": "SOMANDO TAXA.",
+    "encoding": "fullwidth",
+    "note": "$10:872D"
+  },
+  {
+    "offset": "08074C",
+    "length": 18,
+    "text": " $1545",
+    "encoding": "fullwidth",
+    "note": "$10:874C"
+  },
+  {
+    "offset": "08077F",
+    "length": 32,
+    "text": "C/ TAXA: $3605",
+    "encoding": "fullwidth",
+    "note": "$10:877F"
+  },
+  {
+    "offset": "0807C0",
+    "length": 24,
+    "text": "MAIS TAXA...",
+    "encoding": "fullwidth",
+    "note": "$10:87C0"
+  },
+  {
+    "offset": "0807D9",
+    "length": 18,
+    "text": " $3090",
+    "encoding": "fullwidth",
+    "note": "$10:87D9"
+  },
+  {
+    "offset": "08080C",
+    "length": 30,
+    "text": "DESCULPE, TAXA",
+    "encoding": "fullwidth",
+    "note": "$10:880C"
+  },
+  {
+    "offset": "08082B",
+    "length": 18,
+    "text": " $2575",
+    "encoding": "fullwidth",
+    "note": "$10:882B"
+  },
+  {
+    "offset": "080861",
+    "length": 32,
+    "text": "PREPARAR TAKEOUT",
+    "encoding": "fullwidth",
+    "note": "$10:8861"
+  },
+  {
+    "offset": "080882",
+    "length": 32,
+    "text": "AGUARDE",
+    "encoding": "fullwidth",
+    "note": "$10:8882"
+  },
+  {
+    "offset": "0808A5",
+    "length": 18,
+    "text": "PRONTO!",
+    "encoding": "fullwidth",
+    "note": "$10:88A5"
+  },
+  {
+    "offset": "0808B8",
+    "length": 12,
+    "text": "VOLTE!",
+    "encoding": "fullwidth",
+    "note": "$10:88B8"
+  },
+  {
+    "offset": "0808CA",
+    "length": 26,
+    "text": "SEM DINHEIRO?",
+    "encoding": "fullwidth",
+    "note": "$10:88CA"
+  },
+  {
+    "offset": "0808E9",
+    "length": 12,
+    "text": "NAO...",
+    "encoding": "fullwidth",
+    "note": "$10:88E9"
+  },
+  {
+    "offset": "0808F6",
+    "length": 16,
+    "text": "GRATIS?",
+    "encoding": "fullwidth",
+    "note": "$10:88F6"
+  },
+  {
+    "offset": "08090C",
+    "length": 8,
+    "text": "ORA?",
+    "encoding": "fullwidth",
+    "note": "$10:890C"
+  },
+  {
+    "offset": "080915",
+    "length": 20,
+    "text": "SEM ESPACO",
+    "encoding": "fullwidth",
+    "note": "$10:8915"
+  },
+  {
+    "offset": "08092D",
+    "length": 10,
+    "text": "VOLTE",
+    "encoding": "fullwidth",
+    "note": "$10:892D"
+  },
+  {
+    "offset": "08096D",
+    "length": 22,
+    "text": "QUE BOM!",
+    "encoding": "fullwidth",
+    "note": "$10:896D"
+  },
+  {
+    "offset": "080984",
+    "length": 22,
+    "text": "VOCE TEM!",
+    "encoding": "fullwidth",
+    "note": "$10:8984"
+  },
+  {
+    "offset": "08099B",
+    "length": 20,
+    "text": "ME PAGUE!",
+    "encoding": "fullwidth",
+    "note": "$10:899B"
+  },
+  {
+    "offset": "0809B6",
+    "length": 24,
+    "text": "BOA MORTE",
+    "encoding": "fullwidth",
+    "note": "$10:89B6"
+  },
+  {
+    "offset": "0809DA",
+    "length": 16,
+    "text": "OLA!",
+    "encoding": "fullwidth",
+    "note": "$10:89DA"
+  },
+  {
+    "offset": "0809EE",
+    "length": 30,
+    "text": "OUVI FALAR",
+    "encoding": "fullwidth",
+    "note": "$10:89EE"
+  },
+  {
+    "offset": "080A0D",
+    "length": 32,
+    "text": "MAS NADA BOM",
+    "encoding": "fullwidth",
+    "note": "$10:8A0D"
+  },
+  {
+    "offset": "080A2E",
+    "length": 8,
+    "text": "NADA",
+    "encoding": "fullwidth",
+    "note": "$10:8A2E"
+  },
+  {
+    "offset": "080A3A",
+    "length": 28,
+    "text": "TEM COMIDA?",
+    "encoding": "fullwidth",
+    "note": "$10:8A3A"
+  },
+  {
+    "offset": "080A5A",
+    "length": 28,
+    "text": "EU TE LEVO",
+    "encoding": "fullwidth",
+    "note": "$10:8A5A"
+  },
+  {
+    "offset": "080AC1",
+    "length": 28,
+    "text": "COMIDA RUIM!",
+    "encoding": "fullwidth",
+    "note": "$10:8AC1"
+  },
+  {
+    "offset": "080AFF",
+    "length": 6,
+    "text": "OH!",
+    "encoding": "fullwidth",
+    "note": "$10:8AFF"
+  },
+  {
+    "offset": "080B08",
+    "length": 10,
+    "text": "QUE",
+    "encoding": "fullwidth",
+    "note": "$10:8B08"
+  },
+  {
+    "offset": "080B20",
+    "length": 6,
+    "text": "UAU",
+    "encoding": "fullwidth",
+    "note": "$10:8B20"
+  },
+  {
+    "offset": "080B29",
+    "length": 24,
+    "text": "QUE DELICIA",
+    "encoding": "fullwidth",
+    "note": "$10:8B29"
+  },
+  {
+    "offset": "080B45",
+    "length": 22,
+    "text": "COMO PAGO,",
+    "encoding": "fullwidth",
+    "note": "$10:8B45"
+  },
+  {
+    "offset": "080B5C",
+    "length": 16,
+    "text": "TE LEVO",
+    "encoding": "fullwidth",
+    "note": "$10:8B5C"
+  },
+  {
+    "offset": "080B73",
+    "length": 8,
+    "text": "IR?",
+    "encoding": "fullwidth",
+    "note": "$10:8B73"
+  },
+  {
+    "offset": "080B87",
+    "length": 28,
+    "text": "EU TE LEVO",
+    "encoding": "fullwidth",
+    "note": "$10:8B87"
+  },
+  {
     "offset": "081C82",
     "length": 28,
     "text": "Nasci do fogo",

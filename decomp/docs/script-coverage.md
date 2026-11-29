@@ -19,35 +19,44 @@ está nessa união.
 
 - runs extraídos: **1470**
 - offsets traduzidos (união de todos os ficheiros): **785**
-- runs ainda com japonês: **971** (≈ **9.177 caracteres**)
+- runs ainda com japonês no ROM final: **906** (≈ 8.5 mil caracteres)
+- desses, **131** são o pool de batalha substituído (banco `$29`);
+  o script **vivo** pendente é **775 runs / ≈7.531 caracteres**
 
 Distribuição por banco:
 
 | Banco | Runs | Caracteres |
 |---|---:|---:|
-| `$10` | 827 | 8.078 |
-| `$11` | 144 | 1.099 |
+| `$10` | 763 | 7.462 |
+| `$11` | 12 | 69 |
 
 ## Clusters pendentes
 
 | Cluster | Runs | Chars | Primeiro texto |
 |---|---:|---:|---|
-| `$10:8465-9C5F` | 212 | 2081 | `メニューが気にいらないようですね` |
+| `$10:8BB2-9C5F` | 148 | 1465 | `中に入りますか？` |
 | `$10:A221-E671` | 614 | 5995 | `今のは何だったのだろう？` |
 | `$10:E926-E926` | 1 | 2 | `ダ悲` |
 | `$11:8B70-8D6F` | 9 | 53 | `＄５００と「宝玉」を` |
-| `$11:8FED-8FED` | 1 | 2 | `買う` |
-| `$11:A435-B12B` | 134 | 1044 | `を唱えた` |
+| `$11:A435-A55A` | 3 | 16 | `を唱えた` (provável resíduo de batalha) |
 
 Notas:
 
-- O cluster `$10:8465-9C5F` inclui o restaurante (menus, preços,
-  atendimento) e diálogos de NPCs.
+- O restaurante e o velho crítico (`$10:8465-8B87`) já foram
+  traduzidos; `$10:8BB2-9C5F` cobre portas, estátua, as quatro crianças,
+  a aliada misteriosa, o host computer, o tutorial de fusão, os enigmas
+  e o minotauro.
 - O cluster `$10:A221-E671` é a história principal (quatro crianças,
   irmãos Dares/In/Ref/Mel, estátua, minotauro, etc.).
 - `$11:8FED-8FED` é uma cópia de 2 caracteres de `買う` (a versão
   usada, com espaço, já está traduzida em `menu_pt.json`).
-- `$11:A435-B12B` são mensagens de batalha/magias e nomes.
+- `$11:A435-B12B` contém a tabela/pool **original** de batalha
+  (`$11:A5A4` tabela, `$11:A6C6-B13D` pool). O `patch_battle.py` repacka
+  essas mensagens traduzidas para o banco `$29` e redireciona o setup;
+  o ROM final mostra `APARECEU!`/`COMANDO?` do banco `$29`. Este cluster
+  é, portanto, **dados mortos** no ROM final e não precisa de tradução.
+  Restam apenas 3 fragmentos antes da tabela (`を唱えた`,
+  `の必要はない` ×2), também substituídos pelo caminho de batalha.
 - Os 9 runs de `$11:8B70-8D6F` são **fragmentos dinâmicos** de loot
   (`」を`, `手に入れた`, `＄５００と「宝玉」を`). A tradução tem de
   respeitar a ordem dos fragmentos e o placeholder `<01 05>` do nome do
@@ -60,8 +69,10 @@ Notas:
 - Descrições de itens especiais (`$11:C6EB-C9F3`): 23 entradas.
 - Menus/compras, personagens de bar, equipamentos e diálogos de fusão
   (`$11:8FED-A001`): 188 entradas.
+- Restaurante e velho crítico (`$10:8465-8B87`): 64 entradas
+  (`FOIE GRAS`, `EELBOWL`, `WITH TAX: $2060`, `SO TASTY!`, ...).
 
-`script_pt.json` e `script_en.json` passaram de 90 para **404
+`script_pt.json` e `script_en.json` passaram de 90 para **468
 entradas**.
 
 ## Como continuar

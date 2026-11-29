@@ -50,9 +50,13 @@ resultados de validação. O estado consolidado fica em
 - Menus/compras, personagens de bar, equipamentos e diálogos de fusão
   (`$11:8FED-A001`): 188 entradas (`BUY`/`VEND`, `ESTADO`, `TELEP`,
   `SAVE`, `ARENA`, `FUSAO 2`, `FUSAO 3`, nomes de itens com preço, ...).
-- `script_pt.json`/`script_en.json` passam de 90 para **404 entradas**.
-- A cobertura continua incompleta: **971 runs / ≈9.177 caracteres**
-  ainda em japonês (restaurante, história principal, magias).
+- Restaurante e velho crítico (`$10:8465-8B87`): 64 entradas
+  (`FOIE GRAS`, `EELBOWL`, `C/ TAXA: $2060`, `SO TASTY!`, ...).
+- `script_pt.json`/`script_en.json` passam de 90 para **468 entradas**.
+- A cobertura continua incompleta: **775 runs / ≈7.531 caracteres**
+  ainda em japonês (história principal, NPCs, loot). O pool de batalha
+  `$11:A5A4-B13D` é dados mortos: o `battle_pt.json` já o substitui no
+  banco `$29`.
   Mapa e plano em [`script-coverage.md`](script-coverage.md).
 
 ### Menu e UI
@@ -264,15 +268,15 @@ resultados de validação. O estado consolidado fica em
 ## Hashes de referência
 
 - EN `full_names.sfc`:
-  - `786b5a9a994a6c3d6b668db0148fbb08b39cdadf3cfad2a3d37dae9da37ddafe`
+  - `07f0743741bc0390e72e6baaa8584e7dbf6bcb62022ad858d436e27b00f55675`
 - EN `full_names.bps`:
   - 30.179 bytes
-  - `15be8d78c66a7bf1817b6e981bc2b56b88ed922416e101b9246ab0b5c58a7b4c`
+  - `4ff9ba1b8420877e00c8da537cd40bdab731b113287bc754fafb33fae6e0bf93`
 - PT `pt_full.sfc`:
-  - `d9ade12653f436432abbf7d50ab94d5500e1a0a800d075a6da9403e08314c6ff`
+  - `a0ac9d017d73c7eefdb5fbd4467a6603de47d2b45212857f81e29fc541165653`
 - PT `pt_full.bps`:
   - 30.190 bytes
-  - `cc7063a5016041899d400a496d93ea462c9888ada7ef6ed7a427c76a22abe898`
+  - `90a467a699d6211371b821b1d1acad431023d4da345a1c18640ba927b85a8663`
 - `menu_pt.bps`:
   - 2.517 bytes
   - `f16258388b94daddb944ce6acdda85c410cde3acfd345d306b290a3eba63714b`
@@ -324,7 +328,7 @@ resultados de validação. O estado consolidado fica em
 
 ## Pendências para a próxima revisão
 
-- Script: 971 runs / ≈9.177 caracteres ainda em japonês
+- Script: 775 runs / ≈7.531 caracteres ainda em japonês
   (restaurante, história, menus/magias). Ver `script-coverage.md`.
 - Nomes de itens/equipamentos T3: 298/299 traduzidos; resta apenas o
   placeholder vazio (índice 0).

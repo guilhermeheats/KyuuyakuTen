@@ -13,20 +13,20 @@ resumo de revisão; os detalhes de implementação ficam em
 
 Hashes do build PT atual:
 
-- ROM `d9ade12653f436432abbf7d50ab94d5500e1a0a800d075a6da9403e08314c6ff`
-- BPS `cc7063a5016041899d400a496d93ea462c9888ada7ef6ed7a427c76a22abe898`
+- ROM `a0ac9d017d73c7eefdb5fbd4467a6603de47d2b45212857f81e29fc541165653`
+- BPS `90a467a699d6211371b821b1d1acad431023d4da345a1c18640ba927b85a8663`
   (30.190 bytes)
 - `menu_pt.bps` 2.517 bytes
 
 Hashes do build EN atual:
 
-- ROM `786b5a9a994a6c3d6b668db0148fbb08b39cdadf3cfad2a3d37dae9da37ddafe`
-- BPS `15be8d78c66a7bf1817b6e981bc2b56b88ed922416e101b9246ab0b5c58a7b4c`
+- ROM `07f0743741bc0390e72e6baaa8584e7dbf6bcb62022ad858d436e27b00f55675`
+- BPS `4ff9ba1b8420877e00c8da537cd40bdab731b113287bc754fafb33fae6e0bf93`
   (30.179 bytes)
 
 O build PT usa:
 - UI/menu PT-BR (`menu_pt.json`, 146 entradas);
-- script PT-BR (`script_pt.json`, 404 entradas; cobertura parcial, ver
+- script PT-BR (`script_pt.json`, 468 entradas; cobertura parcial, ver
   [`script-coverage.md`](script-coverage.md));
 - criação de personagem e abertura do banco `$05`
   (`startup_pt.json`, 42 entradas + `startup_raw.json`);
@@ -89,8 +89,8 @@ O build PT usa:
 ## Ainda pendente
 
 **Script incompleto.** A união de todos os ficheiros de tradução cobre
-599 dos 1470 runs extraídos; restam **971 runs em japonês**
-(≈ 9.177 caracteres), sobretudo no restaurante/história (`$10`) e em
+599 dos 1470 runs extraídos; restam **906 runs em japonês**
+(≈ 8.5 mil caracteres), dos quais 131 são o pool de batalha substituído, sobretudo no restaurante/história (`$10`) e em
 menus/magias (`$11`). O mapa detalhado e o plano estão em
 [`script-coverage.md`](script-coverage.md).
 
@@ -160,4 +160,9 @@ cmake --build build-debug -j"$(nproc)"
 ```
 
 O binário `build-debug/KyuuyakuTen-translated` carrega o gate SHA da ROM
-PT final; `build-debug/KyuuyakuTen` é a referência original.
+PT final; `build-debug/KyuuyakuTen` é a referência original. **Nota:** o
+`src/gen` atual foi gerado a partir da ROM japonesa; enquanto não for
+regerado a partir de `full_pt.sfc`, os patches de **código** de
+batalha/nomes (AOT) não aparecem no recomp (a batalha mostra o texto
+japonês original). O ROM e o BPS já estão corretos — a batalha traduzida
+vive no banco `$29`.
