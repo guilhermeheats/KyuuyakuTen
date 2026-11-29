@@ -1442,6 +1442,13 @@
     "note": "$10:98B0"
   },
   {
+    "offset": "0818DB",
+    "length": 6,
+    "text": "BY ",
+    "encoding": "fullwidth",
+    "note": "$10:98DB"
+  },
+  {
     "offset": "0818E6",
     "length": 16,
     "text": "SAW GAME",
@@ -5131,6 +5138,13 @@
     "note": "$10:D3FC"
   },
   {
+    "offset": "08542E",
+    "length": 14,
+    "text": "」 GOT",
+    "encoding": "fullwidth",
+    "note": "$10:D42E"
+  },
+  {
     "offset": "085440",
     "length": 12,
     "text": "PLEASE",
@@ -6293,6 +6307,13 @@
     "note": "$10:E671"
   },
   {
+    "offset": "086926",
+    "length": 4,
+    "text": "..",
+    "encoding": "fullwidth",
+    "note": "$10:E926"
+  },
+  {
     "offset": "088038",
     "length": 22,
     "text": "MAINTENANCE",
@@ -6923,6 +6944,27 @@
     "note": "$11:8B29"
   },
   {
+    "offset": "088B70",
+    "length": 20,
+    "text": "$500+JEWEL",
+    "encoding": "fullwidth",
+    "note": "$11:8B70"
+  },
+  {
+    "offset": "088B85",
+    "length": 10,
+    "text": "GOT",
+    "encoding": "fullwidth",
+    "note": "$11:8B85"
+  },
+  {
+    "offset": "088B9B",
+    "length": 30,
+    "text": "$500+JEWEL, BUT",
+    "encoding": "fullwidth",
+    "note": "$11:8B9B"
+  },
+  {
     "offset": "088BBA",
     "length": 18,
     "text": "BAG FULL!",
@@ -6942,6 +6984,27 @@
     "text": "OPEN?",
     "encoding": "fullwidth",
     "note": "$11:8BE3"
+  },
+  {
+    "offset": "088C12",
+    "length": 4,
+    "text": "」",
+    "encoding": "fullwidth",
+    "note": "$11:8C12"
+  },
+  {
+    "offset": "088C17",
+    "length": 10,
+    "text": "GOT",
+    "encoding": "fullwidth",
+    "note": "$11:8C17"
+  },
+  {
+    "offset": "088C2B",
+    "length": 4,
+    "text": "」",
+    "encoding": "fullwidth",
+    "note": "$11:8C2B"
   },
   {
     "offset": "088C30",
@@ -7007,6 +7070,13 @@
     "note": "$11:8CF8"
   },
   {
+    "offset": "088D23",
+    "length": 10,
+    "text": "GOT",
+    "encoding": "fullwidth",
+    "note": "$11:8D23"
+  },
+  {
     "offset": "088D35",
     "length": 8,
     "text": "BOX!",
@@ -7019,6 +7089,20 @@
     "text": "OPEN?",
     "encoding": "fullwidth",
     "note": "$11:8D40"
+  },
+  {
+    "offset": "088D66",
+    "length": 8,
+    "text": "MAG",
+    "encoding": "fullwidth",
+    "note": "$11:8D66"
+  },
+  {
+    "offset": "088D6F",
+    "length": 10,
+    "text": "GOT",
+    "encoding": "fullwidth",
+    "note": "$11:8D6F"
   },
   {
     "offset": "088D96",
@@ -8342,6 +8426,27 @@
     "text": " SHOW FUSION",
     "encoding": "fullwidth",
     "note": "$11:A001"
+  },
+  {
+    "offset": "08A435",
+    "length": 8,
+    "text": "CAST",
+    "encoding": "fullwidth",
+    "note": "$11:A435"
+  },
+  {
+    "offset": "08A4E5",
+    "length": 12,
+    "text": "NO USE",
+    "encoding": "fullwidth",
+    "note": "$11:A4E5"
+  },
+  {
+    "offset": "08A55A",
+    "length": 12,
+    "text": "NO USE",
+    "encoding": "fullwidth",
+    "note": "$11:A55A"
   },
   {
     "offset": "08A6CA",

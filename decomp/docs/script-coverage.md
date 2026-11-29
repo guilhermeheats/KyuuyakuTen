@@ -18,28 +18,28 @@ está nessa união.
 ## Estado atual
 
 - runs extraídos: **1470**
-- runs com japonês no ROM final: **146**
-- desses, **131** são o pool de batalha substituído (banco `$29`)
-- **script vivo pendente: 15 runs / 81 caracteres**
+- runs com japonês no ROM final: **131**
+- **script vivo pendente: 0 runs**
 
-A **história principal está traduzida**. Os 15 runs restantes são apenas
-fragmentos conectores de loot e resíduo de batalha:
+Os 131 runs restantes são exclusivamente o **pool de batalha original**
+`$11:A5A4-B13D`, que o `patch_battle.py` substitui por `battle_pt.json`
+no banco `$29`. Não são texto visível no ROM final.
 
-| Endereço | Texto | Nota |
-|---|---|---|
-| `$10:98DB` | `後ろで` | fragmento de composição |
-| `$10:D42E` | `」を手に入れた` | conector de loot (duplicado) |
-| `$10:E926` | `ダ悲` | resíduo de 2 caracteres |
-| `$11:8B70-8D6F` | `＄５００と「宝玉」を`, `」を`, `手に入れた`, `ＭＡＧを` | loot dinâmico |
-| `$11:A435-A55A` | `を唱えた`, `の必要はない` | resíduo de batalha (banco `$29`) |
+A **tradução do texto visível está completa**: história, menus, lojas,
+itens, descrições, batalha, status, criação, lenda, NPCs e fragmentos de
+loot foram traduzidos em EN e PT-BR.
 
-### Loot dinâmico
+### Fragmentos de loot (resolvidos)
 
-Os fragmentos de `$11:8B70-8D6F` intercalam com o placeholder `<01 05>`
-do nome do item e com `<01 02>/<01 03>` de início/fim. A tradução tem de
-respeitar a ordem fixa do motor (nome do item + sufixo), por isso ficam
-para uma passagem dedicada; o texto visível dos baús usa também as
-mensagens estáticas já traduzidas (`BAU!`, `ABRIR?`, `VAZIO`...).
+Os conectores de loot em `$11:8B70-8D6F` foram traduzidos respeitando a
+ordem fixa do motor:
+
+- `＄５００と「宝玉」を` / `手に入れた` → `$500+JOIA` / `PEGOU`;
+- `」を` → `」` (mantém as aspas japonesas em torno do nome dinâmico
+  `<01 05>`);
+- `ＭＡＧを` / `手に入れた` → `MAG` / `PEGOU`;
+- `」を手に入れた` → `」 PEGOU`;
+- `後ろで` / `ダ悲` → `BY ` / `..` (fragmentos residuais).
 
 ### Concluído ao longo das passagens
 
@@ -51,17 +51,13 @@ mensagens estáticas já traduzidas (`BAU!`, `ABRIR?`, `VAZIO`...).
   (`$10:8BB2-9C5F`).
 - História principal em quatro arcos (`$10:A221-E671`).
 
-`script_pt.json` e `script_en.json` passaram de 90 para **1231
+`script_pt.json` e `script_en.json` passaram de 90 para **1246
 entradas**.
 
 ## Como continuar
 
-1. Fragments de loot (`$11:8B70-8D6F`): traduzir respeitando a ordem
-   fixa do motor (`<01 05>` = nome do item, `<01 02>/<01 03>` =
-   início/fim). Testar visualmente num baú.
-2. Resíduo de batalha (`$11:A435-A55A`): confirmar que o banco `$29`
-   o substitui e remover da lista se for dados mortos.
-3. Regenerar o recomp a partir de `full_pt.sfc` para validar batalha e
-   nomes AOT no oráculo.
-4. Página 8x8 com acentos para PT-BR completo.
-5. MT2.
+1. Regenerar o recomp a partir de `full_pt.sfc` para validar batalha e
+   nomes AOT no oráculo (o código AOT atual vem da ROM japonesa).
+2. Página 8x8 com acentos para PT-BR completo.
+3. Revisão de terminologia e validação cena a cena no recomp.
+4. MT2.

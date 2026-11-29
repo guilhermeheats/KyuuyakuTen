@@ -13,20 +13,20 @@ resumo de revisão; os detalhes de implementação ficam em
 
 Hashes do build PT atual:
 
-- ROM `bc6610fb4c761128057bcc4a15ea3036d6c42e258c6addc840244c8f0fa34412`
-- BPS `374c6db523703047c68f93fa0cee5d9b64812fa1e0d103fe16d5794b2504136e`
+- ROM `0183d115786ca2ab48fdc595a7704facf346894749e9041fa435ca26f15b94d2`
+- BPS `92b4aeed0dd5d3d1f989998256ae3257d12dccc63f084f3fdea75b46b6df73a5`
   (30.190 bytes)
 - `menu_pt.bps` 2.517 bytes
 
 Hashes do build EN atual:
 
-- ROM `ab4bea8d76733fb3ba61022eec2cace274ac1c502ea2dda6e91d7e8f458859f4`
-- BPS `8a7a4326804843278aa25fe7a04b63083d47ace6654c35a335d9f825c2a5fb6b`
+- ROM `18fc3c466ebaa2cf2499c56052b25595e87a791be5ce9672a11acc52cafe9cd7`
+- BPS `7b87489190342f5c8348869fcccb0ce57b20fa76171cb8d3800a112b24b34c18`
   (30.179 bytes)
 
 O build PT usa:
 - UI/menu PT-BR (`menu_pt.json`, 146 entradas);
-- script PT-BR (`script_pt.json`, 1231 entradas; cobertura parcial, ver
+- script PT-BR (`script_pt.json`, 1246 entradas; cobertura parcial, ver
   [`script-coverage.md`](script-coverage.md));
 - criação de personagem e abertura do banco `$05`
   (`startup_pt.json`, 42 entradas + `startup_raw.json`);
@@ -88,12 +88,10 @@ O build PT usa:
 
 ## Ainda pendente
 
-**Script: história principal traduzida.** Restam apenas **15 runs /
-81 caracteres**, todos fragmentos conectores de loot (`」を`,
-`手に入れた`, `＄５００と「宝玉」を`, `ＭＡＧを`) e resíduo de
-batalha. O pool `$11:A5A4-B13D` é dados mortos (substituído por
-`battle_pt.json` no banco `$29`). Detalhes em
-[`script-coverage.md`](script-coverage.md).
+**Script: 100% traduzido.** Zero runs vivos em japonês. Os 131 runs
+que restam no ROM são apenas o pool de batalha original
+`$11:A5A4-B13D`, dados mortos substituídos por `battle_pt.json` no
+banco `$29`. Detalhes em [`script-coverage.md`](script-coverage.md).
 
 1. Nomes próprios dos demônios: mantidos em EN/romaji.
 2. Página 8x8 com minúsculas/acentos para PT-BR completo.
