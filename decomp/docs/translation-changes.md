@@ -76,6 +76,16 @@ resultados de validação. O estado consolidado fica em
   `battle_pt.json` no banco `$29`. Mapa em
   [`script-coverage.md`](script-coverage.md).
 
+### Recomp AOT (regenerado)
+
+- O `src/gen` foi regenerado a partir de `full_pt.sfc` (PT) e
+  `full_names.sfc` (EN), com rebuild do `build-debug`.
+- `KyuuyakuTen-translated` e `KyuuyakuTen-english` carregam os gates
+  das ROMs finais e o AOT respetivo.
+- Batalha validada: PT `ATACAR / MAGIA / ITEM / GUARDA`,
+  `FAZ O QUE?`; EN `ATTACK / MAGIC / ITEM / DEFEND`,
+  `Is this okay?`. O `src/gen` fica em PT.
+
 ### Menu e UI
 
 - Menu principal: `COMP / MAGIA / ITEM / ESTADO`.

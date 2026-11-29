@@ -158,10 +158,23 @@ tools/regen.sh --rom decomp/build/rom/full_pt.sfc --no-verify
 cmake --build build-debug -j"$(nproc)"
 ```
 
-O binário `build-debug/KyuuyakuTen-translated` carrega o gate SHA da ROM
-PT final; `build-debug/KyuuyakuTen` é a referência original. **Nota:** o
-`src/gen` atual foi gerado a partir da ROM japonesa; enquanto não for
-regerado a partir de `full_pt.sfc`, os patches de **código** de
-batalha/nomes (AOT) não aparecem no recomp (a batalha mostra o texto
-japonês original). O ROM e o BPS já estão corretos — a batalha traduzida
-vive no banco `$29`.
+O AOT foi regenerado a partir da ROM alvo e recompilado:
+
+```bash
+# PT
+tools/regen.sh --rom decomp/build/rom/full_pt.sfc --no-verify
+cmake --build build-debug -j"$(nproc)"
+# EN (idem, com full_names.sfc)
+tools/regen.sh --rom decomp/build/rom/full_names.sfc --no-verify
+cmake --build build-debug -j"$(nproc)"
+```
+
+Os binários `build-debug/KyuuyakuTen-translated` (gate PT) e
+`build-debug/KyuuyakuTen-english` (gate EN) carregam o AOT respetivo; o
+`src/gen` fica com o último regen (PT). Validado no recomp:
+
+- PT: batalha `ATACAR / MAGIA / ITEM / GUARDA`, `FAZ O QUE?`;
+- EN: batalha `ATTACK / MAGIC / ITEM / DEFEND`, `Is this okay?`.
+
+A mensagem inicial de um save state pode aparecer em japonês (está
+bufferizada no próprio save); as mensagens seguintes saem traduzidas.
