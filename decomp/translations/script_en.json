@@ -1239,6 +1239,1322 @@
     "note": "$11:8D96"
   },
   {
+    "offset": "088FF9",
+    "length": 18,
+    "text": " STATUS",
+    "encoding": "fullwidth",
+    "note": "$11:8FF9"
+  },
+  {
+    "offset": "08900C",
+    "length": 10,
+    "text": " EXIT",
+    "encoding": "fullwidth",
+    "note": "$11:900C"
+  },
+  {
+    "offset": "089017",
+    "length": 8,
+    "text": "SUIT",
+    "encoding": "fullwidth",
+    "note": "$11:9017"
+  },
+  {
+    "offset": "089020",
+    "length": 12,
+    "text": "HELMET",
+    "encoding": "fullwidth",
+    "note": "$11:9020"
+  },
+  {
+    "offset": "08902D",
+    "length": 10,
+    "text": "GLOVE",
+    "encoding": "fullwidth",
+    "note": "$11:902D"
+  },
+  {
+    "offset": "089038",
+    "length": 8,
+    "text": "BOOT",
+    "encoding": "fullwidth",
+    "note": "$11:9038"
+  },
+  {
+    "offset": "089041",
+    "length": 26,
+    "text": " SUPRMILK $10",
+    "encoding": "fullwidth",
+    "note": "$11:9041"
+  },
+  {
+    "offset": "08905C",
+    "length": 26,
+    "text": "MAGFIZZ $32",
+    "encoding": "fullwidth",
+    "note": "$11:905C"
+  },
+  {
+    "offset": "089077",
+    "length": 26,
+    "text": "MIRACDRK $40",
+    "encoding": "fullwidth",
+    "note": "$11:9077"
+  },
+  {
+    "offset": "089092",
+    "length": 8,
+    "text": " MAN",
+    "encoding": "fullwidth",
+    "note": "$11:9092"
+  },
+  {
+    "offset": "08909B",
+    "length": 20,
+    "text": "LONGHAIR",
+    "encoding": "fullwidth",
+    "note": "$11:909B"
+  },
+  {
+    "offset": "0890B0",
+    "length": 22,
+    "text": " SHORT HAIR",
+    "encoding": "fullwidth",
+    "note": "$11:90B0"
+  },
+  {
+    "offset": "0890C7",
+    "length": 12,
+    "text": " GIRL",
+    "encoding": "fullwidth",
+    "note": "$11:90C7"
+  },
+  {
+    "offset": "0890D4",
+    "length": 12,
+    "text": " WATCH",
+    "encoding": "fullwidth",
+    "note": "$11:90D4"
+  },
+  {
+    "offset": "0890E1",
+    "length": 10,
+    "text": "SKIP",
+    "encoding": "fullwidth",
+    "note": "$11:90E1"
+  },
+  {
+    "offset": "0890EC",
+    "length": 8,
+    "text": "LOOK",
+    "encoding": "fullwidth",
+    "note": "$11:90EC"
+  },
+  {
+    "offset": "0890F5",
+    "length": 12,
+    "text": " TELEP",
+    "encoding": "fullwidth",
+    "note": "$11:90F5"
+  },
+  {
+    "offset": "089102",
+    "length": 12,
+    "text": "FILE1",
+    "encoding": "fullwidth",
+    "note": "$11:9102"
+  },
+  {
+    "offset": "08910F",
+    "length": 12,
+    "text": "FILE2",
+    "encoding": "fullwidth",
+    "note": "$11:910F"
+  },
+  {
+    "offset": "08911C",
+    "length": 10,
+    "text": " SAVE",
+    "encoding": "fullwidth",
+    "note": "$11:911C"
+  },
+  {
+    "offset": "089127",
+    "length": 14,
+    "text": " ARENA",
+    "encoding": "fullwidth",
+    "note": "$11:9127"
+  },
+  {
+    "offset": "089136",
+    "length": 14,
+    "text": " RULES",
+    "encoding": "fullwidth",
+    "note": "$11:9136"
+  },
+  {
+    "offset": "089145",
+    "length": 8,
+    "text": "EXIT",
+    "encoding": "fullwidth",
+    "note": "$11:9145"
+  },
+  {
+    "offset": "08914E",
+    "length": 14,
+    "text": " AGAIN",
+    "encoding": "fullwidth",
+    "note": "$11:914E"
+  },
+  {
+    "offset": "08915D",
+    "length": 12,
+    "text": " GIVE",
+    "encoding": "fullwidth",
+    "note": "$11:915D"
+  },
+  {
+    "offset": "08916A",
+    "length": 12,
+    "text": " CALM",
+    "encoding": "fullwidth",
+    "note": "$11:916A"
+  },
+  {
+    "offset": "089177",
+    "length": 10,
+    "text": " TALK",
+    "encoding": "fullwidth",
+    "note": "$11:9177"
+  },
+  {
+    "offset": "089182",
+    "length": 10,
+    "text": "PRESS",
+    "encoding": "fullwidth",
+    "note": "$11:9182"
+  },
+  {
+    "offset": "08918D",
+    "length": 12,
+    "text": " SMILE",
+    "encoding": "fullwidth",
+    "note": "$11:918D"
+  },
+  {
+    "offset": "08919A",
+    "length": 14,
+    "text": " STOW",
+    "encoding": "fullwidth",
+    "note": "$11:919A"
+  },
+  {
+    "offset": "0891A9",
+    "length": 8,
+    "text": "NEAR",
+    "encoding": "fullwidth",
+    "note": "$11:91A9"
+  },
+  {
+    "offset": "0891B2",
+    "length": 26,
+    "text": " JACK $100",
+    "encoding": "fullwidth",
+    "note": "$11:91B2"
+  },
+  {
+    "offset": "0891CD",
+    "length": 26,
+    "text": " BRONZE $200",
+    "encoding": "fullwidth",
+    "note": "$11:91CD"
+  },
+  {
+    "offset": "0891E8",
+    "length": 26,
+    "text": "SCIMITAR $400",
+    "encoding": "fullwidth",
+    "note": "$11:91E8"
+  },
+  {
+    "offset": "089203",
+    "length": 28,
+    "text": " BROAD $1500",
+    "encoding": "fullwidth",
+    "note": "$11:9203"
+  },
+  {
+    "offset": "089220",
+    "length": 26,
+    "text": "BATSUIT $200",
+    "encoding": "fullwidth",
+    "note": "$11:9220"
+  },
+  {
+    "offset": "08923B",
+    "length": 14,
+    "text": "HAPPY",
+    "encoding": "fullwidth",
+    "note": "$11:923B"
+  },
+  {
+    "offset": "08924A",
+    "length": 16,
+    "text": "HELMET",
+    "encoding": "fullwidth",
+    "note": "$11:924A"
+  },
+  {
+    "offset": "08925B",
+    "length": 8,
+    "text": "GIRL",
+    "encoding": "fullwidth",
+    "note": "$11:925B"
+  },
+  {
+    "offset": "089264",
+    "length": 14,
+    "text": "GENKI",
+    "encoding": "fullwidth",
+    "note": "$11:9264"
+  },
+  {
+    "offset": "089273",
+    "length": 10,
+    "text": "SHADY",
+    "encoding": "fullwidth",
+    "note": "$11:9273"
+  },
+  {
+    "offset": "08927E",
+    "length": 8,
+    "text": " YOU",
+    "encoding": "fullwidth",
+    "note": "$11:927E"
+  },
+  {
+    "offset": "089287",
+    "length": 12,
+    "text": "ELDER",
+    "encoding": "fullwidth",
+    "note": "$11:9287"
+  },
+  {
+    "offset": "089294",
+    "length": 10,
+    "text": "DECAY",
+    "encoding": "fullwidth",
+    "note": "$11:9294"
+  },
+  {
+    "offset": "08929F",
+    "length": 10,
+    "text": " BALD",
+    "encoding": "fullwidth",
+    "note": "$11:929F"
+  },
+  {
+    "offset": "0892AA",
+    "length": 8,
+    "text": "PAL",
+    "encoding": "fullwidth",
+    "note": "$11:92AA"
+  },
+  {
+    "offset": "0892B3",
+    "length": 12,
+    "text": " RISKY",
+    "encoding": "fullwidth",
+    "note": "$11:92B3"
+  },
+  {
+    "offset": "0892C0",
+    "length": 24,
+    "text": " QUIT DB",
+    "encoding": "fullwidth",
+    "note": "$11:92C0"
+  },
+  {
+    "offset": "0892D9",
+    "length": 14,
+    "text": "CORE",
+    "encoding": "fullwidth",
+    "note": "$11:92D9"
+  },
+  {
+    "offset": "0892E8",
+    "length": 12,
+    "text": "BELL",
+    "encoding": "fullwidth",
+    "note": "$11:92E8"
+  },
+  {
+    "offset": "0892F5",
+    "length": 8,
+    "text": "SOMA",
+    "encoding": "fullwidth",
+    "note": "$11:92F5"
+  },
+  {
+    "offset": "0892FE",
+    "length": 12,
+    "text": "PETRA",
+    "encoding": "fullwidth",
+    "note": "$11:92FE"
+  },
+  {
+    "offset": "089314",
+    "length": 10,
+    "text": "THUND",
+    "encoding": "fullwidth",
+    "note": "$11:9314"
+  },
+  {
+    "offset": "08931F",
+    "length": 18,
+    "text": "MUSC DRK",
+    "encoding": "fullwidth",
+    "note": "$11:931F"
+  },
+  {
+    "offset": "089332",
+    "length": 14,
+    "text": "ELIXIR",
+    "encoding": "fullwidth",
+    "note": "$11:9332"
+  },
+  {
+    "offset": "089341",
+    "length": 12,
+    "text": "DEMONC",
+    "encoding": "fullwidth",
+    "note": "$11:9341"
+  },
+  {
+    "offset": "08934E",
+    "length": 16,
+    "text": "DBUSTER",
+    "encoding": "fullwidth",
+    "note": "$11:934E"
+  },
+  {
+    "offset": "08935F",
+    "length": 12,
+    "text": " LEAVE",
+    "encoding": "fullwidth",
+    "note": "$11:935F"
+  },
+  {
+    "offset": "08936C",
+    "length": 16,
+    "text": "SAVE LOG",
+    "encoding": "fullwidth",
+    "note": "$11:936C"
+  },
+  {
+    "offset": "08937D",
+    "length": 6,
+    "text": "YES",
+    "encoding": "fullwidth",
+    "note": "$11:937D"
+  },
+  {
+    "offset": "089384",
+    "length": 6,
+    "text": "ATK",
+    "encoding": "fullwidth",
+    "note": "$11:9384"
+  },
+  {
+    "offset": "08939F",
+    "length": 14,
+    "text": "DELIDIN",
+    "encoding": "fullwidth",
+    "note": "$11:939F"
+  },
+  {
+    "offset": "0893AE",
+    "length": 14,
+    "text": "STAMINA",
+    "encoding": "fullwidth",
+    "note": "$11:93AE"
+  },
+  {
+    "offset": "0893BD",
+    "length": 16,
+    "text": "UMA DISH",
+    "encoding": "fullwidth",
+    "note": "$11:93BD"
+  },
+  {
+    "offset": "0893CE",
+    "length": 14,
+    "text": "EUCALIP",
+    "encoding": "fullwidth",
+    "note": "$11:93CE"
+  },
+  {
+    "offset": "0893DD",
+    "length": 18,
+    "text": "GORGEOUS",
+    "encoding": "fullwidth",
+    "note": "$11:93DD"
+  },
+  {
+    "offset": "0893F0",
+    "length": 8,
+    "text": "DARS",
+    "encoding": "fullwidth",
+    "note": "$11:93F0"
+  },
+  {
+    "offset": "0893F9",
+    "length": 8,
+    "text": "GIML",
+    "encoding": "fullwidth",
+    "note": "$11:93F9"
+  },
+  {
+    "offset": "089402",
+    "length": 8,
+    "text": "ZAIN",
+    "encoding": "fullwidth",
+    "note": "$11:9402"
+  },
+  {
+    "offset": "08940B",
+    "length": 8,
+    "text": "ALEF",
+    "encoding": "fullwidth",
+    "note": "$11:940B"
+  },
+  {
+    "offset": "089414",
+    "length": 12,
+    "text": "AMETY",
+    "encoding": "fullwidth",
+    "note": "$11:9414"
+  },
+  {
+    "offset": "089421",
+    "length": 14,
+    "text": "AQUAMAR",
+    "encoding": "fullwidth",
+    "note": "$11:9421"
+  },
+  {
+    "offset": "089430",
+    "length": 12,
+    "text": "EMERLD",
+    "encoding": "fullwidth",
+    "note": "$11:9430"
+  },
+  {
+    "offset": "089451",
+    "length": 10,
+    "text": "ENTER",
+    "encoding": "fullwidth",
+    "note": "$11:9451"
+  },
+  {
+    "offset": "089479",
+    "length": 12,
+    "text": "UNHEX",
+    "encoding": "fullwidth",
+    "note": "$11:9479"
+  },
+  {
+    "offset": "089486",
+    "length": 28,
+    "text": "LEG ARMOR $400",
+    "encoding": "fullwidth",
+    "note": "$11:9486"
+  },
+  {
+    "offset": "0894A3",
+    "length": 28,
+    "text": " KEVLAR $900",
+    "encoding": "fullwidth",
+    "note": "$11:94A3"
+  },
+  {
+    "offset": "0894C0",
+    "length": 28,
+    "text": "IRONHEAD $600",
+    "encoding": "fullwidth",
+    "note": "$11:94C0"
+  },
+  {
+    "offset": "0894DD",
+    "length": 18,
+    "text": "OFFER GEM",
+    "encoding": "fullwidth",
+    "note": "$11:94DD"
+  },
+  {
+    "offset": "0894F0",
+    "length": 18,
+    "text": "OFFER GEM",
+    "encoding": "fullwidth",
+    "note": "$11:94F0"
+  },
+  {
+    "offset": "089503",
+    "length": 18,
+    "text": "CULT INFO",
+    "encoding": "fullwidth",
+    "note": "$11:9503"
+  },
+  {
+    "offset": "089516",
+    "length": 18,
+    "text": " FUSION",
+    "encoding": "fullwidth",
+    "note": "$11:9516"
+  },
+  {
+    "offset": "089529",
+    "length": 24,
+    "text": "CULT OPTIONS",
+    "encoding": "fullwidth",
+    "note": "$11:9529"
+  },
+  {
+    "offset": "089542",
+    "length": 18,
+    "text": "FUSTABLE",
+    "encoding": "fullwidth",
+    "note": "$11:9542"
+  },
+  {
+    "offset": "089555",
+    "length": 18,
+    "text": " FUSION 2",
+    "encoding": "fullwidth",
+    "note": "$11:9555"
+  },
+  {
+    "offset": "089568",
+    "length": 18,
+    "text": " FUSION 3",
+    "encoding": "fullwidth",
+    "note": "$11:9568"
+  },
+  {
+    "offset": "08957B",
+    "length": 26,
+    "text": " 5+ = BIG",
+    "encoding": "fullwidth",
+    "note": "$11:957B"
+  },
+  {
+    "offset": "089596",
+    "length": 30,
+    "text": " 4- = SMALL",
+    "encoding": "fullwidth",
+    "note": "$11:9596"
+  },
+  {
+    "offset": "0895B5",
+    "length": 12,
+    "text": " GIVE",
+    "encoding": "fullwidth",
+    "note": "$11:95B5"
+  },
+  {
+    "offset": "0895C2",
+    "length": 12,
+    "text": " CALM",
+    "encoding": "fullwidth",
+    "note": "$11:95C2"
+  },
+  {
+    "offset": "0895CF",
+    "length": 10,
+    "text": " TALK",
+    "encoding": "fullwidth",
+    "note": "$11:95CF"
+  },
+  {
+    "offset": "0895DA",
+    "length": 10,
+    "text": "PRESS",
+    "encoding": "fullwidth",
+    "note": "$11:95DA"
+  },
+  {
+    "offset": "0895E5",
+    "length": 8,
+    "text": "SMIL",
+    "encoding": "fullwidth",
+    "note": "$11:95E5"
+  },
+  {
+    "offset": "0895EE",
+    "length": 14,
+    "text": " STOW",
+    "encoding": "fullwidth",
+    "note": "$11:95EE"
+  },
+  {
+    "offset": "0895FD",
+    "length": 8,
+    "text": "NEAR",
+    "encoding": "fullwidth",
+    "note": "$11:95FD"
+  },
+  {
+    "offset": "089606",
+    "length": 16,
+    "text": " TALK",
+    "encoding": "fullwidth",
+    "note": "$11:9606"
+  },
+  {
+    "offset": "089617",
+    "length": 16,
+    "text": " ORDER",
+    "encoding": "fullwidth",
+    "note": "$11:9617"
+  },
+  {
+    "offset": "089628",
+    "length": 24,
+    "text": " STAY DB",
+    "encoding": "fullwidth",
+    "note": "$11:9628"
+  },
+  {
+    "offset": "089669",
+    "length": 12,
+    "text": "HEVGEM",
+    "encoding": "fullwidth",
+    "note": "$11:9669"
+  },
+  {
+    "offset": "089676",
+    "length": 16,
+    "text": "ARESNECK",
+    "encoding": "fullwidth",
+    "note": "$11:9676"
+  },
+  {
+    "offset": "089687",
+    "length": 12,
+    "text": "AMETY",
+    "encoding": "fullwidth",
+    "note": "$11:9687"
+  },
+  {
+    "offset": "089694",
+    "length": 18,
+    "text": "ANFINI",
+    "encoding": "fullwidth",
+    "note": "$11:9694"
+  },
+  {
+    "offset": "0896A7",
+    "length": 18,
+    "text": "MAZURKA",
+    "encoding": "fullwidth",
+    "note": "$11:96A7"
+  },
+  {
+    "offset": "0896BA",
+    "length": 20,
+    "text": "VALHALLA",
+    "encoding": "fullwidth",
+    "note": "$11:96BA"
+  },
+  {
+    "offset": "0896CF",
+    "length": 12,
+    "text": "FREEZE",
+    "encoding": "fullwidth",
+    "note": "$11:96CF"
+  },
+  {
+    "offset": "0896DC",
+    "length": 16,
+    "text": " TALK",
+    "encoding": "fullwidth",
+    "note": "$11:96DC"
+  },
+  {
+    "offset": "0896ED",
+    "length": 16,
+    "text": " ORDER",
+    "encoding": "fullwidth",
+    "note": "$11:96ED"
+  },
+  {
+    "offset": "0896FE",
+    "length": 10,
+    "text": "SMALL",
+    "encoding": "fullwidth",
+    "note": "$11:96FE"
+  },
+  {
+    "offset": "089709",
+    "length": 10,
+    "text": " BALD",
+    "encoding": "fullwidth",
+    "note": "$11:9709"
+  },
+  {
+    "offset": "089714",
+    "length": 8,
+    "text": "GIRL",
+    "encoding": "fullwidth",
+    "note": "$11:9714"
+  },
+  {
+    "offset": "08971D",
+    "length": 10,
+    "text": "LEAVE",
+    "encoding": "fullwidth",
+    "note": "$11:971D"
+  },
+  {
+    "offset": "089728",
+    "length": 16,
+    "text": " LONDON",
+    "encoding": "fullwidth",
+    "note": "$11:9728"
+  },
+  {
+    "offset": "089739",
+    "length": 8,
+    "text": "DRAG",
+    "encoding": "fullwidth",
+    "note": "$11:9739"
+  },
+  {
+    "offset": "089742",
+    "length": 10,
+    "text": "THUND",
+    "encoding": "fullwidth",
+    "note": "$11:9742"
+  },
+  {
+    "offset": "08974D",
+    "length": 14,
+    "text": "GIVE100",
+    "encoding": "fullwidth",
+    "note": "$11:974D"
+  },
+  {
+    "offset": "08975C",
+    "length": 6,
+    "text": "ATK",
+    "encoding": "fullwidth",
+    "note": "$11:975C"
+  },
+  {
+    "offset": "089763",
+    "length": 8,
+    "text": " BOY",
+    "encoding": "fullwidth",
+    "note": "$11:9763"
+  },
+  {
+    "offset": "08976C",
+    "length": 10,
+    "text": "ENTER",
+    "encoding": "fullwidth",
+    "note": "$11:976C"
+  },
+  {
+    "offset": "089777",
+    "length": 12,
+    "text": "INFO",
+    "encoding": "fullwidth",
+    "note": "$11:9777"
+  },
+  {
+    "offset": "089784",
+    "length": 8,
+    "text": "YOUN",
+    "encoding": "fullwidth",
+    "note": "$11:9784"
+  },
+  {
+    "offset": "08978D",
+    "length": 22,
+    "text": "SPECIAL",
+    "encoding": "fullwidth",
+    "note": "$11:978D"
+  },
+  {
+    "offset": "089846",
+    "length": 18,
+    "text": "CLIMB UP?",
+    "encoding": "fullwidth",
+    "note": "$11:9846"
+  },
+  {
+    "offset": "08985A",
+    "length": 18,
+    "text": " GO DOWN?",
+    "encoding": "fullwidth",
+    "note": "$11:985A"
+  },
+  {
+    "offset": "08987A",
+    "length": 18,
+    "text": " NEED ME?",
+    "encoding": "fullwidth",
+    "note": "$11:987A"
+  },
+  {
+    "offset": "0898BC",
+    "length": 18,
+    "text": " NEED ME?",
+    "encoding": "fullwidth",
+    "note": "$11:98BC"
+  },
+  {
+    "offset": "0898D1",
+    "length": 22,
+    "text": "WHO R U?",
+    "encoding": "fullwidth",
+    "note": "$11:98D1"
+  },
+  {
+    "offset": "0898EF",
+    "length": 18,
+    "text": "HEEHO HEE",
+    "encoding": "fullwidth",
+    "note": "$11:98EF"
+  },
+  {
+    "offset": "089902",
+    "length": 22,
+    "text": "HELLO THERE",
+    "encoding": "fullwidth",
+    "note": "$11:9902"
+  },
+  {
+    "offset": "08991C",
+    "length": 14,
+    "text": "I AM...",
+    "encoding": "fullwidth",
+    "note": "$11:991C"
+  },
+  {
+    "offset": "08992B",
+    "length": 30,
+    "text": "YOU HELPED ME",
+    "encoding": "fullwidth",
+    "note": "$11:992B"
+  },
+  {
+    "offset": "08994A",
+    "length": 24,
+    "text": "I'M JR'S DAD",
+    "encoding": "fullwidth",
+    "note": "$11:994A"
+  },
+  {
+    "offset": "089966",
+    "length": 26,
+    "text": " TO THANK YOU",
+    "encoding": "fullwidth",
+    "note": "$11:9966"
+  },
+  {
+    "offset": "089981",
+    "length": 26,
+    "text": " MY WONDERFUL",
+    "encoding": "fullwidth",
+    "note": "$11:9981"
+  },
+  {
+    "offset": "08999C",
+    "length": 20,
+    "text": "INTRODUCE",
+    "encoding": "fullwidth",
+    "note": "$11:999C"
+  },
+  {
+    "offset": "0899B4",
+    "length": 18,
+    "text": "LIKE IT?",
+    "encoding": "fullwidth",
+    "note": "$11:99B4"
+  },
+  {
+    "offset": "0899C7",
+    "length": 28,
+    "text": "PLEASE JOIN US",
+    "encoding": "fullwidth",
+    "note": "$11:99C7"
+  },
+  {
+    "offset": "089A8A",
+    "length": 28,
+    "text": " TAKE CARE ALL",
+    "encoding": "fullwidth",
+    "note": "$11:9A8A"
+  },
+  {
+    "offset": "089AA7",
+    "length": 22,
+    "text": " GOOD LUCK",
+    "encoding": "fullwidth",
+    "note": "$11:9AA7"
+  },
+  {
+    "offset": "089AC7",
+    "length": 8,
+    "text": "I AM",
+    "encoding": "fullwidth",
+    "note": "$11:9AC7"
+  },
+  {
+    "offset": "089AD1",
+    "length": 6,
+    "text": "...",
+    "encoding": "fullwidth",
+    "note": "$11:9AD1"
+  },
+  {
+    "offset": "089AD8",
+    "length": 26,
+    "text": " I CAN HELP",
+    "encoding": "fullwidth",
+    "note": "$11:9AD8"
+  },
+  {
+    "offset": "089AF6",
+    "length": 16,
+    "text": "JOIN US?",
+    "encoding": "fullwidth",
+    "note": "$11:9AF6"
+  },
+  {
+    "offset": "089B0B",
+    "length": 30,
+    "text": " OH, TOO BAD",
+    "encoding": "fullwidth",
+    "note": "$11:9B0B"
+  },
+  {
+    "offset": "089B33",
+    "length": 18,
+    "text": " HONORED",
+    "encoding": "fullwidth",
+    "note": "$11:9B33"
+  },
+  {
+    "offset": "089B4B",
+    "length": 14,
+    "text": "IS ALLY",
+    "encoding": "fullwidth",
+    "note": "$11:9B4B"
+  },
+  {
+    "offset": "089B61",
+    "length": 6,
+    "text": "OH,",
+    "encoding": "fullwidth",
+    "note": "$11:9B61"
+  },
+  {
+    "offset": "089B6C",
+    "length": 20,
+    "text": "ALREADY IN",
+    "encoding": "fullwidth",
+    "note": "$11:9B6C"
+  },
+  {
+    "offset": "089B8C",
+    "length": 32,
+    "text": "PARTY IS FULL",
+    "encoding": "fullwidth",
+    "note": "$11:9B8C"
+  },
+  {
+    "offset": "089BAD",
+    "length": 20,
+    "text": "TOO BAD...",
+    "encoding": "fullwidth",
+    "note": "$11:9BAD"
+  },
+  {
+    "offset": "089BDD",
+    "length": 18,
+    "text": " NEED ME?",
+    "encoding": "fullwidth",
+    "note": "$11:9BDD"
+  },
+  {
+    "offset": "089BFE",
+    "length": 18,
+    "text": " NEED ME?",
+    "encoding": "fullwidth",
+    "note": "$11:9BFE"
+  },
+  {
+    "offset": "089C13",
+    "length": 22,
+    "text": "WHO R U?",
+    "encoding": "fullwidth",
+    "note": "$11:9C13"
+  },
+  {
+    "offset": "089C31",
+    "length": 28,
+    "text": " HELLO ALL...",
+    "encoding": "fullwidth",
+    "note": "$11:9C31"
+  },
+  {
+    "offset": "089C51",
+    "length": 28,
+    "text": " DID WE MEET?",
+    "encoding": "fullwidth",
+    "note": "$11:9C51"
+  },
+  {
+    "offset": "089C6E",
+    "length": 28,
+    "text": "FUSION EXPERT",
+    "encoding": "fullwidth",
+    "note": "$11:9C6E"
+  },
+  {
+    "offset": "089C8E",
+    "length": 14,
+    "text": "SO...",
+    "encoding": "fullwidth",
+    "note": "$11:9C8E"
+  },
+  {
+    "offset": "089C9D",
+    "length": 28,
+    "text": "THE ALLIES YOU",
+    "encoding": "fullwidth",
+    "note": "$11:9C9D"
+  },
+  {
+    "offset": "089CBA",
+    "length": 28,
+    "text": "APOLLO, LETO",
+    "encoding": "fullwidth",
+    "note": "$11:9CBA"
+  },
+  {
+    "offset": "089CD7",
+    "length": 26,
+    "text": " ARE PRECIOUS",
+    "encoding": "fullwidth",
+    "note": "$11:9CD7"
+  },
+  {
+    "offset": "089CF5",
+    "length": 14,
+    "text": "FOR YOU",
+    "encoding": "fullwidth",
+    "note": "$11:9CF5"
+  },
+  {
+    "offset": "089D04",
+    "length": 22,
+    "text": "DON'T GET",
+    "encoding": "fullwidth",
+    "note": "$11:9D04"
+  },
+  {
+    "offset": "089D1E",
+    "length": 16,
+    "text": " MY CALC",
+    "encoding": "fullwidth",
+    "note": "$11:9D1E"
+  },
+  {
+    "offset": "089D2F",
+    "length": 32,
+    "text": " FUSING THOSE 3",
+    "encoding": "fullwidth",
+    "note": "$11:9D2F"
+  },
+  {
+    "offset": "089D50",
+    "length": 32,
+    "text": " A NEW DEMON IS",
+    "encoding": "fullwidth",
+    "note": "$11:9D50"
+  },
+  {
+    "offset": "089D74",
+    "length": 10,
+    "text": " HOW?",
+    "encoding": "fullwidth",
+    "note": "$11:9D74"
+  },
+  {
+    "offset": "089D7F",
+    "length": 22,
+    "text": "LET ME?",
+    "encoding": "fullwidth",
+    "note": "$11:9D7F"
+  },
+  {
+    "offset": "089D9C",
+    "length": 32,
+    "text": "YOU KNOW NOTHING",
+    "encoding": "fullwidth",
+    "note": "$11:9D9C"
+  },
+  {
+    "offset": "089DC8",
+    "length": 12,
+    "text": "SURE",
+    "encoding": "fullwidth",
+    "note": "$11:9DC8"
+  },
+  {
+    "offset": "089DD8",
+    "length": 30,
+    "text": " I WANT TO FUSE",
+    "encoding": "fullwidth",
+    "note": "$11:9DD8"
+  },
+  {
+    "offset": "089DF7",
+    "length": 18,
+    "text": "RESEARCH",
+    "encoding": "fullwidth",
+    "note": "$11:9DF7"
+  },
+  {
+    "offset": "089E0A",
+    "length": 28,
+    "text": " I'LL WATCH",
+    "encoding": "fullwidth",
+    "note": "$11:9E0A"
+  },
+  {
+    "offset": "089E2E",
+    "length": 10,
+    "text": "HMM",
+    "encoding": "fullwidth",
+    "note": "$11:9E2E"
+  },
+  {
+    "offset": "089E39",
+    "length": 28,
+    "text": " SOMETHING BIG",
+    "encoding": "fullwidth",
+    "note": "$11:9E39"
+  },
+  {
+    "offset": "089E59",
+    "length": 28,
+    "text": "LONG TIME LORD",
+    "encoding": "fullwidth",
+    "note": "$11:9E59"
+  },
+  {
+    "offset": "089E76",
+    "length": 28,
+    "text": "NEVER SEEN IT",
+    "encoding": "fullwidth",
+    "note": "$11:9E76"
+  },
+  {
+    "offset": "089E96",
+    "length": 22,
+    "text": " WHO KNOWS?",
+    "encoding": "fullwidth",
+    "note": "$11:9E96"
+  },
+  {
+    "offset": "089EAD",
+    "length": 30,
+    "text": " LET'S TRY IT",
+    "encoding": "fullwidth",
+    "note": "$11:9EAD"
+  },
+  {
+    "offset": "089ECF",
+    "length": 20,
+    "text": "SURE?",
+    "encoding": "fullwidth",
+    "note": "$11:9ECF"
+  },
+  {
+    "offset": "089EEA",
+    "length": 16,
+    "text": "REGRET",
+    "encoding": "fullwidth",
+    "note": "$11:9EEA"
+  },
+  {
+    "offset": "089F06",
+    "length": 28,
+    "text": " WATCH THIS!",
+    "encoding": "fullwidth",
+    "note": "$11:9F06"
+  },
+  {
+    "offset": "089F2D",
+    "length": 22,
+    "text": " FEW ALLIES",
+    "encoding": "fullwidth",
+    "note": "$11:9F2D"
+  },
+  {
+    "offset": "089F49",
+    "length": 24,
+    "text": "3-GOD FUSION",
+    "encoding": "fullwidth",
+    "note": "$11:9F49"
+  },
+  {
+    "offset": "089F62",
+    "length": 24,
+    "text": " NEED 3 GOOD",
+    "encoding": "fullwidth",
+    "note": "$11:9F62"
+  },
+  {
+    "offset": "089F80",
+    "length": 30,
+    "text": " DEAD ALLIES NO",
+    "encoding": "fullwidth",
+    "note": "$11:9F80"
+  },
+  {
+    "offset": "089FA4",
+    "length": 24,
+    "text": "LEVEL TOO HI",
+    "encoding": "fullwidth",
+    "note": "$11:9FA4"
+  },
+  {
+    "offset": "089FC2",
+    "length": 24,
+    "text": "SAME ALLY",
+    "encoding": "fullwidth",
+    "note": "$11:9FC2"
+  },
+  {
+    "offset": "089FE4",
+    "length": 10,
+    "text": " OK?",
+    "encoding": "fullwidth",
+    "note": "$11:9FE4"
+  },
+  {
+    "offset": "08A001",
+    "length": 26,
+    "text": " SHOW FUSION",
+    "encoding": "fullwidth",
+    "note": "$11:A001"
+  },
+  {
     "offset": "08A6CA",
     "length": 10,
     "text": " came",

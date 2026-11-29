@@ -18,15 +18,15 @@ está nessa união.
 ## Estado atual
 
 - runs extraídos: **1470**
-- offsets traduzidos (união de todos os ficheiros): **599**
-- runs ainda com japonês: **1157** (≈ **10.754 caracteres**)
+- offsets traduzidos (união de todos os ficheiros): **785**
+- runs ainda com japonês: **971** (≈ **9.177 caracteres**)
 
 Distribuição por banco:
 
 | Banco | Runs | Caracteres |
 |---|---:|---:|
 | `$10` | 827 | 8.078 |
-| `$11` | 330 | 2.676 |
+| `$11` | 144 | 1.099 |
 
 ## Clusters pendentes
 
@@ -36,7 +36,7 @@ Distribuição por banco:
 | `$10:A221-E671` | 614 | 5995 | `今のは何だったのだろう？` |
 | `$10:E926-E926` | 1 | 2 | `ダ悲` |
 | `$11:8B70-8D6F` | 9 | 53 | `＄５００と「宝玉」を` |
-| `$11:8FED-A001` | 187 | 1579 | `買う` |
+| `$11:8FED-8FED` | 1 | 2 | `買う` |
 | `$11:A435-B12B` | 134 | 1044 | `を唱えた` |
 
 Notas:
@@ -45,8 +45,9 @@ Notas:
   atendimento) e diálogos de NPCs.
 - O cluster `$10:A221-E671` é a história principal (quatro crianças,
   irmãos Dares/In/Ref/Mel, estátua, minotauro, etc.).
-- `$11:8FED-A001` são menus/compras; `$11:A435-B12B` são mensagens de
-  batalha/magias e nomes.
+- `$11:8FED-8FED` é uma cópia de 2 caracteres de `買う` (a versão
+  usada, com espaço, já está traduzida em `menu_pt.json`).
+- `$11:A435-B12B` são mensagens de batalha/magias e nomes.
 - Os 9 runs de `$11:8B70-8D6F` são **fragmentos dinâmicos** de loot
   (`」を`, `手に入れた`, `＄５００と「宝玉」を`). A tradução tem de
   respeitar a ordem dos fragmentos e o placeholder `<01 05>` do nome do
@@ -57,8 +58,10 @@ Notas:
 - Elevador/instalações, baús e diálogo do Jack Frost
   (`$11:8038-8D96`, subconjunto autocontido): 103 entradas.
 - Descrições de itens especiais (`$11:C6EB-C9F3`): 23 entradas.
+- Menus/compras, personagens de bar, equipamentos e diálogos de fusão
+  (`$11:8FED-A001`): 188 entradas.
 
-`script_pt.json` e `script_en.json` passaram de 90 para **216
+`script_pt.json` e `script_en.json` passaram de 90 para **404
 entradas**.
 
 ## Como continuar
