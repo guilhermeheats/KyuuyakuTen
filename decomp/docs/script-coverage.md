@@ -19,25 +19,23 @@ está nessa união.
 
 - runs extraídos: **1470**
 - offsets traduzidos (união de todos os ficheiros): **785**
-- runs ainda com japonês no ROM final: **630** (≈ 5.9 mil caracteres)
+- runs ainda com japonês no ROM final: **488** (≈ 4.4 mil caracteres)
 - desses, **131** são o pool de batalha substituído (banco `$29`);
-  o script **vivo** pendente é **499 runs / ≈4.779 caracteres**
+  o script **vivo** pendente é **357 runs / ≈3.355 caracteres**
 
 Distribuição por banco:
 
 | Banco | Runs | Caracteres |
 |---|---:|---:|
-| `$10` | 487 | 4.710 |
+| `$10` | 345 | 3.286 |
 | `$11` | 12 | 69 |
 
 ## Clusters pendentes
 
 | Cluster | Runs | Chars | Primeiro texto |
 |---|---:|---:|---|
-| `$10:AE1A-B0B1` | 27 | 234 | `持ってるね` |
-| `$10:B4CB-C0E9` | 115 | 1190 | `お金が足りないようです` |
-| `$10:C14D-C17B` | 3 | 27 | `新宿・地下街` |
 | `$10:C301-E671` | 340 | 3254 | `あーら、ごめんなさーい` |
+| `$10:C14D-C17B` | 3 | 27 | `新宿・地下街` |
 | `$10:98DB-98DB` | 1 | 3 | `後ろで` |
 | `$10:E926-E926` | 1 | 2 | `ダ悲` |
 | `$11:8B70-8D6F` | 9 | 53 | `＄５００と「宝玉」を` |
@@ -47,8 +45,8 @@ Notas:
 
 - O restaurante, o velho crítico (`$10:8465-8B87`), o bloco de
   NPCs/portas/estátua/quatro crianças/aliada/fusão/enigmas/minotauro
-  (`$10:8BB2-9C5F`) e o primeiro arco da história
-  (`$10:A221-B45F`) já foram traduzidos.
+  (`$10:8BB2-9C5F`) e os dois primeiros arcos da história
+  (`$10:A221-C0E9`) já foram traduzidos.
 - `$10:98DB` é o fragmento `後ろで` ("behind"), parte de uma composição;
   fica para a revisão dos fragmentos.
 - O cluster `$10:A221-E671` é a história principal (quatro crianças,
@@ -80,8 +78,10 @@ Notas:
   minotauro (`$10:8BB2-9C5F`): 147 entradas.
 - Primeiro arco da história (`$10:A221-B45F`): 132 entradas — abertura,
   loja, oficina, templo de Moloch, bar e créditos.
+- Segundo arco da história (`$10:AE1A-C0E9`): 142 entradas — crítico
+  gastronômico, Mesias/Diva, sabat de Leonardo, Ginza e ilha Zaratan.
 
-`script_pt.json` e `script_en.json` passaram de 90 para **747
+`script_pt.json` e `script_en.json` passaram de 90 para **889
 entradas**.
 
 ## Como continuar

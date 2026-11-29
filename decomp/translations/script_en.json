@@ -2723,6 +2723,195 @@
     "note": "$10:ADC1"
   },
   {
+    "offset": "082E1A",
+    "length": 10,
+    "text": "NICE!",
+    "encoding": "fullwidth",
+    "note": "$10:AE1A"
+  },
+  {
+    "offset": "082E2A",
+    "length": 16,
+    "text": "A BITE",
+    "encoding": "fullwidth",
+    "note": "$10:AE2A"
+  },
+  {
+    "offset": "082E44",
+    "length": 20,
+    "text": "FOR ME?",
+    "encoding": "fullwidth",
+    "note": "$10:AE44"
+  },
+  {
+    "offset": "082E5E",
+    "length": 10,
+    "text": "SEE?",
+    "encoding": "fullwidth",
+    "note": "$10:AE5E"
+  },
+  {
+    "offset": "082E69",
+    "length": 20,
+    "text": "A BITE...",
+    "encoding": "fullwidth",
+    "note": "$10:AE69"
+  },
+  {
+    "offset": "082E8B",
+    "length": 26,
+    "text": "I'M STARVING",
+    "encoding": "fullwidth",
+    "note": "$10:AE8B"
+  },
+  {
+    "offset": "082EAA",
+    "length": 6,
+    "text": "OH!",
+    "encoding": "fullwidth",
+    "note": "$10:AEAA"
+  },
+  {
+    "offset": "082EB1",
+    "length": 8,
+    "text": "FOOD",
+    "encoding": "fullwidth",
+    "note": "$10:AEB1"
+  },
+  {
+    "offset": "082EBE",
+    "length": 18,
+    "text": "HUNGRY...",
+    "encoding": "fullwidth",
+    "note": "$10:AEBE"
+  },
+  {
+    "offset": "082ED1",
+    "length": 32,
+    "text": "SOMETHING TASTY",
+    "encoding": "fullwidth",
+    "note": "$10:AED1"
+  },
+  {
+    "offset": "082EF2",
+    "length": 16,
+    "text": "FEED ME!",
+    "encoding": "fullwidth",
+    "note": "$10:AEF2"
+  },
+  {
+    "offset": "082F08",
+    "length": 18,
+    "text": "LONG TIME",
+    "encoding": "fullwidth",
+    "note": "$10:AF08"
+  },
+  {
+    "offset": "082F1B",
+    "length": 32,
+    "text": "GREAT MEAL!",
+    "encoding": "fullwidth",
+    "note": "$10:AF1B"
+  },
+  {
+    "offset": "082F6D",
+    "length": 22,
+    "text": "GROSS!",
+    "encoding": "fullwidth",
+    "note": "$10:AF6D"
+  },
+  {
+    "offset": "082F84",
+    "length": 32,
+    "text": "YOU FED ME THIS",
+    "encoding": "fullwidth",
+    "note": "$10:AF84"
+  },
+  {
+    "offset": "082FA7",
+    "length": 24,
+    "text": "FEEL SICK...",
+    "encoding": "fullwidth",
+    "note": "$10:AFA7"
+  },
+  {
+    "offset": "082FC5",
+    "length": 22,
+    "text": "SO TASTY!",
+    "encoding": "fullwidth",
+    "note": "$10:AFC5"
+  },
+  {
+    "offset": "082FDC",
+    "length": 22,
+    "text": "SATISFIED!",
+    "encoding": "fullwidth",
+    "note": "$10:AFDC"
+  },
+  {
+    "offset": "082FF3",
+    "length": 18,
+    "text": "A GIFT!",
+    "encoding": "fullwidth",
+    "note": "$10:AFF3"
+  },
+  {
+    "offset": "083022",
+    "length": 14,
+    "text": " GOT",
+    "encoding": "fullwidth",
+    "note": "$10:B022"
+  },
+  {
+    "offset": "08304B",
+    "length": 18,
+    "text": "ANCIENT",
+    "encoding": "fullwidth",
+    "note": "$10:B04B"
+  },
+  {
+    "offset": "083062",
+    "length": 10,
+    "text": "THE",
+    "encoding": "fullwidth",
+    "note": "$10:B062"
+  },
+  {
+    "offset": "08306D",
+    "length": 14,
+    "text": "POWER",
+    "encoding": "fullwidth",
+    "note": "$10:B06D"
+  },
+  {
+    "offset": "08307E",
+    "length": 12,
+    "text": "TEMPLE",
+    "encoding": "fullwidth",
+    "note": "$10:B07E"
+  },
+  {
+    "offset": "0830A4",
+    "length": 4,
+    "text": "MY",
+    "encoding": "fullwidth",
+    "note": "$10:B0A4"
+  },
+  {
+    "offset": "0830AA",
+    "length": 6,
+    "text": "KIN",
+    "encoding": "fullwidth",
+    "note": "$10:B0AA"
+  },
+  {
+    "offset": "0830B1",
+    "length": 18,
+    "text": "POWER!",
+    "encoding": "fullwidth",
+    "note": "$10:B0B1"
+  },
+  {
     "offset": "083126",
     "length": 18,
     "text": "CLOSED...",
@@ -2903,6 +3092,811 @@
     "text": "GULP",
     "encoding": "fullwidth",
     "note": "$10:B45F"
+  },
+  {
+    "offset": "0834CB",
+    "length": 22,
+    "text": "NO MONEY",
+    "encoding": "fullwidth",
+    "note": "$10:B4CB"
+  },
+  {
+    "offset": "0834E7",
+    "length": 24,
+    "text": "FEEL BETTER",
+    "encoding": "fullwidth",
+    "note": "$10:B4E7"
+  },
+  {
+    "offset": "083505",
+    "length": 24,
+    "text": "FEEL BETTER",
+    "encoding": "fullwidth",
+    "note": "$10:B505"
+  },
+  {
+    "offset": "083523",
+    "length": 26,
+    "text": "WHOSE STATUS?",
+    "encoding": "fullwidth",
+    "note": "$10:B523"
+  },
+  {
+    "offset": "083545",
+    "length": 16,
+    "text": "CURED!",
+    "encoding": "fullwidth",
+    "note": "$10:B545"
+  },
+  {
+    "offset": "083575",
+    "length": 20,
+    "text": "HATE THEM",
+    "encoding": "fullwidth",
+    "note": "$10:B575"
+  },
+  {
+    "offset": "08358A",
+    "length": 32,
+    "text": "SAVIOR, SAVIOR",
+    "encoding": "fullwidth",
+    "note": "$10:B58A"
+  },
+  {
+    "offset": "0835AB",
+    "length": 20,
+    "text": "NOT TRUE!",
+    "encoding": "fullwidth",
+    "note": "$10:B5AB"
+  },
+  {
+    "offset": "0835CF",
+    "length": 24,
+    "text": "GET INFO?",
+    "encoding": "fullwidth",
+    "note": "$10:B5CF"
+  },
+  {
+    "offset": "0835E8",
+    "length": 32,
+    "text": "BUY ME A DRINK",
+    "encoding": "fullwidth",
+    "note": "$10:B5E8"
+  },
+  {
+    "offset": "083609",
+    "length": 24,
+    "text": "MIRAC TONIC",
+    "encoding": "fullwidth",
+    "note": "$10:B609"
+  },
+  {
+    "offset": "083628",
+    "length": 10,
+    "text": "LAME",
+    "encoding": "fullwidth",
+    "note": "$10:B628"
+  },
+  {
+    "offset": "083646",
+    "length": 32,
+    "text": "BAEL'S REIGN WAS",
+    "encoding": "fullwidth",
+    "note": "$10:B646"
+  },
+  {
+    "offset": "083667",
+    "length": 26,
+    "text": "PAZUZU BACK",
+    "encoding": "fullwidth",
+    "note": "$10:B667"
+  },
+  {
+    "offset": "083682",
+    "length": 22,
+    "text": "WHO KNOWS",
+    "encoding": "fullwidth",
+    "note": "$10:B682"
+  },
+  {
+    "offset": "08369C",
+    "length": 30,
+    "text": "I KNOW DEMONS",
+    "encoding": "fullwidth",
+    "note": "$10:B69C"
+  },
+  {
+    "offset": "0836CA",
+    "length": 26,
+    "text": "TOWER WITCH",
+    "encoding": "fullwidth",
+    "note": "$10:B6CA"
+  },
+  {
+    "offset": "0836E5",
+    "length": 30,
+    "text": "SUPER CUTE!",
+    "encoding": "fullwidth",
+    "note": "$10:B6E5"
+  },
+  {
+    "offset": "083707",
+    "length": 22,
+    "text": "DEMON HIT",
+    "encoding": "fullwidth",
+    "note": "$10:B707"
+  },
+  {
+    "offset": "08371E",
+    "length": 24,
+    "text": "HEALED ME",
+    "encoding": "fullwidth",
+    "note": "$10:B71E"
+  },
+  {
+    "offset": "083746",
+    "length": 32,
+    "text": "WITCH IS KIND",
+    "encoding": "fullwidth",
+    "note": "$10:B746"
+  },
+  {
+    "offset": "083767",
+    "length": 26,
+    "text": "PLAYS WITH ME",
+    "encoding": "fullwidth",
+    "note": "$10:B767"
+  },
+  {
+    "offset": "08378F",
+    "length": 20,
+    "text": "WHO?",
+    "encoding": "fullwidth",
+    "note": "$10:B78F"
+  },
+  {
+    "offset": "0837C0",
+    "length": 16,
+    "text": "BAD DAY",
+    "encoding": "fullwidth",
+    "note": "$10:B7C0"
+  },
+  {
+    "offset": "0837D1",
+    "length": 24,
+    "text": "FULL MOON",
+    "encoding": "fullwidth",
+    "note": "$10:B7D1"
+  },
+  {
+    "offset": "0837ED",
+    "length": 22,
+    "text": "SABAT",
+    "encoding": "fullwidth",
+    "note": "$10:B7ED"
+  },
+  {
+    "offset": "083804",
+    "length": 16,
+    "text": "AT THEN",
+    "encoding": "fullwidth",
+    "note": "$10:B804"
+  },
+  {
+    "offset": "083818",
+    "length": 20,
+    "text": "NIGHTMARE",
+    "encoding": "fullwidth",
+    "note": "$10:B818"
+  },
+  {
+    "offset": "08382D",
+    "length": 18,
+    "text": "IT'S OK",
+    "encoding": "fullwidth",
+    "note": "$10:B82D"
+  },
+  {
+    "offset": "083843",
+    "length": 26,
+    "text": "DIVA SHRINE",
+    "encoding": "fullwidth",
+    "note": "$10:B843"
+  },
+  {
+    "offset": "083861",
+    "length": 12,
+    "text": "YOU",
+    "encoding": "fullwidth",
+    "note": "$10:B861"
+  },
+  {
+    "offset": "08386E",
+    "length": 26,
+    "text": "DIVA CULT?",
+    "encoding": "fullwidth",
+    "note": "$10:B86E"
+  },
+  {
+    "offset": "08388F",
+    "length": 24,
+    "text": "MESSIAH?!",
+    "encoding": "fullwidth",
+    "note": "$10:B88F"
+  },
+  {
+    "offset": "0838AB",
+    "length": 18,
+    "text": "BEGONE!",
+    "encoding": "fullwidth",
+    "note": "$10:B8AB"
+  },
+  {
+    "offset": "0838CB",
+    "length": 14,
+    "text": "SHOW",
+    "encoding": "fullwidth",
+    "note": "$10:B8CB"
+  },
+  {
+    "offset": "0838DE",
+    "length": 16,
+    "text": "PROOF!",
+    "encoding": "fullwidth",
+    "note": "$10:B8DE"
+  },
+  {
+    "offset": "0838F5",
+    "length": 24,
+    "text": "WHY NOT?!",
+    "encoding": "fullwidth",
+    "note": "$10:B8F5"
+  },
+  {
+    "offset": "08391A",
+    "length": 18,
+    "text": "INDEED",
+    "encoding": "fullwidth",
+    "note": "$10:B91A"
+  },
+  {
+    "offset": "083931",
+    "length": 16,
+    "text": "HAVE IT",
+    "encoding": "fullwidth",
+    "note": "$10:B931"
+  },
+  {
+    "offset": "083945",
+    "length": 28,
+    "text": "SABAT SOON",
+    "encoding": "fullwidth",
+    "note": "$10:B945"
+  },
+  {
+    "offset": "083962",
+    "length": 16,
+    "text": "HERE!",
+    "encoding": "fullwidth",
+    "note": "$10:B962"
+  },
+  {
+    "offset": "083989",
+    "length": 4,
+    "text": "HE",
+    "encoding": "fullwidth",
+    "note": "$10:B989"
+  },
+  {
+    "offset": "08398F",
+    "length": 4,
+    "text": "HE",
+    "encoding": "fullwidth",
+    "note": "$10:B98F"
+  },
+  {
+    "offset": "083995",
+    "length": 4,
+    "text": "HE",
+    "encoding": "fullwidth",
+    "note": "$10:B995"
+  },
+  {
+    "offset": "0839A6",
+    "length": 20,
+    "text": "WELCOME!",
+    "encoding": "fullwidth",
+    "note": "$10:B9A6"
+  },
+  {
+    "offset": "0839BD",
+    "length": 16,
+    "text": "I WAITED",
+    "encoding": "fullwidth",
+    "note": "$10:B9BD"
+  },
+  {
+    "offset": "0839D2",
+    "length": 24,
+    "text": "ALL ARE HERE",
+    "encoding": "fullwidth",
+    "note": "$10:B9D2"
+  },
+  {
+    "offset": "0839EB",
+    "length": 24,
+    "text": "SABAT BEGINS",
+    "encoding": "fullwidth",
+    "note": "$10:B9EB"
+  },
+  {
+    "offset": "083A07",
+    "length": 24,
+    "text": "WARM UP?",
+    "encoding": "fullwidth",
+    "note": "$10:BA07"
+  },
+  {
+    "offset": "083A20",
+    "length": 20,
+    "text": "POOR YOU!",
+    "encoding": "fullwidth",
+    "note": "$10:BA20"
+  },
+  {
+    "offset": "083A3D",
+    "length": 28,
+    "text": "ONALD CASTS",
+    "encoding": "fullwidth",
+    "note": "$10:BA3D"
+  },
+  {
+    "offset": "083A68",
+    "length": 24,
+    "text": "NOT BAD",
+    "encoding": "fullwidth",
+    "note": "$10:BA68"
+  },
+  {
+    "offset": "083A81",
+    "length": 26,
+    "text": "A CHALLENGE",
+    "encoding": "fullwidth",
+    "note": "$10:BA81"
+  },
+  {
+    "offset": "083A9F",
+    "length": 30,
+    "text": "LEONARD CASTS",
+    "encoding": "fullwidth",
+    "note": "$10:BA9F"
+  },
+  {
+    "offset": "083ACC",
+    "length": 18,
+    "text": "HEHEHE...",
+    "encoding": "fullwidth",
+    "note": "$10:BACC"
+  },
+  {
+    "offset": "083ADF",
+    "length": 32,
+    "text": "FOOLISH GUESTS!",
+    "encoding": "fullwidth",
+    "note": "$10:BADF"
+  },
+  {
+    "offset": "083B03",
+    "length": 30,
+    "text": "LEONARD CASTS",
+    "encoding": "fullwidth",
+    "note": "$10:BB03"
+  },
+  {
+    "offset": "083B33",
+    "length": 16,
+    "text": "YOU...",
+    "encoding": "fullwidth",
+    "note": "$10:BB33"
+  },
+  {
+    "offset": "083B44",
+    "length": 30,
+    "text": "YOU DID THE",
+    "encoding": "fullwidth",
+    "note": "$10:BB44"
+  },
+  {
+    "offset": "083B63",
+    "length": 32,
+    "text": "INSULTED ME!",
+    "encoding": "fullwidth",
+    "note": "$10:BB63"
+  },
+  {
+    "offset": "083B93",
+    "length": 30,
+    "text": "FOLLOWERS FLED",
+    "encoding": "fullwidth",
+    "note": "$10:BB93"
+  },
+  {
+    "offset": "083BC4",
+    "length": 14,
+    "text": " GOT",
+    "encoding": "fullwidth",
+    "note": "$10:BBC4"
+  },
+  {
+    "offset": "083BDB",
+    "length": 30,
+    "text": "CAN YOU LIVE",
+    "encoding": "fullwidth",
+    "note": "$10:BBDB"
+  },
+  {
+    "offset": "083C00",
+    "length": 16,
+    "text": "HOW SAD",
+    "encoding": "fullwidth",
+    "note": "$10:BC00"
+  },
+  {
+    "offset": "083C16",
+    "length": 26,
+    "text": "WELCOME, DIVA",
+    "encoding": "fullwidth",
+    "note": "$10:BC16"
+  },
+  {
+    "offset": "083C31",
+    "length": 16,
+    "text": "ENTER...",
+    "encoding": "fullwidth",
+    "note": "$10:BC31"
+  },
+  {
+    "offset": "083C4C",
+    "length": 26,
+    "text": "WOKE ME UP",
+    "encoding": "fullwidth",
+    "note": "$10:BC4C"
+  },
+  {
+    "offset": "083C67",
+    "length": 10,
+    "text": "THX",
+    "encoding": "fullwidth",
+    "note": "$10:BC67"
+  },
+  {
+    "offset": "083C7A",
+    "length": 32,
+    "text": "MEET MY SISTER",
+    "encoding": "fullwidth",
+    "note": "$10:BC7A"
+  },
+  {
+    "offset": "083C9E",
+    "length": 30,
+    "text": "SHE HAS A TOKEN",
+    "encoding": "fullwidth",
+    "note": "$10:BC9E"
+  },
+  {
+    "offset": "083CBD",
+    "length": 14,
+    "text": "TAKE IT",
+    "encoding": "fullwidth",
+    "note": "$10:BCBD"
+  },
+  {
+    "offset": "083CCF",
+    "length": 26,
+    "text": "ZARATAN ISLE",
+    "encoding": "fullwidth",
+    "note": "$10:BCCF"
+  },
+  {
+    "offset": "083CEA",
+    "length": 28,
+    "text": "AN ODD OLD MAN",
+    "encoding": "fullwidth",
+    "note": "$10:BCEA"
+  },
+  {
+    "offset": "083D07",
+    "length": 8,
+    "text": "SAY",
+    "encoding": "fullwidth",
+    "note": "$10:BD07"
+  },
+  {
+    "offset": "083D27",
+    "length": 10,
+    "text": "HERO!",
+    "encoding": "fullwidth",
+    "note": "$10:BD27"
+  },
+  {
+    "offset": "083D32",
+    "length": 24,
+    "text": "YOU MUST GO",
+    "encoding": "fullwidth",
+    "note": "$10:BD32"
+  },
+  {
+    "offset": "083D4B",
+    "length": 10,
+    "text": "TRIAL",
+    "encoding": "fullwidth",
+    "note": "$10:BD4B"
+  },
+  {
+    "offset": "083D59",
+    "length": 20,
+    "text": "IN GINZA",
+    "encoding": "fullwidth",
+    "note": "$10:BD59"
+  },
+  {
+    "offset": "083D7A",
+    "length": 18,
+    "text": "IT NESTED",
+    "encoding": "fullwidth",
+    "note": "$10:BD7A"
+  },
+  {
+    "offset": "083D8D",
+    "length": 22,
+    "text": "DEFEAT IT!",
+    "encoding": "fullwidth",
+    "note": "$10:BD8D"
+  },
+  {
+    "offset": "083DB1",
+    "length": 22,
+    "text": "GO, SAVIOR!",
+    "encoding": "fullwidth",
+    "note": "$10:BDB1"
+  },
+  {
+    "offset": "083DC8",
+    "length": 18,
+    "text": "HUMANS..",
+    "encoding": "fullwidth",
+    "note": "$10:BDC8"
+  },
+  {
+    "offset": "083DEF",
+    "length": 18,
+    "text": "TROUBLE!",
+    "encoding": "fullwidth",
+    "note": "$10:BDEF"
+  },
+  {
+    "offset": "083E04",
+    "length": 14,
+    "text": "LUCIFER",
+    "encoding": "fullwidth",
+    "note": "$10:BE04"
+  },
+  {
+    "offset": "083E13",
+    "length": 26,
+    "text": "REVIVED HIM!",
+    "encoding": "fullwidth",
+    "note": "$10:BE13"
+  },
+  {
+    "offset": "083E3B",
+    "length": 14,
+    "text": "WHAT?!",
+    "encoding": "fullwidth",
+    "note": "$10:BE3B"
+  },
+  {
+    "offset": "083E4A",
+    "length": 4,
+    "text": "GO",
+    "encoding": "fullwidth",
+    "note": "$10:BE4A"
+  },
+  {
+    "offset": "083E50",
+    "length": 10,
+    "text": "BEAT",
+    "encoding": "fullwidth",
+    "note": "$10:BE50"
+  },
+  {
+    "offset": "083E60",
+    "length": 14,
+    "text": "WAITED!",
+    "encoding": "fullwidth",
+    "note": "$10:BE60"
+  },
+  {
+    "offset": "083E72",
+    "length": 6,
+    "text": "YES",
+    "encoding": "fullwidth",
+    "note": "$10:BE72"
+  },
+  {
+    "offset": "083E7A",
+    "length": 14,
+    "text": "BEAT IT",
+    "encoding": "fullwidth",
+    "note": "$10:BE7A"
+  },
+  {
+    "offset": "083E89",
+    "length": 16,
+    "text": "YOU NOW",
+    "encoding": "fullwidth",
+    "note": "$10:BE89"
+  },
+  {
+    "offset": "083E9A",
+    "length": 28,
+    "text": "CAN USE THIS",
+    "encoding": "fullwidth",
+    "note": "$10:BE9A"
+  },
+  {
+    "offset": "083EBB",
+    "length": 22,
+    "text": "TAKE THIS!",
+    "encoding": "fullwidth",
+    "note": "$10:BEBB"
+  },
+  {
+    "offset": "083EDE",
+    "length": 14,
+    "text": " GOT",
+    "encoding": "fullwidth",
+    "note": "$10:BEDE"
+  },
+  {
+    "offset": "083EFC",
+    "length": 16,
+    "text": "MAN?",
+    "encoding": "fullwidth",
+    "note": "$10:BEFC"
+  },
+  {
+    "offset": "083F0D",
+    "length": 18,
+    "text": "DEMON?",
+    "encoding": "fullwidth",
+    "note": "$10:BF0D"
+  },
+  {
+    "offset": "083F20",
+    "length": 6,
+    "text": "AND",
+    "encoding": "fullwidth",
+    "note": "$10:BF20"
+  },
+  {
+    "offset": "083F33",
+    "length": 18,
+    "text": "JUSTICE?",
+    "encoding": "fullwidth",
+    "note": "$10:BF33"
+  },
+  {
+    "offset": "083F49",
+    "length": 32,
+    "text": "CAN YOU ANSWER?",
+    "encoding": "fullwidth",
+    "note": "$10:BF49"
+  },
+  {
+    "offset": "083F6A",
+    "length": 22,
+    "text": "YOUR DEEDS",
+    "encoding": "fullwidth",
+    "note": "$10:BF6A"
+  },
+  {
+    "offset": "083F81",
+    "length": 20,
+    "text": "IS KILLING",
+    "encoding": "fullwidth",
+    "note": "$10:BF81"
+  },
+  {
+    "offset": "083F96",
+    "length": 30,
+    "text": "NEVER FORGET",
+    "encoding": "fullwidth",
+    "note": "$10:BF96"
+  },
+  {
+    "offset": "083FB8",
+    "length": 30,
+    "text": "NEAR DREAM ISLE",
+    "encoding": "fullwidth",
+    "note": "$10:BFB8"
+  },
+  {
+    "offset": "083FD7",
+    "length": 28,
+    "text": "A NEW ISLAND",
+    "encoding": "fullwidth",
+    "note": "$10:BFD7"
+  },
+  {
+    "offset": "083FFA",
+    "length": 26,
+    "text": "IN COLOSSEUM",
+    "encoding": "fullwidth",
+    "note": "$10:BFFA"
+  },
+  {
+    "offset": "084015",
+    "length": 18,
+    "text": "NO MATCH!",
+    "encoding": "fullwidth",
+    "note": "$10:C015"
+  },
+  {
+    "offset": "084028",
+    "length": 22,
+    "text": "YOU AGREE?",
+    "encoding": "fullwidth",
+    "note": "$10:C028"
+  },
+  {
+    "offset": "084045",
+    "length": 24,
+    "text": "MOCK ME?!",
+    "encoding": "fullwidth",
+    "note": "$10:C045"
+  },
+  {
+    "offset": "084063",
+    "length": 10,
+    "text": "GO!",
+    "encoding": "fullwidth",
+    "note": "$10:C063"
+  },
+  {
+    "offset": "08407D",
+    "length": 20,
+    "text": "MY BAD...",
+    "encoding": "fullwidth",
+    "note": "$10:C07D"
+  },
+  {
+    "offset": "084095",
+    "length": 28,
+    "text": "SPARE ME!",
+    "encoding": "fullwidth",
+    "note": "$10:C095"
+  },
+  {
+    "offset": "0840C7",
+    "length": 14,
+    "text": " GOT",
+    "encoding": "fullwidth",
+    "note": "$10:C0C7"
+  },
+  {
+    "offset": "0840DB",
+    "length": 10,
+    "text": "YES!",
+    "encoding": "fullwidth",
+    "note": "$10:C0DB"
+  },
+  {
+    "offset": "0840E9",
+    "length": 14,
+    "text": "MERCY!",
+    "encoding": "fullwidth",
+    "note": "$10:C0E9"
   },
   {
     "offset": "088038",
