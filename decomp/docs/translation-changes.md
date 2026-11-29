@@ -64,13 +64,16 @@ resultados de validação. O estado consolidado fica em
 - Terceiro arco da história (`$10:C14D-D111`): 149 entradas — Shinjuku,
   loja de drogas da Mayumi, Torre de Tóquio, fronteira de Zaratan
   (`SHINJUKU B1`, `DROGARIA`, `AOPY GOLD DX`...).
-- `script_pt.json`/`script_en.json` passam de 90 para **1038 entradas**.
-- A cobertura continua incompleta: **208 runs / ≈1.914 caracteres**
-  ainda em japonês, quase todos no arco final (`$10:C301-E671`,
-  340 runs) e nos fragmentos de loot. O pool de batalha
-  `$11:A5A4-B13D` é dados mortos: o `battle_pt.json` já o substitui no
-  banco `$29`.
-  Mapa e plano em [`script-coverage.md`](script-coverage.md).
+- Ato final da história (`$10:D121-E671`): 194 entradas — Izanami,
+  Bael/Pazuzu, Mammon, terminal da coluna, espada Nihil e castelo final
+  (`MORA CAI`, `PAZUZU!`, `IZANAGI!`, `PEGOU NIHIL`, `O CASTELO SOBE`...).
+- `script_pt.json`/`script_en.json` passam de 90 para **1231 entradas**.
+- **A história principal está traduzida.** Restam apenas **15 runs /
+  81 caracteres**, todos fragmentos conectores de loot (`」を`,
+  `手に入れた`, `＄５００と「宝玉」を`, `ＭＡＧを`) e resíduo de
+  batalha. O pool `$11:A5A4-B13D` é dados mortos: o `battle_pt.json`
+  já o substitui no banco `$29`. Mapa em
+  [`script-coverage.md`](script-coverage.md).
 
 ### Menu e UI
 
@@ -281,15 +284,15 @@ resultados de validação. O estado consolidado fica em
 ## Hashes de referência
 
 - EN `full_names.sfc`:
-  - `d27d1e4be4500357f6d48f70713d627cf681b454d5b364c4d549ab9b58b32ad3`
+  - `ab4bea8d76733fb3ba61022eec2cace274ac1c502ea2dda6e91d7e8f458859f4`
 - EN `full_names.bps`:
   - 30.179 bytes
-  - `82d28155de83b84402ec2d59276addebbfdcaa7abbd4b892a2c4e55f01760e13`
+  - `8a7a4326804843278aa25fe7a04b63083d47ace6654c35a335d9f825c2a5fb6b`
 - PT `pt_full.sfc`:
-  - `1ee62fff336f1005b5d1b62780a0df04ae5ae20114749d0927b8510579845207`
+  - `bc6610fb4c761128057bcc4a15ea3036d6c42e258c6addc840244c8f0fa34412`
 - PT `pt_full.bps`:
   - 30.190 bytes
-  - `119f5c41c1a6e125ee93e987aaa60decd87fd758fdf528cbeaf0f260436ff826`
+  - `374c6db523703047c68f93fa0cee5d9b64812fa1e0d103fe16d5794b2504136e`
 - `menu_pt.bps`:
   - 2.517 bytes
   - `f16258388b94daddb944ce6acdda85c410cde3acfd345d306b290a3eba63714b`
@@ -341,7 +344,7 @@ resultados de validação. O estado consolidado fica em
 
 ## Pendências para a próxima revisão
 
-- Script: 208 runs / ≈1.914 caracteres ainda em japonês
+- Script: 15 runs / 81 caracteres (apenas fragmentos conectores)
   (restaurante, história, menus/magias). Ver `script-coverage.md`.
 - Nomes de itens/equipamentos T3: 298/299 traduzidos; resta apenas o
   placeholder vazio (índice 0).

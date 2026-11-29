@@ -4942,6 +4942,1357 @@
     "note": "$10:D111"
   },
   {
+    "offset": "085121",
+    "length": 20,
+    "text": "MORA CAI",
+    "encoding": "fullwidth",
+    "note": "$10:D121"
+  },
+  {
+    "offset": "085136",
+    "length": 22,
+    "text": "ENGOLIDO",
+    "encoding": "fullwidth",
+    "note": "$10:D136"
+  },
+  {
+    "offset": "085184",
+    "length": 18,
+    "text": "CRUZAR?",
+    "encoding": "fullwidth",
+    "note": "$10:D184"
+  },
+  {
+    "offset": "0851AE",
+    "length": 22,
+    "text": "IZANAMI",
+    "encoding": "fullwidth",
+    "note": "$10:D1AE"
+  },
+  {
+    "offset": "0851CA",
+    "length": 8,
+    "text": "...",
+    "encoding": "fullwidth",
+    "note": "$10:D1CA"
+  },
+  {
+    "offset": "0851D3",
+    "length": 30,
+    "text": "ARMADILHA ASMO",
+    "encoding": "fullwidth",
+    "note": "$10:D1D3"
+  },
+  {
+    "offset": "0851F2",
+    "length": 14,
+    "text": "CAIU",
+    "encoding": "fullwidth",
+    "note": "$10:D1F2"
+  },
+  {
+    "offset": "085204",
+    "length": 26,
+    "text": "ASMO NAO ESTA",
+    "encoding": "fullwidth",
+    "note": "$10:D204"
+  },
+  {
+    "offset": "08521F",
+    "length": 18,
+    "text": "TO TOKYO",
+    "encoding": "fullwidth",
+    "note": "$10:D21F"
+  },
+  {
+    "offset": "085235",
+    "length": 30,
+    "text": "ESPERO NA",
+    "encoding": "fullwidth",
+    "note": "$10:D235"
+  },
+  {
+    "offset": "085270",
+    "length": 18,
+    "text": "PRA ONDE?",
+    "encoding": "fullwidth",
+    "note": "$10:D270"
+  },
+  {
+    "offset": "08528D",
+    "length": 18,
+    "text": "CASTELO?",
+    "encoding": "fullwidth",
+    "note": "$10:D28D"
+  },
+  {
+    "offset": "0852A9",
+    "length": 10,
+    "text": "PODER",
+    "encoding": "fullwidth",
+    "note": "$10:D2A9"
+  },
+  {
+    "offset": "0852B4",
+    "length": 14,
+    "text": "SUMIU",
+    "encoding": "fullwidth",
+    "note": "$10:D2B4"
+  },
+  {
+    "offset": "0852D4",
+    "length": 8,
+    "text": "PORT",
+    "encoding": "fullwidth",
+    "note": "$10:D2D4"
+  },
+  {
+    "offset": "0852DD",
+    "length": 16,
+    "text": "SEGUIR?",
+    "encoding": "fullwidth",
+    "note": "$10:D2DD"
+  },
+  {
+    "offset": "085314",
+    "length": 6,
+    "text": "JA",
+    "encoding": "fullwidth",
+    "note": "$10:D314"
+  },
+  {
+    "offset": "08531C",
+    "length": 6,
+    "text": "!",
+    "encoding": "fullwidth",
+    "note": "$10:D31C"
+  },
+  {
+    "offset": "085331",
+    "length": 20,
+    "text": "DE BAEL",
+    "encoding": "fullwidth",
+    "note": "$10:D331"
+  },
+  {
+    "offset": "08534D",
+    "length": 26,
+    "text": "BAEL ODEIA",
+    "encoding": "fullwidth",
+    "note": "$10:D34D"
+  },
+  {
+    "offset": "085368",
+    "length": 14,
+    "text": "PAZUZU",
+    "encoding": "fullwidth",
+    "note": "$10:D368"
+  },
+  {
+    "offset": "08537A",
+    "length": 30,
+    "text": "PRA PASSAR,",
+    "encoding": "fullwidth",
+    "note": "$10:D37A"
+  },
+  {
+    "offset": "085399",
+    "length": 10,
+    "text": "TRAGA",
+    "encoding": "fullwidth",
+    "note": "$10:D399"
+  },
+  {
+    "offset": "0853AA",
+    "length": 18,
+    "text": "NAO PASSA",
+    "encoding": "fullwidth",
+    "note": "$10:D3AA"
+  },
+  {
+    "offset": "0853C2",
+    "length": 26,
+    "text": "TOME ISSO!",
+    "encoding": "fullwidth",
+    "note": "$10:D3C2"
+  },
+  {
+    "offset": "0853DD",
+    "length": 30,
+    "text": "ISSO QUEBRA",
+    "encoding": "fullwidth",
+    "note": "$10:D3DD"
+  },
+  {
+    "offset": "0853FC",
+    "length": 28,
+    "text": "A BARREIRA",
+    "encoding": "fullwidth",
+    "note": "$10:D3FC"
+  },
+  {
+    "offset": "085440",
+    "length": 12,
+    "text": "PECO",
+    "encoding": "fullwidth",
+    "note": "$10:D440"
+  },
+  {
+    "offset": "085459",
+    "length": 22,
+    "text": "PAZUZU!",
+    "encoding": "fullwidth",
+    "note": "$10:D459"
+  },
+  {
+    "offset": "085470",
+    "length": 12,
+    "text": "RAPIDO",
+    "encoding": "fullwidth",
+    "note": "$10:D470"
+  },
+  {
+    "offset": "08547E",
+    "length": 4,
+    "text": "!",
+    "encoding": "fullwidth",
+    "note": "$10:D47E"
+  },
+  {
+    "offset": "085483",
+    "length": 10,
+    "text": "DE",
+    "encoding": "fullwidth",
+    "note": "$10:D483"
+  },
+  {
+    "offset": "085494",
+    "length": 32,
+    "text": "ENTAO LUTAMOS",
+    "encoding": "fullwidth",
+    "note": "$10:D494"
+  },
+  {
+    "offset": "0854BC",
+    "length": 20,
+    "text": "A CABECA?",
+    "encoding": "fullwidth",
+    "note": "$10:D4BC"
+  },
+  {
+    "offset": "0854D1",
+    "length": 30,
+    "text": "ESQUECEU?!",
+    "encoding": "fullwidth",
+    "note": "$10:D4D1"
+  },
+  {
+    "offset": "0854FC",
+    "length": 8,
+    "text": "ESSA",
+    "encoding": "fullwidth",
+    "note": "$10:D4FC"
+  },
+  {
+    "offset": "085506",
+    "length": 10,
+    "text": "...",
+    "encoding": "fullwidth",
+    "note": "$10:D506"
+  },
+  {
+    "offset": "085511",
+    "length": 18,
+    "text": "QUE PENA",
+    "encoding": "fullwidth",
+    "note": "$10:D511"
+  },
+  {
+    "offset": "085527",
+    "length": 26,
+    "text": "UM PRESENTE",
+    "encoding": "fullwidth",
+    "note": "$10:D527"
+  },
+  {
+    "offset": "085542",
+    "length": 10,
+    "text": "SIM",
+    "encoding": "fullwidth",
+    "note": "$10:D542"
+  },
+  {
+    "offset": "08554D",
+    "length": 22,
+    "text": "RECEBA!",
+    "encoding": "fullwidth",
+    "note": "$10:D54D"
+  },
+  {
+    "offset": "08556E",
+    "length": 22,
+    "text": "MAMMON ABRE",
+    "encoding": "fullwidth",
+    "note": "$10:D56E"
+  },
+  {
+    "offset": "085599",
+    "length": 18,
+    "text": "ABRIR?",
+    "encoding": "fullwidth",
+    "note": "$10:D599"
+  },
+  {
+    "offset": "0855BD",
+    "length": 20,
+    "text": "ABRE MAOS,",
+    "encoding": "fullwidth",
+    "note": "$10:D5BD"
+  },
+  {
+    "offset": "0855D2",
+    "length": 22,
+    "text": "PORTA ABRE",
+    "encoding": "fullwidth",
+    "note": "$10:D5D2"
+  },
+  {
+    "offset": "0855F5",
+    "length": 22,
+    "text": "MAS NINGUEM",
+    "encoding": "fullwidth",
+    "note": "$10:D5F5"
+  },
+  {
+    "offset": "08560C",
+    "length": 12,
+    "text": "PODIA",
+    "encoding": "fullwidth",
+    "note": "$10:D60C"
+  },
+  {
+    "offset": "085626",
+    "length": 24,
+    "text": "MINHA PROVA",
+    "encoding": "fullwidth",
+    "note": "$10:D626"
+  },
+  {
+    "offset": "08563F",
+    "length": 24,
+    "text": "VERDADEIRO",
+    "encoding": "fullwidth",
+    "note": "$10:D63F"
+  },
+  {
+    "offset": "08565B",
+    "length": 30,
+    "text": "ARRISCA A VIDA?",
+    "encoding": "fullwidth",
+    "note": "$10:D65B"
+  },
+  {
+    "offset": "08567A",
+    "length": 24,
+    "text": "CORAGEM?",
+    "encoding": "fullwidth",
+    "note": "$10:D67A"
+  },
+  {
+    "offset": "085699",
+    "length": 26,
+    "text": "O FUTURO DA",
+    "encoding": "fullwidth",
+    "note": "$10:D699"
+  },
+  {
+    "offset": "0856B4",
+    "length": 10,
+    "text": "FACA",
+    "encoding": "fullwidth",
+    "note": "$10:D6B4"
+  },
+  {
+    "offset": "0856C2",
+    "length": 26,
+    "text": "PRA PROVA?",
+    "encoding": "fullwidth",
+    "note": "$10:D6C2"
+  },
+  {
+    "offset": "0856E6",
+    "length": 26,
+    "text": "PATETICO...",
+    "encoding": "fullwidth",
+    "note": "$10:D6E6"
+  },
+  {
+    "offset": "085701",
+    "length": 32,
+    "text": "SEM ESPERANCA",
+    "encoding": "fullwidth",
+    "note": "$10:D701"
+  },
+  {
+    "offset": "08574B",
+    "length": 14,
+    "text": "O QUE?",
+    "encoding": "fullwidth",
+    "note": "$10:D74B"
+  },
+  {
+    "offset": "08576E",
+    "length": 14,
+    "text": "O QUE?",
+    "encoding": "fullwidth",
+    "note": "$10:D76E"
+  },
+  {
+    "offset": "0857C0",
+    "length": 14,
+    "text": "CHECAR",
+    "encoding": "fullwidth",
+    "note": "$10:D7C0"
+  },
+  {
+    "offset": "0857CF",
+    "length": 20,
+    "text": "M PROG ON",
+    "encoding": "fullwidth",
+    "note": "$10:D7CF"
+  },
+  {
+    "offset": "0857E4",
+    "length": 22,
+    "text": "MENSAGEM",
+    "encoding": "fullwidth",
+    "note": "$10:D7E4"
+  },
+  {
+    "offset": "0857FE",
+    "length": 32,
+    "text": "DE O FIRE",
+    "encoding": "fullwidth",
+    "note": "$10:D7FE"
+  },
+  {
+    "offset": "08581F",
+    "length": 24,
+    "text": "AO ABRIGO",
+    "encoding": "fullwidth",
+    "note": "$10:D81F"
+  },
+  {
+    "offset": "085838",
+    "length": 8,
+    "text": "ISSO",
+    "encoding": "fullwidth",
+    "note": "$10:D838"
+  },
+  {
+    "offset": "085842",
+    "length": 4,
+    "text": "A",
+    "encoding": "fullwidth",
+    "note": "$10:D842"
+  },
+  {
+    "offset": "085847",
+    "length": 12,
+    "text": "DAR",
+    "encoding": "fullwidth",
+    "note": "$10:D847"
+  },
+  {
+    "offset": "085857",
+    "length": 20,
+    "text": "M PROG FIM",
+    "encoding": "fullwidth",
+    "note": "$10:D857"
+  },
+  {
+    "offset": "085882",
+    "length": 14,
+    "text": "APAGADO",
+    "encoding": "fullwidth",
+    "note": "$10:D882"
+  },
+  {
+    "offset": "085898",
+    "length": 30,
+    "text": "VOLTE SEMPRE",
+    "encoding": "fullwidth",
+    "note": "$10:D898"
+  },
+  {
+    "offset": "0858C9",
+    "length": 14,
+    "text": "CHECAR",
+    "encoding": "fullwidth",
+    "note": "$10:D8C9"
+  },
+  {
+    "offset": "0858D8",
+    "length": 20,
+    "text": "M PROG ON",
+    "encoding": "fullwidth",
+    "note": "$10:D8D8"
+  },
+  {
+    "offset": "0858ED",
+    "length": 22,
+    "text": "MENSAGEM",
+    "encoding": "fullwidth",
+    "note": "$10:D8ED"
+  },
+  {
+    "offset": "085907",
+    "length": 20,
+    "text": "BEM VINDO",
+    "encoding": "fullwidth",
+    "note": "$10:D907"
+  },
+  {
+    "offset": "08591C",
+    "length": 32,
+    "text": "AQUI GRAVA",
+    "encoding": "fullwidth",
+    "note": "$10:D91C"
+  },
+  {
+    "offset": "08593D",
+    "length": 30,
+    "text": "E ENVIA PRA",
+    "encoding": "fullwidth",
+    "note": "$10:D93D"
+  },
+  {
+    "offset": "08595C",
+    "length": 10,
+    "text": "FORA",
+    "encoding": "fullwidth",
+    "note": "$10:D95C"
+  },
+  {
+    "offset": "08596A",
+    "length": 24,
+    "text": "TERMINAIS",
+    "encoding": "fullwidth",
+    "note": "$10:D96A"
+  },
+  {
+    "offset": "085983",
+    "length": 14,
+    "text": "VISITE",
+    "encoding": "fullwidth",
+    "note": "$10:D983"
+  },
+  {
+    "offset": "085992",
+    "length": 28,
+    "text": "VAO AJUDAR",
+    "encoding": "fullwidth",
+    "note": "$10:D992"
+  },
+  {
+    "offset": "0859CE",
+    "length": 6,
+    "text": "E",
+    "encoding": "fullwidth",
+    "note": "$10:D9CE"
+  },
+  {
+    "offset": "0859D6",
+    "length": 12,
+    "text": "ENVIAR",
+    "encoding": "fullwidth",
+    "note": "$10:D9D6"
+  },
+  {
+    "offset": "0859FC",
+    "length": 20,
+    "text": "BIO SCAN",
+    "encoding": "fullwidth",
+    "note": "$10:D9FC"
+  },
+  {
+    "offset": "085A25",
+    "length": 18,
+    "text": "DNA SCAN",
+    "encoding": "fullwidth",
+    "note": "$10:DA25"
+  },
+  {
+    "offset": "085A56",
+    "length": 28,
+    "text": "W. RIKER OK",
+    "encoding": "fullwidth",
+    "note": "$10:DA56"
+  },
+  {
+    "offset": "085A7E",
+    "length": 6,
+    "text": "HE?",
+    "encoding": "fullwidth",
+    "note": "$10:DA7E"
+  },
+  {
+    "offset": "085A92",
+    "length": 14,
+    "text": "GENE",
+    "encoding": "fullwidth",
+    "note": "$10:DA92"
+  },
+  {
+    "offset": "085AAB",
+    "length": 28,
+    "text": "IMAGINACAO",
+    "encoding": "fullwidth",
+    "note": "$10:DAAB"
+  },
+  {
+    "offset": "085AD5",
+    "length": 12,
+    "text": "NORMAL",
+    "encoding": "fullwidth",
+    "note": "$10:DAD5"
+  },
+  {
+    "offset": "085AEB",
+    "length": 16,
+    "text": "TERMINAL",
+    "encoding": "fullwidth",
+    "note": "$10:DAEB"
+  },
+  {
+    "offset": "085AFF",
+    "length": 24,
+    "text": "SEM BAEL",
+    "encoding": "fullwidth",
+    "note": "$10:DAFF"
+  },
+  {
+    "offset": "085B18",
+    "length": 16,
+    "text": "SEM PASS",
+    "encoding": "fullwidth",
+    "note": "$10:DB18"
+  },
+  {
+    "offset": "085B2C",
+    "length": 26,
+    "text": "NAO PONTE?",
+    "encoding": "fullwidth",
+    "note": "$10:DB2C"
+  },
+  {
+    "offset": "085B47",
+    "length": 18,
+    "text": "O MEIO?",
+    "encoding": "fullwidth",
+    "note": "$10:DB47"
+  },
+  {
+    "offset": "085B8E",
+    "length": 16,
+    "text": "PILARES",
+    "encoding": "fullwidth",
+    "note": "$10:DB8E"
+  },
+  {
+    "offset": "085B9F",
+    "length": 24,
+    "text": "NO CENTRO",
+    "encoding": "fullwidth",
+    "note": "$10:DB9F"
+  },
+  {
+    "offset": "085BCE",
+    "length": 26,
+    "text": "SUGADOS,",
+    "encoding": "fullwidth",
+    "note": "$10:DBCE"
+  },
+  {
+    "offset": "085BE9",
+    "length": 28,
+    "text": "UM PILAR",
+    "encoding": "fullwidth",
+    "note": "$10:DBE9"
+  },
+  {
+    "offset": "085C0C",
+    "length": 16,
+    "text": "ENTRAR?",
+    "encoding": "fullwidth",
+    "note": "$10:DC0C"
+  },
+  {
+    "offset": "085C30",
+    "length": 20,
+    "text": "PILAR",
+    "encoding": "fullwidth",
+    "note": "$10:DC30"
+  },
+  {
+    "offset": "085C54",
+    "length": 18,
+    "text": "IZANAGI!",
+    "encoding": "fullwidth",
+    "note": "$10:DC54"
+  },
+  {
+    "offset": "085C6A",
+    "length": 32,
+    "text": "SALVE IZANAMI",
+    "encoding": "fullwidth",
+    "note": "$10:DC6A"
+  },
+  {
+    "offset": "085C8E",
+    "length": 26,
+    "text": "MAS TUDO BEM",
+    "encoding": "fullwidth",
+    "note": "$10:DC8E"
+  },
+  {
+    "offset": "085CA9",
+    "length": 30,
+    "text": "ESCOLHA SUA",
+    "encoding": "fullwidth",
+    "note": "$10:DCA9"
+  },
+  {
+    "offset": "085CD3",
+    "length": 16,
+    "text": "IZANAMI!",
+    "encoding": "fullwidth",
+    "note": "$10:DCD3"
+  },
+  {
+    "offset": "085CEF",
+    "length": 26,
+    "text": "TEMPLO LUCIF",
+    "encoding": "fullwidth",
+    "note": "$10:DCEF"
+  },
+  {
+    "offset": "085D0A",
+    "length": 26,
+    "text": "OFERECA 5",
+    "encoding": "fullwidth",
+    "note": "$10:DD0A"
+  },
+  {
+    "offset": "085D2B",
+    "length": 18,
+    "text": "BRILHANDO",
+    "encoding": "fullwidth",
+    "note": "$10:DD2B"
+  },
+  {
+    "offset": "085D3E",
+    "length": 24,
+    "text": "5 ORBS EM 1",
+    "encoding": "fullwidth",
+    "note": "$10:DD3E"
+  },
+  {
+    "offset": "085D86",
+    "length": 24,
+    "text": "PEGOU ORBE",
+    "encoding": "fullwidth",
+    "note": "$10:DD86"
+  },
+  {
+    "offset": "085DA2",
+    "length": 20,
+    "text": "ORBE DA",
+    "encoding": "fullwidth",
+    "note": "$10:DDA2"
+  },
+  {
+    "offset": "085DB7",
+    "length": 12,
+    "text": "VOCES",
+    "encoding": "fullwidth",
+    "note": "$10:DDB7"
+  },
+  {
+    "offset": "085DC4",
+    "length": 22,
+    "text": "PRA LUCIFER",
+    "encoding": "fullwidth",
+    "note": "$10:DDC4"
+  },
+  {
+    "offset": "085DDE",
+    "length": 12,
+    "text": "VOCES",
+    "encoding": "fullwidth",
+    "note": "$10:DDDE"
+  },
+  {
+    "offset": "085DEB",
+    "length": 24,
+    "text": "ESPERANCA",
+    "encoding": "fullwidth",
+    "note": "$10:DDEB"
+  },
+  {
+    "offset": "085E19",
+    "length": 24,
+    "text": "PEGOU ORBE",
+    "encoding": "fullwidth",
+    "note": "$10:DE19"
+  },
+  {
+    "offset": "085E35",
+    "length": 20,
+    "text": "ORBE DA",
+    "encoding": "fullwidth",
+    "note": "$10:DE35"
+  },
+  {
+    "offset": "085E53",
+    "length": 6,
+    "text": "IR",
+    "encoding": "fullwidth",
+    "note": "$10:DE53"
+  },
+  {
+    "offset": "085E6C",
+    "length": 22,
+    "text": "FOGO LOUCO",
+    "encoding": "fullwidth",
+    "note": "$10:DE6C"
+  },
+  {
+    "offset": "085E83",
+    "length": 20,
+    "text": "NAO PASSA",
+    "encoding": "fullwidth",
+    "note": "$10:DE83"
+  },
+  {
+    "offset": "085EA8",
+    "length": 24,
+    "text": "USAR GEMA?",
+    "encoding": "fullwidth",
+    "note": "$10:DEA8"
+  },
+  {
+    "offset": "085ED6",
+    "length": 14,
+    "text": "GEMA",
+    "encoding": "fullwidth",
+    "note": "$10:DED6"
+  },
+  {
+    "offset": "085EE5",
+    "length": 30,
+    "text": "AGUA JORRA",
+    "encoding": "fullwidth",
+    "note": "$10:DEE5"
+  },
+  {
+    "offset": "085F0E",
+    "length": 10,
+    "text": "SUMIU",
+    "encoding": "fullwidth",
+    "note": "$10:DF0E"
+  },
+  {
+    "offset": "085F31",
+    "length": 8,
+    "text": "AH..",
+    "encoding": "fullwidth",
+    "note": "$10:DF31"
+  },
+  {
+    "offset": "085F3A",
+    "length": 18,
+    "text": "SE TIVES",
+    "encoding": "fullwidth",
+    "note": "$10:DF3A"
+  },
+  {
+    "offset": "085F4D",
+    "length": 32,
+    "text": "PODIA TIRAR",
+    "encoding": "fullwidth",
+    "note": "$10:DF4D"
+  },
+  {
+    "offset": "085F77",
+    "length": 20,
+    "text": "PERIGO!",
+    "encoding": "fullwidth",
+    "note": "$10:DF77"
+  },
+  {
+    "offset": "085FAA",
+    "length": 12,
+    "text": "AH..",
+    "encoding": "fullwidth",
+    "note": "$10:DFAA"
+  },
+  {
+    "offset": "085FB8",
+    "length": 14,
+    "text": "FALHEI",
+    "encoding": "fullwidth",
+    "note": "$10:DFB8"
+  },
+  {
+    "offset": "085FCF",
+    "length": 16,
+    "text": "DURO",
+    "encoding": "fullwidth",
+    "note": "$10:DFCF"
+  },
+  {
+    "offset": "085FE5",
+    "length": 24,
+    "text": "SELADO...?",
+    "encoding": "fullwidth",
+    "note": "$10:DFE5"
+  },
+  {
+    "offset": "086002",
+    "length": 30,
+    "text": "LUTAR DE NOVO",
+    "encoding": "fullwidth",
+    "note": "$10:E002"
+  },
+  {
+    "offset": "086024",
+    "length": 30,
+    "text": "TIRE A ESPADA",
+    "encoding": "fullwidth",
+    "note": "$10:E024"
+  },
+  {
+    "offset": "08605C",
+    "length": 14,
+    "text": "POR TI",
+    "encoding": "fullwidth",
+    "note": "$10:E05C"
+  },
+  {
+    "offset": "08606B",
+    "length": 18,
+    "text": "EU ENTRO",
+    "encoding": "fullwidth",
+    "note": "$10:E06B"
+  },
+  {
+    "offset": "086084",
+    "length": 12,
+    "text": "AH...",
+    "encoding": "fullwidth",
+    "note": "$10:E084"
+  },
+  {
+    "offset": "086091",
+    "length": 14,
+    "text": "PENA...",
+    "encoding": "fullwidth",
+    "note": "$10:E091"
+  },
+  {
+    "offset": "0860A3",
+    "length": 22,
+    "text": "SE PRECISAR",
+    "encoding": "fullwidth",
+    "note": "$10:E0A3"
+  },
+  {
+    "offset": "0860BA",
+    "length": 14,
+    "text": "CHAME",
+    "encoding": "fullwidth",
+    "note": "$10:E0BA"
+  },
+  {
+    "offset": "0860D2",
+    "length": 28,
+    "text": "SO VOCE PODE",
+    "encoding": "fullwidth",
+    "note": "$10:E0D2"
+  },
+  {
+    "offset": "0860EF",
+    "length": 32,
+    "text": "ME LIBERTE!",
+    "encoding": "fullwidth",
+    "note": "$10:E0EF"
+  },
+  {
+    "offset": "086118",
+    "length": 30,
+    "text": "PENA, EU",
+    "encoding": "fullwidth",
+    "note": "$10:E118"
+  },
+  {
+    "offset": "086137",
+    "length": 18,
+    "text": "ACREDITEI",
+    "encoding": "fullwidth",
+    "note": "$10:E137"
+  },
+  {
+    "offset": "08615A",
+    "length": 4,
+    "text": "..",
+    "encoding": "fullwidth",
+    "note": "$10:E15A"
+  },
+  {
+    "offset": "086161",
+    "length": 14,
+    "text": "ESPADA",
+    "encoding": "fullwidth",
+    "note": "$10:E161"
+  },
+  {
+    "offset": "086170",
+    "length": 10,
+    "text": "TOCO",
+    "encoding": "fullwidth",
+    "note": "$10:E170"
+  },
+  {
+    "offset": "08617E",
+    "length": 20,
+    "text": "APERTO",
+    "encoding": "fullwidth",
+    "note": "$10:E17E"
+  },
+  {
+    "offset": "086196",
+    "length": 10,
+    "text": "ESPAD",
+    "encoding": "fullwidth",
+    "note": "$10:E196"
+  },
+  {
+    "offset": "0861A2",
+    "length": 8,
+    "text": "DO",
+    "encoding": "fullwidth",
+    "note": "$10:E1A2"
+  },
+  {
+    "offset": "0861AB",
+    "length": 14,
+    "text": "SAI!",
+    "encoding": "fullwidth",
+    "note": "$10:E1AB"
+  },
+  {
+    "offset": "0861CA",
+    "length": 32,
+    "text": "SELO QUEBRADO",
+    "encoding": "fullwidth",
+    "note": "$10:E1CA"
+  },
+  {
+    "offset": "0861EB",
+    "length": 30,
+    "text": "PEGOU KUCHI",
+    "encoding": "fullwidth",
+    "note": "$10:E1EB"
+  },
+  {
+    "offset": "08620D",
+    "length": 10,
+    "text": "VALEU",
+    "encoding": "fullwidth",
+    "note": "$10:E20D"
+  },
+  {
+    "offset": "086218",
+    "length": 26,
+    "text": "ME ACEITA?",
+    "encoding": "fullwidth",
+    "note": "$10:E218"
+  },
+  {
+    "offset": "086239",
+    "length": 22,
+    "text": "EU QUERIA",
+    "encoding": "fullwidth",
+    "note": "$10:E239"
+  },
+  {
+    "offset": "086250",
+    "length": 32,
+    "text": "OUTRA HORA",
+    "encoding": "fullwidth",
+    "note": "$10:E250"
+  },
+  {
+    "offset": "086276",
+    "length": 28,
+    "text": "NADA AQUI",
+    "encoding": "fullwidth",
+    "note": "$10:E276"
+  },
+  {
+    "offset": "086298",
+    "length": 26,
+    "text": "AINDA NAO?",
+    "encoding": "fullwidth",
+    "note": "$10:E298"
+  },
+  {
+    "offset": "0862BE",
+    "length": 4,
+    "text": "..",
+    "encoding": "fullwidth",
+    "note": "$10:E2BE"
+  },
+  {
+    "offset": "0862C3",
+    "length": 22,
+    "text": "SEM PALAVRA",
+    "encoding": "fullwidth",
+    "note": "$10:E2C3"
+  },
+  {
+    "offset": "0862E7",
+    "length": 12,
+    "text": "VAMOS!",
+    "encoding": "fullwidth",
+    "note": "$10:E2E7"
+  },
+  {
+    "offset": "08631B",
+    "length": 18,
+    "text": "ESPADA",
+    "encoding": "fullwidth",
+    "note": "$10:E31B"
+  },
+  {
+    "offset": "08632E",
+    "length": 18,
+    "text": "ESPADA",
+    "encoding": "fullwidth",
+    "note": "$10:E32E"
+  },
+  {
+    "offset": "086341",
+    "length": 16,
+    "text": "TIRAR?",
+    "encoding": "fullwidth",
+    "note": "$10:E341"
+  },
+  {
+    "offset": "086368",
+    "length": 18,
+    "text": "PRESENTE?",
+    "encoding": "fullwidth",
+    "note": "$10:E368"
+  },
+  {
+    "offset": "08637B",
+    "length": 6,
+    "text": "A",
+    "encoding": "fullwidth",
+    "note": "$10:E37B"
+  },
+  {
+    "offset": "086383",
+    "length": 4,
+    "text": "..",
+    "encoding": "fullwidth",
+    "note": "$10:E383"
+  },
+  {
+    "offset": "086388",
+    "length": 16,
+    "text": "CRAVADA",
+    "encoding": "fullwidth",
+    "note": "$10:E388"
+  },
+  {
+    "offset": "08639C",
+    "length": 16,
+    "text": "TIRAR?",
+    "encoding": "fullwidth",
+    "note": "$10:E39C"
+  },
+  {
+    "offset": "0863C7",
+    "length": 4,
+    "text": "!",
+    "encoding": "fullwidth",
+    "note": "$10:E3C7"
+  },
+  {
+    "offset": "0863CC",
+    "length": 12,
+    "text": "PEGOU",
+    "encoding": "fullwidth",
+    "note": "$10:E3CC"
+  },
+  {
+    "offset": "0863DC",
+    "length": 32,
+    "text": "LOCAL NIHIL",
+    "encoding": "fullwidth",
+    "note": "$10:E3DC"
+  },
+  {
+    "offset": "086402",
+    "length": 16,
+    "text": "QUEM?",
+    "encoding": "fullwidth",
+    "note": "$10:E402"
+  },
+  {
+    "offset": "086449",
+    "length": 20,
+    "text": "NAO SAI!",
+    "encoding": "fullwidth",
+    "note": "$10:E449"
+  },
+  {
+    "offset": "086468",
+    "length": 26,
+    "text": "PEGOU NIHIL",
+    "encoding": "fullwidth",
+    "note": "$10:E468"
+  },
+  {
+    "offset": "086484",
+    "length": 8,
+    "text": "NADA",
+    "encoding": "fullwidth",
+    "note": "$10:E484"
+  },
+  {
+    "offset": "0864B0",
+    "length": 10,
+    "text": "VAZIO",
+    "encoding": "fullwidth",
+    "note": "$10:E4B0"
+  },
+  {
+    "offset": "0864CF",
+    "length": 8,
+    "text": "NADA",
+    "encoding": "fullwidth",
+    "note": "$10:E4CF"
+  },
+  {
+    "offset": "0864DB",
+    "length": 18,
+    "text": "PORTAL",
+    "encoding": "fullwidth",
+    "note": "$10:E4DB"
+  },
+  {
+    "offset": "0864EE",
+    "length": 16,
+    "text": "ENTRAR?",
+    "encoding": "fullwidth",
+    "note": "$10:E4EE"
+  },
+  {
+    "offset": "08651C",
+    "length": 10,
+    "text": "USOU",
+    "encoding": "fullwidth",
+    "note": "$10:E51C"
+  },
+  {
+    "offset": "086534",
+    "length": 30,
+    "text": "TRANCADA",
+    "encoding": "fullwidth",
+    "note": "$10:E534"
+  },
+  {
+    "offset": "086556",
+    "length": 18,
+    "text": "ENTRAR",
+    "encoding": "fullwidth",
+    "note": "$10:E556"
+  },
+  {
+    "offset": "08657C",
+    "length": 16,
+    "text": "PALACIO",
+    "encoding": "fullwidth",
+    "note": "$10:E57C"
+  },
+  {
+    "offset": "08658F",
+    "length": 4,
+    "text": "C.",
+    "encoding": "fullwidth",
+    "note": "$10:E58F"
+  },
+  {
+    "offset": "086597",
+    "length": 30,
+    "text": "UMA PAREDE",
+    "encoding": "fullwidth",
+    "note": "$10:E597"
+  },
+  {
+    "offset": "0865B6",
+    "length": 26,
+    "text": "NAO DEU",
+    "encoding": "fullwidth",
+    "note": "$10:E5B6"
+  },
+  {
+    "offset": "0865E0",
+    "length": 16,
+    "text": "CASTELO?",
+    "encoding": "fullwidth",
+    "note": "$10:E5E0"
+  },
+  {
+    "offset": "0865F9",
+    "length": 10,
+    "text": "GRITO",
+    "encoding": "fullwidth",
+    "note": "$10:E5F9"
+  },
+  {
+    "offset": "086604",
+    "length": 22,
+    "text": "OUVI ALGO",
+    "encoding": "fullwidth",
+    "note": "$10:E604"
+  },
+  {
+    "offset": "086631",
+    "length": 22,
+    "text": "ASTAROTH",
+    "encoding": "fullwidth",
+    "note": "$10:E631"
+  },
+  {
+    "offset": "086658",
+    "length": 24,
+    "text": "GRANDE SOM",
+    "encoding": "fullwidth",
+    "note": "$10:E658"
+  },
+  {
+    "offset": "086671",
+    "length": 30,
+    "text": "O CASTELO SOBE",
+    "encoding": "fullwidth",
+    "note": "$10:E671"
+  },
+  {
     "offset": "088038",
     "length": 22,
     "text": "MANUTENCAO",
