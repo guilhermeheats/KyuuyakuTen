@@ -13,20 +13,20 @@ resumo de revisão; os detalhes de implementação ficam em
 
 Hashes do build PT atual:
 
-- ROM `d243c8479a67422be0c056eb93bbc6aca9c5b3d1934f3d521c679fcf281b1f21`
-- BPS `4759f074db4562e6d3cbe58f6ad40b1bc4e6920e1c3762206096ecc5bf066924`
+- ROM `0dd06ef9c6aa49ef4c8464f3030239abbeba64e86d3693d4e4b07e7a201d94a6`
+- BPS `0dc415c864da45541308e60c4598b8c7b8493f698d6c6164683ad1fa39ae5983`
   (30.190 bytes)
 - `menu_pt.bps` 2.517 bytes
 
 Hashes do build EN atual:
 
-- ROM `c1deb75d83a34289c54f4362bafd0999a50d8c62b561e0226b476ce01b90fe24`
-- BPS `bf6a3043d218558e9e08f5f36713912d958a71c98840bb345110eb5b270ac5db`
+- ROM `7862e1fc1058976d2975e2cfe6f4897fb1f0a2d51b06d9fcede4bc8d75dfab32`
+- BPS `de53062d59e45f3f31a50591e44ca9b838325dbb8681ce66e99ae9201a090389`
   (30.179 bytes)
 
 O build PT usa:
 - UI/menu PT-BR (`menu_pt.json`, 146 entradas);
-- script PT-BR (`script_pt.json`, 615 entradas; cobertura parcial, ver
+- script PT-BR (`script_pt.json`, 747 entradas; cobertura parcial, ver
   [`script-coverage.md`](script-coverage.md));
 - criação de personagem e abertura do banco `$05`
   (`startup_pt.json`, 42 entradas + `startup_raw.json`);

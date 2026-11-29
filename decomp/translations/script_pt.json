@@ -1967,6 +1967,202 @@
     "note": "opening $10:A209"
   },
   {
+    "offset": "082221",
+    "length": 24,
+    "text": "O QUE FOI?",
+    "encoding": "fullwidth",
+    "note": "$10:A221"
+  },
+  {
+    "offset": "082241",
+    "length": 22,
+    "text": "SALA COMP",
+    "encoding": "fullwidth",
+    "note": "$10:A241"
+  },
+  {
+    "offset": "082258",
+    "length": 26,
+    "text": "RPG DEVIL",
+    "encoding": "fullwidth",
+    "note": "$10:A258"
+  },
+  {
+    "offset": "082273",
+    "length": 14,
+    "text": "JOGANDO",
+    "encoding": "fullwidth",
+    "note": "$10:A273"
+  },
+  {
+    "offset": "082286",
+    "length": 16,
+    "text": "ACORDOU",
+    "encoding": "fullwidth",
+    "note": "$10:A286"
+  },
+  {
+    "offset": "08229B",
+    "length": 22,
+    "text": "ATONITO",
+    "encoding": "fullwidth",
+    "note": "$10:A29B"
+  },
+  {
+    "offset": "0822B2",
+    "length": 6,
+    "text": "AMI",
+    "encoding": "fullwidth",
+    "note": "$10:A2B2"
+  },
+  {
+    "offset": "0822BD",
+    "length": 32,
+    "text": "SEM FALA",
+    "encoding": "fullwidth",
+    "note": "$10:A2BD"
+  },
+  {
+    "offset": "0822DE",
+    "length": 28,
+    "text": "FALOU ANIMADO",
+    "encoding": "fullwidth",
+    "note": "$10:A2DE"
+  },
+  {
+    "offset": "0822FF",
+    "length": 30,
+    "text": "NAO ERA JOGO!",
+    "encoding": "fullwidth",
+    "note": "$10:A2FF"
+  },
+  {
+    "offset": "08231E",
+    "length": 28,
+    "text": "PROBLEMA",
+    "encoding": "fullwidth",
+    "note": "$10:A31E"
+  },
+  {
+    "offset": "08233B",
+    "length": 28,
+    "text": "ENVOLVIDOS!",
+    "encoding": "fullwidth",
+    "note": "$10:A33B"
+  },
+  {
+    "offset": "08235C",
+    "length": 4,
+    "text": "MA",
+    "encoding": "fullwidth",
+    "note": "$10:A35C"
+  },
+  {
+    "offset": "08236D",
+    "length": 32,
+    "text": "NAO DA PRA FUGIR",
+    "encoding": "fullwidth",
+    "note": "$10:A36D"
+  },
+  {
+    "offset": "082392",
+    "length": 26,
+    "text": "ACEITE SER O",
+    "encoding": "fullwidth",
+    "note": "$10:A392"
+  },
+  {
+    "offset": "0823AD",
+    "length": 16,
+    "text": "SALVADOR",
+    "encoding": "fullwidth",
+    "note": "$10:A3AD"
+  },
+  {
+    "offset": "0823BE",
+    "length": 32,
+    "text": "PRIMEIRO ARSENAL",
+    "encoding": "fullwidth",
+    "note": "$10:A3BE"
+  },
+  {
+    "offset": "0823DF",
+    "length": 14,
+    "text": "PEGAR!",
+    "encoding": "fullwidth",
+    "note": "$10:A3DF"
+  },
+  {
+    "offset": "0823FE",
+    "length": 26,
+    "text": "TORRE DEDALO",
+    "encoding": "fullwidth",
+    "note": "$10:A3FE"
+  },
+  {
+    "offset": "082419",
+    "length": 18,
+    "text": "MIKON",
+    "encoding": "fullwidth",
+    "note": "$10:A419"
+  },
+  {
+    "offset": "08242F",
+    "length": 18,
+    "text": "AMIGOS",
+    "encoding": "fullwidth",
+    "note": "$10:A42F"
+  },
+  {
+    "offset": "082442",
+    "length": 18,
+    "text": "DENTRO?",
+    "encoding": "fullwidth",
+    "note": "$10:A442"
+  },
+  {
+    "offset": "082458",
+    "length": 30,
+    "text": "EU AMO ISSO!",
+    "encoding": "fullwidth",
+    "note": "$10:A458"
+  },
+  {
+    "offset": "08247A",
+    "length": 32,
+    "text": "COM A LUA CHEIA",
+    "encoding": "fullwidth",
+    "note": "$10:A47A"
+  },
+  {
+    "offset": "08249B",
+    "length": 12,
+    "text": "RAIVA",
+    "encoding": "fullwidth",
+    "note": "$10:A49B"
+  },
+  {
+    "offset": "0824AB",
+    "length": 28,
+    "text": "LUA CHEIA: NAO",
+    "encoding": "fullwidth",
+    "note": "$10:A4AB"
+  },
+  {
+    "offset": "0824C8",
+    "length": 14,
+    "text": "CUIDA!",
+    "encoding": "fullwidth",
+    "note": "$10:A4C8"
+  },
+  {
+    "offset": "0824DA",
+    "length": 32,
+    "text": "FALE COM FADAS",
+    "encoding": "fullwidth",
+    "note": "$10:A4DA"
+  },
+  {
     "offset": "082507",
     "length": 8,
     "text": "Bau!",
@@ -1979,6 +2175,734 @@
     "text": "Abrir?",
     "encoding": "fullwidth",
     "note": "$10:A512 chest prompt"
+  },
+  {
+    "offset": "082547",
+    "length": 16,
+    "text": "1 JOIA",
+    "encoding": "fullwidth",
+    "note": "$10:A547"
+  },
+  {
+    "offset": "082558",
+    "length": 10,
+    "text": "PEGOU",
+    "encoding": "fullwidth",
+    "note": "$10:A558"
+  },
+  {
+    "offset": "08256C",
+    "length": 16,
+    "text": "1 JOIA",
+    "encoding": "fullwidth",
+    "note": "$10:A56C"
+  },
+  {
+    "offset": "08257D",
+    "length": 30,
+    "text": "ACHEI, LOTADO",
+    "encoding": "fullwidth",
+    "note": "$10:A57D"
+  },
+  {
+    "offset": "0825A1",
+    "length": 14,
+    "text": "VAZIO",
+    "encoding": "fullwidth",
+    "note": "$10:A5A1"
+  },
+  {
+    "offset": "0825B3",
+    "length": 16,
+    "text": "OLA!",
+    "encoding": "fullwidth",
+    "note": "$10:A5B3"
+  },
+  {
+    "offset": "0825C7",
+    "length": 18,
+    "text": "PROCURA?",
+    "encoding": "fullwidth",
+    "note": "$10:A5C7"
+  },
+  {
+    "offset": "0825F8",
+    "length": 20,
+    "text": "MAIS ALGO?",
+    "encoding": "fullwidth",
+    "note": "$10:A5F8"
+  },
+  {
+    "offset": "08266C",
+    "length": 10,
+    "text": " ?",
+    "encoding": "fullwidth",
+    "note": "$10:A66C"
+  },
+  {
+    "offset": "082687",
+    "length": 20,
+    "text": "ESTE AQUI",
+    "encoding": "fullwidth",
+    "note": "$10:A687"
+  },
+  {
+    "offset": "08269C",
+    "length": 22,
+    "text": "OBRIGADO!",
+    "encoding": "fullwidth",
+    "note": "$10:A69C"
+  },
+  {
+    "offset": "0826BA",
+    "length": 18,
+    "text": "SEM GRANA",
+    "encoding": "fullwidth",
+    "note": "$10:A6BA"
+  },
+  {
+    "offset": "0826D4",
+    "length": 18,
+    "text": "LOTADO",
+    "encoding": "fullwidth",
+    "note": "$10:A6D4"
+  },
+  {
+    "offset": "0826EA",
+    "length": 20,
+    "text": "DEVOLVO",
+    "encoding": "fullwidth",
+    "note": "$10:A6EA"
+  },
+  {
+    "offset": "082712",
+    "length": 26,
+    "text": "CAVERNA SUL",
+    "encoding": "fullwidth",
+    "note": "$10:A712"
+  },
+  {
+    "offset": "08272D",
+    "length": 16,
+    "text": "ESCONDE",
+    "encoding": "fullwidth",
+    "note": "$10:A72D"
+  },
+  {
+    "offset": "082746",
+    "length": 18,
+    "text": "LEVOU",
+    "encoding": "fullwidth",
+    "note": "$10:A746"
+  },
+  {
+    "offset": "082759",
+    "length": 14,
+    "text": "EU VI",
+    "encoding": "fullwidth",
+    "note": "$10:A759"
+  },
+  {
+    "offset": "08276B",
+    "length": 26,
+    "text": "CAMPO KIRA",
+    "encoding": "fullwidth",
+    "note": "$10:A76B"
+  },
+  {
+    "offset": "082786",
+    "length": 22,
+    "text": "AFLARORO...",
+    "encoding": "fullwidth",
+    "note": "$10:A786"
+  },
+  {
+    "offset": "08279D",
+    "length": 14,
+    "text": "RANNIN",
+    "encoding": "fullwidth",
+    "note": "$10:A79D"
+  },
+  {
+    "offset": "0827AC",
+    "length": 20,
+    "text": "ANRA KIRU!",
+    "encoding": "fullwidth",
+    "note": "$10:A7AC"
+  },
+  {
+    "offset": "082860",
+    "length": 24,
+    "text": "LUA NOVA",
+    "encoding": "fullwidth",
+    "note": "$10:A860"
+  },
+  {
+    "offset": "082879",
+    "length": 14,
+    "text": "FECHADO",
+    "encoding": "fullwidth",
+    "note": "$10:A879"
+  },
+  {
+    "offset": "08288B",
+    "length": 28,
+    "text": "VOU SAIR",
+    "encoding": "fullwidth",
+    "note": "$10:A88B"
+  },
+  {
+    "offset": "0828A8",
+    "length": 8,
+    "text": "ATE!",
+    "encoding": "fullwidth",
+    "note": "$10:A8A8"
+  },
+  {
+    "offset": "0828B8",
+    "length": 26,
+    "text": "SO MULHERES",
+    "encoding": "fullwidth",
+    "note": "$10:A8B8"
+  },
+  {
+    "offset": "0828D3",
+    "length": 26,
+    "text": "SEM ARMADURA",
+    "encoding": "fullwidth",
+    "note": "$10:A8D3"
+  },
+  {
+    "offset": "0828F1",
+    "length": 24,
+    "text": "OU GOSTO?",
+    "encoding": "fullwidth",
+    "note": "$10:A8F1"
+  },
+  {
+    "offset": "08290D",
+    "length": 28,
+    "text": "AI! TUDO BEM?",
+    "encoding": "fullwidth",
+    "note": "$10:A90D"
+  },
+  {
+    "offset": "08292A",
+    "length": 22,
+    "text": "CURE-SE JA",
+    "encoding": "fullwidth",
+    "note": "$10:A92A"
+  },
+  {
+    "offset": "082982",
+    "length": 16,
+    "text": "FECHADO",
+    "encoding": "fullwidth",
+    "note": "$10:A982"
+  },
+  {
+    "offset": "082996",
+    "length": 30,
+    "text": "CURE PRIMEIRO",
+    "encoding": "fullwidth",
+    "note": "$10:A996"
+  },
+  {
+    "offset": "0829BB",
+    "length": 28,
+    "text": "LAGO ABAIXO",
+    "encoding": "fullwidth",
+    "note": "$10:A9BB"
+  },
+  {
+    "offset": "0829DB",
+    "length": 16,
+    "text": "DRAGAO",
+    "encoding": "fullwidth",
+    "note": "$10:A9DB"
+  },
+  {
+    "offset": "0829F0",
+    "length": 22,
+    "text": "GEMA MAR",
+    "encoding": "fullwidth",
+    "note": "$10:A9F0"
+  },
+  {
+    "offset": "082A07",
+    "length": 18,
+    "text": "VAZA",
+    "encoding": "fullwidth",
+    "note": "$10:AA07"
+  },
+  {
+    "offset": "082A20",
+    "length": 20,
+    "text": "SEM FUNDO",
+    "encoding": "fullwidth",
+    "note": "$10:AA20"
+  },
+  {
+    "offset": "082A35",
+    "length": 30,
+    "text": "QUEM PEGA?",
+    "encoding": "fullwidth",
+    "note": "$10:AA35"
+  },
+  {
+    "offset": "082A54",
+    "length": 8,
+    "text": "AGUA",
+    "encoding": "fullwidth",
+    "note": "$10:AA54"
+  },
+  {
+    "offset": "082A5E",
+    "length": 6,
+    "text": "NAO",
+    "encoding": "fullwidth",
+    "note": "$10:AA5E"
+  },
+  {
+    "offset": "082A65",
+    "length": 14,
+    "text": "NINGUEM",
+    "encoding": "fullwidth",
+    "note": "$10:AA65"
+  },
+  {
+    "offset": "082A7F",
+    "length": 20,
+    "text": "FORTE",
+    "encoding": "fullwidth",
+    "note": "$10:AA7F"
+  },
+  {
+    "offset": "082A94",
+    "length": 16,
+    "text": "GAROTAS",
+    "encoding": "fullwidth",
+    "note": "$10:AA94"
+  },
+  {
+    "offset": "082AA5",
+    "length": 22,
+    "text": "AMARAM",
+    "encoding": "fullwidth",
+    "note": "$10:AAA5"
+  },
+  {
+    "offset": "082AC0",
+    "length": 12,
+    "text": "GELO",
+    "encoding": "fullwidth",
+    "note": "$10:AAC0"
+  },
+  {
+    "offset": "082ACD",
+    "length": 24,
+    "text": "PRESO!",
+    "encoding": "fullwidth",
+    "note": "$10:AACD"
+  },
+  {
+    "offset": "082AE9",
+    "length": 18,
+    "text": "BELIAL",
+    "encoding": "fullwidth",
+    "note": "$10:AAE9"
+  },
+  {
+    "offset": "082AFC",
+    "length": 28,
+    "text": "SEU CASTELO",
+    "encoding": "fullwidth",
+    "note": "$10:AAFC"
+  },
+  {
+    "offset": "082B19",
+    "length": 26,
+    "text": "MURO DE FOGO",
+    "encoding": "fullwidth",
+    "note": "$10:AB19"
+  },
+  {
+    "offset": "082B34",
+    "length": 20,
+    "text": "SEM APAGAR",
+    "encoding": "fullwidth",
+    "note": "$10:AB34"
+  },
+  {
+    "offset": "082B49",
+    "length": 20,
+    "text": "NINGUEM",
+    "encoding": "fullwidth",
+    "note": "$10:AB49"
+  },
+  {
+    "offset": "082B61",
+    "length": 26,
+    "text": "MAQUINA LEGAL",
+    "encoding": "fullwidth",
+    "note": "$10:AB61"
+  },
+  {
+    "offset": "082B7C",
+    "length": 12,
+    "text": "TEM!",
+    "encoding": "fullwidth",
+    "note": "$10:AB7C"
+  },
+  {
+    "offset": "082B89",
+    "length": 32,
+    "text": "NAO NA FLORESTA",
+    "encoding": "fullwidth",
+    "note": "$10:AB89"
+  },
+  {
+    "offset": "082BAA",
+    "length": 18,
+    "text": "TALVEZ?",
+    "encoding": "fullwidth",
+    "note": "$10:ABAA"
+  },
+  {
+    "offset": "082BC0",
+    "length": 28,
+    "text": "NA CAVERNA",
+    "encoding": "fullwidth",
+    "note": "$10:ABC0"
+  },
+  {
+    "offset": "082BDD",
+    "length": 32,
+    "text": "MAQUINAS PARAM",
+    "encoding": "fullwidth",
+    "note": "$10:ABDD"
+  },
+  {
+    "offset": "082BFE",
+    "length": 18,
+    "text": "COISAS",
+    "encoding": "fullwidth",
+    "note": "$10:ABFE"
+  },
+  {
+    "offset": "082C11",
+    "length": 22,
+    "text": "CUIDADO",
+    "encoding": "fullwidth",
+    "note": "$10:AC11"
+  },
+  {
+    "offset": "082C48",
+    "length": 18,
+    "text": "ESCUTA?",
+    "encoding": "fullwidth",
+    "note": "$10:AC48"
+  },
+  {
+    "offset": "082C61",
+    "length": 12,
+    "text": "AH...",
+    "encoding": "fullwidth",
+    "note": "$10:AC61"
+  },
+  {
+    "offset": "082C76",
+    "length": 18,
+    "text": "FADA KID",
+    "encoding": "fullwidth",
+    "note": "$10:AC76"
+  },
+  {
+    "offset": "082C92",
+    "length": 16,
+    "text": "LEVARAM",
+    "encoding": "fullwidth",
+    "note": "$10:AC92"
+  },
+  {
+    "offset": "082CA6",
+    "length": 20,
+    "text": "SALVE KID",
+    "encoding": "fullwidth",
+    "note": "$10:ACA6"
+  },
+  {
+    "offset": "082CBB",
+    "length": 10,
+    "text": "PF",
+    "encoding": "fullwidth",
+    "note": "$10:ACBB"
+  },
+  {
+    "offset": "082CD5",
+    "length": 8,
+    "text": "TEMP",
+    "encoding": "fullwidth",
+    "note": "$10:ACD5"
+  },
+  {
+    "offset": "082CDE",
+    "length": 26,
+    "text": "NOROESTE",
+    "encoding": "fullwidth",
+    "note": "$10:ACDE"
+  },
+  {
+    "offset": "082CFC",
+    "length": 12,
+    "text": "PECO",
+    "encoding": "fullwidth",
+    "note": "$10:ACFC"
+  },
+  {
+    "offset": "082D0C",
+    "length": 20,
+    "text": "DE MOLOCH",
+    "encoding": "fullwidth",
+    "note": "$10:AD0C"
+  },
+  {
+    "offset": "082D21",
+    "length": 18,
+    "text": "SALVOU",
+    "encoding": "fullwidth",
+    "note": "$10:AD21"
+  },
+  {
+    "offset": "082D34",
+    "length": 22,
+    "text": "OBRIGADO!",
+    "encoding": "fullwidth",
+    "note": "$10:AD34"
+  },
+  {
+    "offset": "082D59",
+    "length": 24,
+    "text": "COMO PAGO",
+    "encoding": "fullwidth",
+    "note": "$10:AD59"
+  },
+  {
+    "offset": "082D72",
+    "length": 30,
+    "text": "AQUI A CHAVE",
+    "encoding": "fullwidth",
+    "note": "$10:AD72"
+  },
+  {
+    "offset": "082D9D",
+    "length": 6,
+    "text": "JA",
+    "encoding": "fullwidth",
+    "note": "$10:AD9D"
+  },
+  {
+    "offset": "082DA5",
+    "length": 6,
+    "text": "EM",
+    "encoding": "fullwidth",
+    "note": "$10:ADA5"
+  },
+  {
+    "offset": "082DAC",
+    "length": 16,
+    "text": "NA TORRE",
+    "encoding": "fullwidth",
+    "note": "$10:ADAC"
+  },
+  {
+    "offset": "082DC1",
+    "length": 30,
+    "text": "OTIMO TESOURO",
+    "encoding": "fullwidth",
+    "note": "$10:ADC1"
+  },
+  {
+    "offset": "083126",
+    "length": 18,
+    "text": "FECHADO",
+    "encoding": "fullwidth",
+    "note": "$10:B126"
+  },
+  {
+    "offset": "08313C",
+    "length": 26,
+    "text": "CURE PRIMEIRO",
+    "encoding": "fullwidth",
+    "note": "$10:B13C"
+  },
+  {
+    "offset": "083163",
+    "length": 28,
+    "text": "SEM ID CODE?",
+    "encoding": "fullwidth",
+    "note": "$10:B163"
+  },
+  {
+    "offset": "083180",
+    "length": 26,
+    "text": "NAO ENTRA!",
+    "encoding": "fullwidth",
+    "note": "$10:B180"
+  },
+  {
+    "offset": "0831A0",
+    "length": 30,
+    "text": "DIGITE ID CODE",
+    "encoding": "fullwidth",
+    "note": "$10:B1A0"
+  },
+  {
+    "offset": "0831BF",
+    "length": 8,
+    "text": "PF",
+    "encoding": "fullwidth",
+    "note": "$10:B1BF"
+  },
+  {
+    "offset": "0831CC",
+    "length": 16,
+    "text": "CHECANDO",
+    "encoding": "fullwidth",
+    "note": "$10:B1CC"
+  },
+  {
+    "offset": "0831DD",
+    "length": 24,
+    "text": "PODE ENTRAR",
+    "encoding": "fullwidth",
+    "note": "$10:B1DD"
+  },
+  {
+    "offset": "083204",
+    "length": 32,
+    "text": "INTRUSO!",
+    "encoding": "fullwidth",
+    "note": "$10:B204"
+  },
+  {
+    "offset": "083225",
+    "length": 16,
+    "text": "ATACAR!",
+    "encoding": "fullwidth",
+    "note": "$10:B225"
+  },
+  {
+    "offset": "08324A",
+    "length": 12,
+    "text": "ALERTA",
+    "encoding": "fullwidth",
+    "note": "$10:B24A"
+  },
+  {
+    "offset": "083258",
+    "length": 12,
+    "text": "ALERTA",
+    "encoding": "fullwidth",
+    "note": "$10:B258"
+  },
+  {
+    "offset": "083289",
+    "length": 18,
+    "text": "ESQUISITO",
+    "encoding": "fullwidth",
+    "note": "$10:B289"
+  },
+  {
+    "offset": "08329C",
+    "length": 26,
+    "text": "O AR MUDOU",
+    "encoding": "fullwidth",
+    "note": "$10:B29C"
+  },
+  {
+    "offset": "0832BA",
+    "length": 18,
+    "text": "OLA!",
+    "encoding": "fullwidth",
+    "note": "$10:B2BA"
+  },
+  {
+    "offset": "0832DE",
+    "length": 18,
+    "text": "VOLTE!",
+    "encoding": "fullwidth",
+    "note": "$10:B2DE"
+  },
+  {
+    "offset": "0832F6",
+    "length": 18,
+    "text": "PEDIDO?",
+    "encoding": "fullwidth",
+    "note": "$10:B2F6"
+  },
+  {
+    "offset": "08331D",
+    "length": 32,
+    "text": "NAO PODE BEBER",
+    "encoding": "fullwidth",
+    "note": "$10:B31D"
+  },
+  {
+    "offset": "083341",
+    "length": 30,
+    "text": "SEU AMIGO?",
+    "encoding": "fullwidth",
+    "note": "$10:B341"
+  },
+  {
+    "offset": "083371",
+    "length": 20,
+    "text": "E AGORA?",
+    "encoding": "fullwidth",
+    "note": "$10:B371"
+  },
+  {
+    "offset": "08338E",
+    "length": 32,
+    "text": "NAO PODE BEBER",
+    "encoding": "fullwidth",
+    "note": "$10:B38E"
+  },
+  {
+    "offset": "0833DB",
+    "length": 10,
+    "text": "GLUP",
+    "encoding": "fullwidth",
+    "note": "$10:B3DB"
+  },
+  {
+    "offset": "0833FA",
+    "length": 10,
+    "text": "GLUP",
+    "encoding": "fullwidth",
+    "note": "$10:B3FA"
+  },
+  {
+    "offset": "083421",
+    "length": 10,
+    "text": "GLUP",
+    "encoding": "fullwidth",
+    "note": "$10:B421"
+  },
+  {
+    "offset": "083440",
+    "length": 10,
+    "text": "GLUB",
+    "encoding": "fullwidth",
+    "note": "$10:B440"
+  },
+  {
+    "offset": "08345F",
+    "length": 10,
+    "text": "GLUP",
+    "encoding": "fullwidth",
+    "note": "$10:B45F"
   },
   {
     "offset": "088038",
